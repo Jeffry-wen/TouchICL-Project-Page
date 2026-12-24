@@ -1,0 +1,608 @@
+[
+  {
+    "id": "gear-pair",
+    "title": "Assemble and turn gears",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/gear-pair.mp4",
+    "poster": "media/sim/gear-pair.jpg",
+    "duration": 8.9,
+    "category": "Rotation",
+    "description": "Fit the red gear onto its post and turn it to drive the cyan gear."
+  },
+  {
+    "id": "usb-insertion",
+    "title": "Insert a USB plug",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/usb-insertion.mp4",
+    "poster": "media/sim/usb-insertion.jpg",
+    "duration": 8.4,
+    "category": "Insertion",
+    "description": "Move the plug between fixtures and seat it in the red socket."
+  },
+  {
+    "id": "hdmi-insertion",
+    "title": "Insert an HDMI plug",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/hdmi-insertion.mp4",
+    "poster": "media/sim/hdmi-insertion.jpg",
+    "duration": 8.9,
+    "category": "Insertion",
+    "description": "Guide the connector into a narrow port while keeping the plug straight."
+  },
+  {
+    "id": "tube-insertion",
+    "title": "Insert a test tube",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/tube-insertion.mp4",
+    "poster": "media/sim/tube-insertion.jpg",
+    "duration": 8.33,
+    "category": "Insertion",
+    "description": "Guide a 20 mm tube into a 20.5 mm opening on a sloped surface."
+  },
+  {
+    "id": "bottle-shelf",
+    "title": "Place a bottle on a shelf",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/bottle-shelf.mp4",
+    "poster": "media/sim/bottle-shelf.jpg",
+    "duration": 9.27,
+    "category": "Placement",
+    "description": "Guide an upright bottle into the shelf cavity."
+  },
+  {
+    "id": "key-removal",
+    "title": "Remove a key",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/key-removal.mp4",
+    "poster": "media/sim/key-removal.jpg",
+    "duration": 8.9,
+    "category": "Rotation",
+    "description": "Turn the key in the lock and withdraw it without losing the grip."
+  },
+  {
+    "id": "usb-retry",
+    "title": "Retry a USB insertion",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/usb-retry.mp4",
+    "poster": "media/sim/usb-retry.jpg",
+    "duration": 8.9,
+    "category": "Insertion",
+    "description": "Back the plug off the rim, shift the tip and try the opening again."
+  },
+  {
+    "id": "golf-regrasp",
+    "title": "Lift a golf ball",
+    "benchmark": "TacMind",
+    "src": "media/sim/golf-regrasp.mp4",
+    "poster": "media/sim/golf-regrasp.jpg",
+    "duration": 5.0,
+    "category": "Grasping",
+    "description": "TouchICL checks the load on its fingertips before lifting the golf ball from the rail.",
+    "views": {
+      "touch": {
+        "src": "media/sim/golf-regrasp-touch.mp4"
+      }
+    },
+    "seed": 10001,
+    "task": "recog10",
+    "outcome": "Success"
+  },
+  {
+    "id": "moving-key",
+    "title": "Meet a moving lock",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-key.mp4",
+    "poster": "media/sim/moving-key.jpg",
+    "duration": 8.55,
+    "category": "Moving targets",
+    "description": "Carry a key from the table and guide it into a lock on a conveyor.",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-key-touch.mp4"
+      }
+    },
+    "seed": 10007,
+    "task": "dynamic5",
+    "outcome": "Success",
+    "recovery": {
+      "id": "moving-key",
+      "title": "Realign the key",
+      "seed": 10007,
+      "type": "Tactile alert",
+      "issue": "TouchICL cancels 14 pending actions.",
+      "action": "The robot corrects the alignment while the lock moves.",
+      "outcome": "The key enters the moving lock.",
+      "trigger": 5.6,
+      "recoveryStart": 6.0,
+      "recoveryEnd": 7.1
+    }
+  },
+  {
+    "id": "gear-seat",
+    "title": "Seat a gear on a post",
+    "benchmark": "TacMind",
+    "src": "media/sim/gear-seat.mp4",
+    "poster": "media/sim/gear-seat.jpg",
+    "duration": 6.65,
+    "category": "Insertion",
+    "description": "Pick up the gear and fit its bore over a post on the white base.",
+    "views": {
+      "touch": {
+        "src": "media/sim/gear-seat-touch.mp4"
+      }
+    },
+    "seed": 10014,
+    "task": "precision3",
+    "outcome": "Success",
+    "recovery": {
+      "id": "gear-seat",
+      "title": "Keep the gear engaged",
+      "seed": 10014,
+      "type": "Tactile alert",
+      "issue": "TouchICL cancels 9 pending actions.",
+      "action": "The robot adjusts the gear without pulling it clear of the post.",
+      "outcome": "The gear seats on the fixture.",
+      "trigger": 5.3,
+      "recoveryStart": 5.65,
+      "recoveryEnd": 6.0
+    }
+  },
+  {
+    "id": "fragile-chip",
+    "title": "Transfer a fragile chip",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/fragile-chip.mp4",
+    "poster": "media/sim/fragile-chip.jpg",
+    "duration": 8.9,
+    "category": "Grasping",
+    "description": "Carry a single potato chip across the table into a small tray."
+  },
+  {
+    "id": "empty-can",
+    "title": "Find the empty can",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/empty-can.mp4",
+    "poster": "media/sim/empty-can.jpg",
+    "duration": 8.9,
+    "category": "Sorting",
+    "description": "Select the empty drink can and transfer it into the basket."
+  },
+  {
+    "id": "hexagonal-prism",
+    "title": "Fit a hexagonal prism",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/hexagonal-prism.mp4",
+    "poster": "media/sim/hexagonal-prism.jpg",
+    "duration": 8.4,
+    "category": "Insertion",
+    "description": "Match the red prism to the six-sided opening in the sorting box."
+  },
+  {
+    "id": "drawer",
+    "title": "Open a drawer",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/drawer.mp4",
+    "poster": "media/sim/drawer.jpg",
+    "duration": 6.0,
+    "category": "Grasping",
+    "description": "Catch the handle and pull the upper drawer open."
+  },
+  {
+    "id": "half-cylinder",
+    "title": "Fit a half cylinder",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/half-cylinder.mp4",
+    "poster": "media/sim/half-cylinder.jpg",
+    "duration": 6.9,
+    "category": "Insertion",
+    "description": "Turn the blue block to match the curved opening in the box."
+  },
+  {
+    "id": "cube-sort",
+    "title": "Match a cube to its slot",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/cube-sort.mp4",
+    "poster": "media/sim/cube-sort.jpg",
+    "duration": 6.1,
+    "category": "Insertion",
+    "description": "Find the square opening among three different shapes."
+  },
+  {
+    "id": "roughness-regrasp",
+    "title": "Find the rough block",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/roughness-regrasp.mp4",
+    "poster": "media/sim/roughness-regrasp.jpg",
+    "duration": 5.4,
+    "category": "Sorting",
+    "description": "Choose the rougher of two dark blocks and move it to the yellow plate."
+  },
+  {
+    "id": "hardness-sort",
+    "title": "Sort by hardness",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/hardness-sort.mp4",
+    "poster": "media/sim/hardness-sort.jpg",
+    "duration": 3.6,
+    "category": "Sorting",
+    "description": "Probe the red block and move the softer material to the blue plate."
+  },
+  {
+    "id": "weight-sort",
+    "title": "Sort by weight",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/weight-sort.mp4",
+    "poster": "media/sim/weight-sort.jpg",
+    "duration": 6.4,
+    "category": "Sorting",
+    "description": "Lift the block to judge its weight and move the heavy block to yellow."
+  },
+  {
+    "id": "texture-sort",
+    "title": "Sort by surface texture",
+    "benchmark": "OpenViTac",
+    "src": "media/sim/texture-sort.mp4",
+    "poster": "media/sim/texture-sort.jpg",
+    "duration": 4.0,
+    "category": "Sorting",
+    "description": "Place a smooth block on the blue plate after checking its surface."
+  },
+  {
+    "id": "can-lift",
+    "title": "Raise a horizontal can",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/can-lift.mp4",
+    "poster": "media/sim/can-lift.jpg",
+    "duration": 8.9,
+    "category": "Grasping",
+    "description": "Lift the can from its side and bring it upright."
+  },
+  {
+    "id": "wall-bottle",
+    "title": "Lift a bottle by a wall",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/wall-bottle.mp4",
+    "poster": "media/sim/wall-bottle.jpg",
+    "duration": 8.9,
+    "category": "Grasping",
+    "description": "Raise the bottle from the table while keeping its base close to the wall."
+  },
+  {
+    "id": "inclined-hole",
+    "title": "Find the hole angle",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/inclined-hole.mp4",
+    "poster": "media/sim/inclined-hole.jpg",
+    "duration": 7.7,
+    "category": "Insertion",
+    "description": "Tip the tube to follow the hidden angle of the opening."
+  },
+  {
+    "id": "cylinder-sort",
+    "title": "Sort a cylinder",
+    "benchmark": "UniVTAC",
+    "src": "media/sim/cylinder-sort.mp4",
+    "poster": "media/sim/cylinder-sort.jpg",
+    "duration": 3.57,
+    "category": "Sorting",
+    "description": "Use the surface texture of a cylinder to select its destination."
+  },
+  {
+    "id": "three-pin",
+    "title": "Seat a power plug",
+    "benchmark": "TacMind",
+    "src": "media/sim/three-pin.mp4",
+    "poster": "media/sim/three-pin.jpg",
+    "duration": 5.0,
+    "category": "Insertion",
+    "description": "Guide three pins into a socket and check the seated plug.",
+    "seed": 10004,
+    "task": "precision4",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/three-pin-touch.mp4"
+      }
+    },
+    "recovery": {
+      "id": "three-pin",
+      "title": "Keep the plug engaged",
+      "seed": 10004,
+      "type": "Tactile alert",
+      "issue": "TouchICL cancels 11 pending actions.",
+      "action": "The robot adjusts the plug while keeping it in contact with the socket.",
+      "outcome": "The three pins enter the socket.",
+      "trigger": 1.912,
+      "recoveryStart": 2.574,
+      "recoveryEnd": 3.088
+    }
+  },
+  {
+    "id": "moving-gear",
+    "title": "Intercept a gear mount",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-gear.mp4",
+    "poster": "media/sim/moving-gear.jpg",
+    "duration": 16.85,
+    "category": "Moving targets",
+    "description": "Line up a gear with its post as the base travels past the arm.",
+    "seed": 10014,
+    "task": "dynamic9",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-gear-touch.mp4"
+      }
+    },
+    "recovery": {
+      "id": "moving-gear",
+      "title": "Follow the moving mount",
+      "seed": 10014,
+      "type": "Tactile alert",
+      "issue": "TouchICL cancels 11 pending actions.",
+      "action": "The robot keeps the gear in contact as the mount moves.",
+      "outcome": "The gear seats on the moving post.",
+      "trigger": 12.65,
+      "recoveryStart": 15.8,
+      "recoveryEnd": 16.0
+    }
+  },
+  {
+    "id": "moving-tube",
+    "title": "Track a moving socket",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-tube.mp4",
+    "poster": "media/sim/moving-tube.jpg",
+    "duration": 7.45,
+    "category": "Moving targets",
+    "description": "Transfer a test tube into an angled opening on the moving platform.",
+    "seed": 10001,
+    "task": "dynamic3",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-tube-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "moving-hdmi",
+    "title": "Catch a moving HDMI port",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-hdmi.mp4",
+    "poster": "media/sim/moving-hdmi.jpg",
+    "duration": 6.25,
+    "category": "Moving targets",
+    "description": "Pick up the connector and follow the port as it travels along the belt.",
+    "seed": 10017,
+    "task": "dynamic7",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-hdmi-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "moving-usb",
+    "title": "Plug into a moving socket",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-usb.mp4",
+    "poster": "media/sim/moving-usb.jpg",
+    "duration": 10.3,
+    "category": "Moving targets",
+    "description": "Bring a held USB plug into line with a traveling socket.",
+    "seed": 10004,
+    "task": "dynamic2",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-usb-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "moving-source",
+    "title": "Pick from a conveyor",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-source.mp4",
+    "poster": "media/sim/moving-source.jpg",
+    "duration": 11.95,
+    "category": "Moving targets",
+    "description": "Lift a tube from the belt and transfer it to a stationary angled opening.",
+    "seed": 10001,
+    "task": "dynamic4",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-source-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "moving-gear-pick",
+    "title": "Transfer a moving gear",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-gear-pick.mp4",
+    "poster": "media/sim/moving-gear-pick.jpg",
+    "duration": 9.2,
+    "category": "Moving targets",
+    "description": "Lift a gear from the moving platform and press it onto the table fixture.",
+    "seed": 10003,
+    "task": "dynamic10",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-gear-pick-touch.mp4"
+      }
+    },
+    "recovery": {
+      "id": "moving-gear-pick",
+      "title": "Transfer the gear",
+      "seed": 10003,
+      "type": "Tactile alert",
+      "issue": "TouchICL cancels 11 pending actions.",
+      "action": "The robot adjusts the gear while maintaining contact.",
+      "outcome": "The gear moves from the conveyor to the stationary fixture.",
+      "trigger": 8.0,
+      "recoveryStart": 8.35,
+      "recoveryEnd": 8.7
+    }
+  },
+  {
+    "id": "moving-key-pick",
+    "title": "Transfer a key",
+    "benchmark": "TacMind",
+    "src": "media/sim/moving-key-pick.mp4",
+    "poster": "media/sim/moving-key-pick.jpg",
+    "duration": 8.15,
+    "category": "Moving targets",
+    "description": "Withdraw a key from a moving lock and fit it into a fixed one.",
+    "seed": 10007,
+    "task": "dynamic6",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/moving-key-pick-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "thread-count",
+    "title": "Feel the threads",
+    "benchmark": "TacMind",
+    "src": "media/sim/thread-count.mp4",
+    "poster": "media/sim/thread-count.jpg",
+    "duration": 6.1,
+    "category": "Sorting",
+    "description": "Use touch to identify the part with the most threads.",
+    "views": {
+      "touch": {
+        "src": "media/sim/thread-count-touch.mp4"
+      }
+    },
+    "seed": 10004,
+    "task": "recog5",
+    "outcome": "Success",
+    "recovery": {
+      "id": "thread-count",
+      "title": "Check the load",
+      "seed": 10004,
+      "type": "Tactile alert",
+      "issue": "TouchICL cancels 6 pending actions.",
+      "action": "TouchICL checks how the load shifts across the fingertips.",
+      "outcome": "The robot selects the threaded part.",
+      "trigger": 2.4,
+      "recoveryStart": 2.8,
+      "recoveryEnd": 3.4
+    }
+  },
+  {
+    "id": "golf-selection",
+    "title": "Sort two white balls",
+    "benchmark": "TacMind",
+    "src": "media/sim/golf-selection.mp4",
+    "poster": "media/sim/golf-selection.jpg",
+    "duration": 5.5,
+    "category": "Sorting",
+    "description": "Identify the dimpled golf ball and place it in the cup on the left.",
+    "seed": 10000,
+    "task": "recog4",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/golf-selection-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "box-peg",
+    "title": "Orient a rectangular peg",
+    "benchmark": "TacMind",
+    "src": "media/sim/box-peg.mp4",
+    "poster": "media/sim/box-peg.jpg",
+    "duration": 12.2,
+    "category": "Insertion",
+    "description": "Lift a horizontal peg from the box and turn it upright for insertion.",
+    "seed": 10006,
+    "task": "recog8",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/box-peg-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "ridged-cap",
+    "title": "Find a ribbed cap",
+    "benchmark": "TacMind",
+    "src": "media/sim/ridged-cap.mp4",
+    "poster": "media/sim/ridged-cap.jpg",
+    "duration": 5.0,
+    "category": "Sorting",
+    "description": "Place the cap with horizontal ribs in the bowl.",
+    "seed": 10000,
+    "task": "recog7",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/ridged-cap-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "nut-selection",
+    "title": "Retrieve the larger nut",
+    "benchmark": "TacMind",
+    "src": "media/sim/nut-selection.mp4",
+    "poster": "media/sim/nut-selection.jpg",
+    "duration": 7.0,
+    "category": "Sorting",
+    "description": "Select the larger of two nuts from a compartment tray.",
+    "seed": 10014,
+    "task": "recog0",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/nut-selection-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "token-selection",
+    "title": "Identify a sawtooth edge",
+    "benchmark": "TacMind",
+    "src": "media/sim/token-selection.mp4",
+    "poster": "media/sim/token-selection.jpg",
+    "duration": 5.0,
+    "category": "Sorting",
+    "description": "Lift the token with a sawtooth edge and place it on the round mat.",
+    "seed": 10013,
+    "task": "recog2",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/token-selection-touch.mp4"
+      }
+    }
+  },
+  {
+    "id": "hidden-object",
+    "title": "Retrieve a hidden part",
+    "benchmark": "TacMind",
+    "src": "media/sim/hidden-object.mp4",
+    "poster": "media/sim/hidden-object.jpg",
+    "duration": 5.0,
+    "category": "Grasping",
+    "description": "Reach into the box and lift the selected object from the bottom.",
+    "seed": 10004,
+    "task": "recog9",
+    "outcome": "Success",
+    "views": {
+      "touch": {
+        "src": "media/sim/hidden-object-touch.mp4"
+      }
+    }
+  }
+]

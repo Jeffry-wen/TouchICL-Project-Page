@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation</title>
+  <meta name="description" content="Watch TouchICL erase incorrect algebra steps, wipe ink from a plate, recover from a slipping grasp and fit a gear. Explore the method, physical trials and results across 49 simulation tasks.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" href="assets/mark-light.svg?v=pip1" type="image/svg+xml">
+  <link rel="icon" href="assets/mark.svg?v=pip1" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="assets/math-correction.webp?v=boardtouch4" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?v=3e4fe45a6e">
+  <link rel="stylesheet" href="research.css?v=994a84663b">
+  <script src="catalog.js?v=788e46b27d" defer></script>
+  <script src="board-cues.js?v=9cc9b4a449" defer></script>
+  <script src="media/paper/results.js?v=3db3ff054e" defer></script>
+  <script src="app.js?v=8b5951c5f5" defer></script>
+  <script src="research.js?v=79972d632e" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.1 4.97c0-1.53 1.55-2.32 2.78-1.56l11.23 7.02c1.24.77 1.24 2.37 0 3.14L8.88 20.59c-1.23.76-2.78-.03-2.78-1.56z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4.6" stroke-linecap="round" d="M7.5 5v14M16.5 5v14"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 9A9 9 0 1 1 4 16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 2.5H6A1.5 1.5 0 0 0 4.5 4v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8zM14 2.5V8h5.5M8.5 12h7M8.5 16h5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m6.5 7-5 5 5 5m11-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-outbound" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <a class="skip" href="#trials">Skip to videos</a>
+  <header id="header">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#overview" aria-label="TouchICL home"><img src="assets/mark.svg?v=pip1" width="34" height="34" alt="">TouchICL</a>
+      <nav id="links" aria-label="Sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#trials">Real world</a>
+        <a href="#method">Method</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#openvitac">OpenViTac</a>
+        <a href="#univtac">UniVTAC</a>
+        <a href="#tacmind">TacMind</a>
+      </nav>
+      <button type="button" id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="overview" class="hero">
+      <div class="board-film" aria-hidden="true">
+        <video class="cover" muted loop playsinline preload="none" poster="assets/math-correction.webp?v=boardtouch4" data-src="assets/math-correction.mp4?v=boardtouch4" disablepictureinpicture></video>
+        <svg class="board-ink" viewBox="0 0 960 720" fill="none">
+          <path id="markBoth" d="M471 514 Q468 512 484 512 L634 512 Q644 512 650 516 L710 557 Q718 565 701 565 L543 565 Q534 565 526 559 Z"/>
+          <path id="markOne" opacity="0" d="M472 515 Q468 512 484 512 L634 512 Q644 512 650 516 L670 531 Q676 537 662 537 L512 537 Q500 537 496 534 Z"/>
+          <path id="markKept" opacity="0" d="M360 476 Q353 472 369 472 L613 472 Q627 472 634 476 L680 510 Q687 516 671 516 L440 516 Q427 516 417 510 Z"/>
+        </svg>
+        <span class="cover-clock">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M10 2h4m-2 0v3m6 3 2-2"/><circle cx="12" cy="13.5" r="8"/><path d="M12 13.5 15 10"/>
+          </svg>
+          <span id="coverElapsed">00:00</span>
+        </span>
+      </div>
+      <div class="working" aria-hidden="true">
+        <div><svg class="icon"><use href="#i-check"/></svg><span>3(<i>x</i> − 2) = 12</span></div>
+        <div><svg class="icon"><use href="#i-check"/></svg><span>3<i>x</i> − 6 = 12</span></div>
+        <div class="mistake" id="stepThree"><svg class="icon"><use href="#i-close"/></svg><span>3<i>x</i> = 6</span></div>
+        <div class="mistake" id="stepFour"><svg class="icon"><use href="#i-close"/></svg><span><i>x</i> = 2</span></div>
+      </div>
+      <div class="board-feedback" data-kind="plain">
+        <div class="pad-heading"><b>L</b> TACTILE FEEDBACK <b>R</b></div>
+        <div class="pad-raster"><canvas id="padRaster" width="640" height="240" aria-label="Synchronized left and right fingertip recordings"></canvas></div>
+        <div class="pad-event"><strong id="padName">Fingers open</strong><small id="padDetail">No contact</small></div>
+      </div>
+      <div class="cover-controls">
+        <button id="coverToggle" aria-label="Play math correction" hidden><svg class="icon"><use href="#i-play"/></svg></button>
+        <div class="board-caption">
+          <span id="boardAction">Erase only the incorrect steps</span>
+          <span class="sr-only">The robot keeps 3(x − 2) = 12 and 3x − 6 = 12. It erases x = 2 first, then 3x = 6.</span>
+          <input id="boardTime" type="range" min="0" max="24" step="0.05" value="0" aria-label="Seek through the whiteboard demonstration">
+        </div>
+      </div>
+      <div class="wrap hero-inner">
+        <h1>TouchICL<span class="sr-only">: </span><span class="subtitle">Efficient and Evolving Tactile <span class="unbroken">In-Context</span> Learning for <span class="unbroken">Contact-Rich</span> Robot Manipulation</span></h1>
+        <a class="intro" id="intro" href="media/intro/touchicl.mp4?v=pip1" aria-label="Play introduction, 2 minutes"><svg class="icon"><use href="#i-play"/></svg>Watch introduction<span>2:00</span></a>
+        <div class="project-resources" role="group" aria-label="Project resources">
+          <a class="resource" id="paperButton" href="https://arxiv.org/abs/2612.37035" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#i-paper"/></svg>
+            <span class="resource-label">Paper <span class="release-date">arXiv:2612.37035</span></span>
+            <svg class="icon outbound" aria-hidden="true"><use href="#i-outbound"/></svg>
+          </a>
+          <a class="resource" id="codeButton" href="https://github.com/Jeffry-wen/TouchICL" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+            <span class="resource-label">Code <span class="release-date">Public before <time datetime="2026-12-31">Dec 31</time></span></span>
+            <svg class="icon outbound" aria-hidden="true"><use href="#i-outbound"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="byline" role="group" aria-label="Authors and affiliations">
+      <div class="wrap">
+        <ul class="authors" aria-label="Authors">
+          <li>Jiawen Wen<sup>1<span title="Co-first author">*</span></sup></li>
+          <li>Yichi Zhang<sup>2,5<span title="Co-first author">*</span></sup></li>
+          <li>Xidong Zhang<sup>2,5</sup></li>
+          <li>Xuewei Huang<sup>1</sup></li>
+          <li>Wenxuan Song<sup>1</sup></li>
+          <li>Yutian Zhang<sup>3</sup></li>
+          <li>Fucai Zhu<sup>5</sup></li>
+          <li>Haoang Li<sup>1</sup></li>
+          <li>Xiaowen Chu<sup>1</sup></li>
+          <li>Weihao Yuan<sup>4,5<span title="Corresponding author">†</span></sup></li>
+        </ul>
+        <p class="author-roles"><span><sup>*</sup> Co-first authors</span><span><sup>†</sup> Corresponding author</span></p>
+        <ol class="affiliations" aria-label="Affiliations">
+          <li><sup>1</sup>The Hong Kong University of Science and Technology (Guangzhou)</li>
+          <li><sup>2</sup>Harbin Institute of Technology</li>
+          <li><sup>3</sup>Zhejiang University</li>
+          <li><sup>4</sup>Nanjing University</li>
+          <li><sup>5</sup>Daimon Robotics</li>
+        </ol>
+      </div>
+    </div>
+    <div class="wrap index-links"><a href="#trials"><img src="media/real/gear-05.jpg" alt=""><span><b>Real world</b><small id="trialCount">22 comparisons</small></span><svg class="icon"><use href="#i-next"/></svg></a><a href="#openvitac"><img src="media/sim/gear-pair.jpg" alt=""><span><b>OpenViTac</b><small>63 comparisons</small></span><svg class="icon"><use href="#i-next"/></svg></a><a href="#univtac"><img src="media/sim/bottle-shelf.jpg" alt=""><span><b>UniVTAC</b><small>46 comparisons</small></span><svg class="icon"><use href="#i-next"/></svg></a><a href="#tacmind"><img src="media/sim/moving-gear.jpg?v=tm68" alt=""><span><b>TacMind</b><small>91 comparisons</small></span><svg class="icon"><use href="#i-next"/></svg></a></div>
+    <section id="trials" class="compare block">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <small class="eyebrow" id="trialPlatform">RealMan · Physical trials</small>
+            <div class="trial-heading">
+              <h2>Real world</h2>
+              <span id="trialSpeed" title="Recorded motion shown at 8× speed, with planning pauses removed">8×</span>
+            </div>
+          </div>
+          <div class="filters" id="trialTasks" aria-label="Choose a real-world task"></div>
+          <span class="trial-progress">More tasks under evaluation…</span>
+        </div>
+        <div id="trialList" aria-label="Choose an attempt"></div>
+        <div id="trialViews" hidden>
+          <span>Keyframe replay · 2 observations per second</span>
+          <div class="cam-switch" role="group" aria-label="Cup stacking views"></div>
+        </div>
+        <div id="liveTrials" class="real-view"></div>
+        <div class="trial-notes">
+          <div aria-live="polite">
+            <h3 id="trialName"></h3>
+            <p id="trialStory"></p>
+            <p id="trialContext"></p>
+          </div>
+          <div class="row-controls">
+            <button class="circle" id="prevTrial" aria-label="Previous real robot trial"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle" id="nextTrial" aria-label="Next real robot trial"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+        <details id="plateInspection" hidden>
+          <summary>Inspect the ink mark before and after wiping</summary>
+          <div class="plate-stills"></div>
+          <p>These wrist frames show the plate before pickup and after the last wipe. Select an image to see the full frame.</p>
+        </details>
+        <button id="contactDetail" hidden>
+          <img src="media/real/board-detail.jpg" alt="Wrist view and a close-up of the right fingertip">
+          <span><strong>Wrist camera · 3.2× close-up</strong><small>A line appears beside the right finger. Watch it extend during the sweep.</small></span>
+          <span class="detail-play"><svg class="icon"><use href="#i-play"/></svg>Replay</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="recovery" class="wrap feature block">
+      <div class="section-head">
+        <h2>Real-world recoveries</h2>
+        <div class="row-controls">
+          <div id="dots" aria-hidden="true"></div>
+          <button class="circle" id="prior" aria-label="Previous recovery videos"><svg class="icon"><use href="#i-back"/></svg></button>
+          <button class="circle" id="later" aria-label="Next recovery videos"><svg class="icon"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" id="highlights" aria-label="Selected recoveries" role="region" tabindex="0"></div>
+    </section>
+
+    <section id="real" class="wrap collection block">
+      <div class="section-head">
+        <h2>Robot recordings</h2>
+        <div class="filters" aria-label="Filter real-world trials"></div>
+      </div>
+      <div class="grid"></div><div class="show-more"></div>
+    </section>
+
+    <section id="demos" class="wrap collection block">
+      <div class="section-head">
+        <h2>Human demonstrations</h2>
+        <div class="filters" aria-label="Filter demonstrations"></div>
+      </div>
+      <p class="context">Watch the scene and wrist cameras together or switch to the wrist view for a closer look.</p>
+      <div class="grid"></div><div class="show-more"></div>
+    </section>
+
+    <section id="method" class="paper block" aria-labelledby="methodTitle">
+      <div class="wrap">
+        <div class="paper-heading">
+          <h2 id="methodTitle">Method</h2>
+          <a class="paper-link" href="media/paper/overview.webp?v=5cb6271d1c" data-figure="Figure 1 · TouchICL overview">
+            Paper overview <svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>
+          </a>
+        </div>
+        <p class="paper-lead">TouchICL uses touch to choose which parts of a demonstration to keep, how far to move and when to stop. A frozen vision-language model plans a sequence of actions, called a chunk. A local monitor can interrupt that chunk between model calls.</p>
+        <div class="method-layout">
+          <div class="framework">
+            <a class="paper-art" data-figure="Figure 2 · How TouchICL works" href="media/paper/method.webp?v=77b0351bde" aria-label="Enlarge the TouchICL method diagram">
+              <img src="media/paper/method.webp?v=77b0351bde" alt="CCC selects demonstration intervals. ARG switches between coarse and fine motion. During fine motion a local monitor compares both fingertips with recorded examples. Skills cover misalignment, bound rotation, jams and unstable grasps." width="3150" height="1800" loading="lazy" decoding="async">
+              <span aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+            </a>
+            <p class="plot-note">The main experiments use 12 human-designed skills. In the <a class="score-jump" href="?results=evolution#experiments" data-result="evolution">skill evolution study</a>, a frozen model reviews trials and edits the library between rounds. The library stays fixed throughout each round.</p>
+          </div>
+          <ol class="method-steps">
+            <li><h3>Contact-aware context construction (CCC)</h3><p>Changes in fingertip deformation and shear mark contact transitions. CCC selects clips that cover the most new information per token and keeps the full recordings for live comparison.</p></li>
+            <li><h3>Adaptive reasoning granularity (ARG)</h3><p>The model uses the clips, live observations and past actions to choose a stride. It moves farther in free space and checks feedback more often during fine alignment.</p></li>
+            <li><h3>Tactile interruption and skills</h3><p>During fine motion, the monitor compares both fingertips with demonstrations over 3, 12 and 30 steps. Two consecutive deviations above threshold at the same timescale can trigger <a class="score-jump" data-result="ablations" data-study="interruption" href="?results=ablations&amp;study=interruption#experiments">immediate braking</a>. The model can request a skill proactively and must choose one after an interruption.</p></li>
+          </ol>
+        </div>
+        <div class="paper-cases">
+          <div class="case-copy">
+            <h3>TouchICL in action</h3>
+            <div class="case-picks" role="group" aria-label="Choose a simulation example">
+              <button type="button" data-case="bottle" aria-pressed="false">Bottle placement</button>
+              <button type="button" data-case="hdmi" aria-pressed="true">HDMI insertion</button>
+              <button type="button" data-case="gear" aria-pressed="false">Gear assembly</button>
+              <button type="button" data-case="weight" aria-pressed="false">Weight classification</button>
+            </div>
+            <div id="caseText" aria-live="polite">
+              <small id="caseSeed"></small>
+              <h4 id="caseHeading"></h4>
+              <p id="caseStory"></p>
+              <p class="plot-note" id="caseKey"></p>
+            </div>
+          </div>
+          <a id="caseArt" class="paper-art" href="media/paper/hdmi.webp?v=b1a7c22a11" data-figure="HDMI insertion" aria-label="Enlarge HDMI insertion comparison">
+            <img src="media/paper/hdmi.webp?v=b1a7c22a11" width="1422" height="906" alt="TacTalent and TouchICL attempt HDMI insertion." loading="lazy" decoding="async">
+            <span aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiments" class="paper block" aria-labelledby="experimentsTitle">
+      <div class="wrap">
+        <div class="paper-heading">
+          <h2 id="experimentsTitle">Experiments</h2>
+          <a id="exportResults" class="paper-link" download="touchicl-results.csv" href="media/paper/results.csv?v=0454258ce6">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Results CSV
+          </a>
+        </div>
+        <div id="resultTabs" role="tablist" aria-label="Experiment results">
+          <button type="button" role="tab" id="tab-success" aria-selected="true" aria-controls="result-success">Success rates</button>
+          <button type="button" role="tab" id="tab-tasks" aria-selected="false" aria-controls="result-tasks" tabindex="-1">Task scores</button>
+          <button type="button" role="tab" id="tab-efficiency" aria-selected="false" aria-controls="result-efficiency" tabindex="-1">Efficiency</button>
+          <button type="button" role="tab" id="tab-ablations" aria-selected="false" aria-controls="result-ablations" tabindex="-1">Ablations</button>
+          <button type="button" role="tab" id="tab-evolution" aria-selected="false" aria-controls="result-evolution" tabindex="-1">Skill evolution</button>
+        </div>
+        <div id="result-success" class="result-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-success">
+          <div class="result-intro">
+            <p>TouchICL succeeded in <b>85%</b> of RealMan trials and averaged <b>85.92%</b> across the three simulation benchmarks.</p>
+            <div class="method-key"><span class="ours">TouchICL</span><span class="tac">TacTalent</span><span class="gpt">GPT-GEAR</span></div>
+          </div>
+          <div class="success-plots">
+            <div>
+              <h3>Real-world trials</h3>
+              <p class="plot-sub">RealMan RM75 with Daimon tactile sensors</p>
+              <div class="method-key"><span class="ours">TouchICL</span><span class="tac">TacTalent</span></div>
+              <div id="realPlot"></div>
+              <p class="plot-note">TouchICL completed 17 of 20 trials and TacTalent completed 9. Gear assembly and board erasing each accounted for four additional successes.</p>
+            </div>
+            <div>
+              <h3>Simulation</h3>
+              <p class="plot-sub">49 tasks in Isaac Sim 5.1 across three benchmarks</p>
+              <div class="method-key"><span class="ours">TouchICL</span><span class="tac">TacTalent</span><span class="gpt">GPT-GEAR</span></div>
+              <div id="simulationPlot"></div>
+              <p class="plot-note">Each benchmark contributes equally. The largest gain over TacTalent was 11.54 percentage points on OpenViTac. On <a class="score-jump" href="#tacmind">TacMind</a>, TouchICL averaged 68.04% across 28 tasks.</p>
+            </div>
+          </div>
+          <details class="protocol"><summary>Evaluation protocol</summary>
+            <p>We ran all three methods in Isaac Sim 5.1 with Astra 6.2 at high thinking effort and a budget of up to 20 rollouts per task. Each task group contributes equally to its benchmark mean. OpenViTac counts the three Block v2 shapes separately. TouchICL completed 230 scored trials across 13 OpenViTac task groups and 500 across 28 TacMind tasks.</p>
+            <p>On OpenViTac, all three methods have results for 153 of the same trials. TouchICL succeeded in 136 of those trials. The benchmark mean uses the full evaluation for each method. For the fragile chip, a stable placement on the dish counts as a success even before release.</p>
+            <p>Human reviewers assessed five trials per method on each of four RealMan tasks. The Tianji cup-stacking comparison is separate.</p>
+          </details>
+          <div class="recovery">
+            <h3>Contact recovery on the RealMan arm</h3>
+            <p class="plot-sub">Each row follows one trial. Colored borders show when TouchICL uses a tactile skill.</p>
+            <a class="paper-art" href="media/paper/realman.webp?v=a97885bdae" data-figure="Figure 4 · Contact recovery on RealMan" aria-label="Enlarge RealMan gear assembly and board erasing">
+              <img src="media/paper/realman.webp?v=a97885bdae" width="3240" height="1305" loading="lazy" decoding="async" alt="TacTalent stops after a tilted gear and an off-center eraser grasp. TouchICL backs up to align the gear and checks contact before picking up the eraser again.">
+              <span aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+            </a>
+            <div class="recovery-notes">
+              <p><strong>Gear assembly</strong> The robot keeps its grip, backs up one step and adjusts the tilt. It checks that the teeth mesh before seating the gear.</p>
+              <p><strong>Board erasing</strong> A test lift leaves the eraser on the table. TouchICL checks contact and grasps it again so the flat face stays against the board.</p>
+            </div>
+          </div>
+        </div>
+        <div id="result-tasks" class="result-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-tasks" hidden>
+          <div class="result-intro">
+            <h3>Simulation results</h3>
+            <div class="paper-choices" id="benchmarkPicks" role="group" aria-label="Select a benchmark">
+              <button aria-pressed="false" data-benchmark="openvitac">OpenViTac</button>
+              <button aria-pressed="false" data-benchmark="univtac">UniVTAC</button>
+              <button aria-pressed="true" data-benchmark="tacmind">TacMind</button>
+            </div>
+          </div>
+          <div id="taskScores"></div>
+        </div>
+        <div id="result-efficiency" class="result-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-efficiency" hidden>
+          <div class="result-intro">
+            <p>On TacMind, TouchICL made <b>62.8% fewer model calls</b> than TacTalent. Episodes took <b>57.0% less time</b> and used <b>60.7% fewer tokens</b>.</p>
+            <div class="method-key"><span class="ours">TouchICL</span><span class="tac">TacTalent</span><span class="gpt">GPT-GEAR</span></div>
+          </div>
+          <div id="efficiencyPlots"></div>
+          <p class="plot-note">Each chart shows the per-episode mean over 257 matched scenarios across 27 TacMind tasks. All three methods had complete usage records for these scenarios, including failures. Lower values are better. Cost is an estimate in US dollars.</p>
+        </div>
+        <div id="result-ablations" class="result-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-ablations" hidden>
+          <div class="result-intro">
+            <h3>What changes performance?</h3>
+            <div class="paper-choices" id="ablationPicks" role="group" aria-label="Select an ablation study">
+              <button aria-pressed="true" data-study="components">Components</button>
+              <button aria-pressed="false" data-study="selection">Demo selection</button>
+              <button aria-pressed="false" data-study="interruption">Tactile interruption</button>
+              <button aria-pressed="false" data-study="skillUse">Skill use</button>
+            </div>
+          </div>
+          <div id="ablationScores"></div>
+          <div id="interruptionStudy" hidden>
+            <p class="study-summary">Braking at the first tactile alert raised task success from <b>68.00%</b> to <b>74.86%</b>. Both branches started from matched physical states and could call the same skills.</p>
+            <div class="interruption-layout">
+              <div>
+                <h4>What changes when the robot brakes?</h4>
+                <p class="plot-sub">Table 5 · Matched replays across all three benchmarks</p>
+                <div id="replayScores"></div>
+                <p class="plot-note">We measured peak motion relative to the gripper in the first 200 ms. Braking roughly halved the shift and reduced rotation by 58.6%. Reassessment took about two extra model calls and 32.3% more tokens over the rest of the episode.</p>
+              </div>
+              <div>
+                <h4>Peak rotation after a shear alert</h4>
+                <p class="plot-sub">OpenViTac · Block insertion v1 · Seed 10046</p>
+                <div class="angle-readout">
+                  <span class="continue">Continue <b id="continueAngle"></b></span>
+                  <span class="interrupt">Interrupt <b id="interruptAngle"></b></span>
+                  <output for="alertTime" id="alertElapsed"></output>
+                </div>
+                <div class="angle-chart">
+                  <div class="angle-grid" aria-hidden="true">
+                    <span>20°</span><span>15°</span><span>10°</span><span>5°</span><span>0°</span>
+                    <svg viewBox="0 0 300 200" preserveAspectRatio="none">
+                      <polyline class="continue"></polyline>
+                      <polyline class="interrupt"></polyline>
+                    </svg>
+                    <div class="angle-marker"><i class="continue"></i><i class="interrupt"></i></div>
+                  </div>
+                  <input id="alertTime" type="range" min="0" step="1" aria-label="Elapsed time after the first tactile alert" aria-describedby="alertStory">
+                  <div class="angle-ticks" aria-hidden="true"><span>0</span><span>50</span><span>100</span><span>150</span><span>200 ms</span></div>
+                </div>
+                <p class="plot-note" id="alertStory">The block had tilted just 0.41° when the gripper finished descending. By 200 ms it had rotated 19.51°, and the robot failed to regrasp it. Braking limited rotation to 0.57° and let the robot realign and insert the block without releasing it.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="result-evolution" class="result-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-evolution" hidden>
+          <div class="evolution-layout">
+            <a class="paper-art" href="media/paper/evolution.webp?v=e3b7d84db4" data-figure="Figure 5 · Tactile skill evolution" aria-label="Enlarge the skill evolution chart">
+              <img src="media/paper/evolution.webp?v=e3b7d84db4" alt="Test success rises from 74.17% to 84.17% after one update, then reaches 79.17%, 75.83% and 78.33%. Evolution success peaks at 86.67% after updates one and two. Bars show test outcomes that change relative to the initial library." width="1580" height="1279" loading="lazy" decoding="async">
+              <span aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+            </a>
+            <div>
+              <h3>Do skill updates transfer to new trials?</h3>
+              <p>We used 120 scenarios to update the library and 120 separate scenarios to test it. Test success rose from <b>74.17%</b> to <b>84.17%</b> after one update and finished at <b>78.33%</b> after four.</p>
+              <h4 class="snapshot-label">Library updates</h4>
+              <div id="libraryPicks" class="paper-choices" role="group" aria-label="Number of library updates"></div>
+              <div id="libraryScore" aria-live="polite"></div>
+            </div>
+          </div>
+          <details class="protocol"><summary>Test protocol and uncertainty</summary>
+            <p>Both sets cover the same 12 tasks with ten different seeds per task in each set. Only the evolution set supplies trials for editing. We evaluated every frozen library with the same controller and reused the same seeds within each set.</p>
+            <p>Compared with the initial library, the first update gained 10.00 percentage points on the test set (95% CI 2.50 to 17.50). The prespecified final comparison gained 4.17 points (95% CI −2.50 to 11.67). The intervals use 10,000 paired bootstrap samples.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="openvitac" class="comparisons compare block">
+      <div class="wrap">
+        <div class="section-head">
+          <div><small class="eyebrow">Simulation · 63 comparisons</small><h2>OpenViTac</h2></div>
+          <div class="choose">
+            <label class="selectbox"><select class="pairing" aria-label="Filter by methods or outcome"></select><svg class="icon"><use href="#i-down"/></svg></label>
+            <label class="selectbox"><select class="pair" aria-label="Choose a comparison"></select><svg class="icon"><use href="#i-down"/></svg></label>
+          </div>
+        </div>
+        <div class="ov-results">
+          <div><strong>93.46%</strong> <b>TouchICL mean</b></div>
+          <p>13 equally weighted task groups <span>213 successes in 230 trials</span></p>
+          <a download href="media/paper/openvitac-touchicl.csv?v=56e594da1d">All 230 TouchICL trials (CSV) <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+        </div>
+        <div class="dual"></div>
+        <div class="pair-info">
+          <div aria-live="polite"><h3 class="pairName"></h3><p class="pairStory"></p><p class="pairContext"></p>
+            <button class="pairRecovery" hidden><svg class="icon"><use href="#i-replay"/></svg>Replay recovery</button>
+          </div>
+          <div class="row-controls">
+            <span class="pairCount"></span>
+            <button class="circle prevPair" aria-label="Previous comparison"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle nextPair" aria-label="Next comparison"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+        <div class="pair-browser">
+          <div class="browse-tools">
+            <div class="result-heading"><h3>Browse OpenViTac</h3><a download href="media/trios/openvitac.csv?v=88d083a270">153 trials shared by all three methods (CSV)</a></div>
+            <label class="pair-search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" class="findPair" placeholder="Task, baseline or seed" aria-label="Search comparison thumbnails by task, baseline or seed"></label>
+          </div>
+          <div class="pairGallery" aria-label="Comparison thumbnails"></div>
+          <div class="row-controls pager"><span class="browseCount" aria-live="polite"></span>
+            <button class="circle prevPage" aria-label="Previous comparisons page"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle nextPage" aria-label="Next comparisons page"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="openvitac-gallery" class="wrap collection block">
+      <div class="section-head">
+        <h2>OpenViTac rollouts</h2>
+        <div class="filters" aria-label="Filter by task type"></div>
+      </div>
+      <div class="grid"></div><div class="show-more"></div>
+    </section>
+
+    <section id="univtac" class="comparisons compare block">
+      <div class="wrap">
+        <div class="section-head">
+          <div><small class="eyebrow">Simulation · 46 comparisons</small><h2>UniVTAC</h2></div>
+          <div class="choose">
+            <label class="selectbox"><select class="pairing" aria-label="Filter by methods or outcome"></select><svg class="icon"><use href="#i-down"/></svg></label>
+            <label class="selectbox"><select class="pair" aria-label="Choose a comparison"></select><svg class="icon"><use href="#i-down"/></svg></label>
+          </div>
+        </div>
+        <div class="dual"></div>
+        <div class="pair-info">
+          <div aria-live="polite"><h3 class="pairName"></h3><p class="pairStory"></p><p class="pairContext"></p>
+            <button class="pairRecovery" hidden><svg class="icon"><use href="#i-replay"/></svg>Replay recovery</button>
+          </div>
+          <div class="row-controls">
+            <span class="pairCount"></span>
+            <button class="circle prevPair" aria-label="Previous comparison"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle nextPair" aria-label="Next comparison"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+        <div class="pair-browser">
+          <div class="browse-tools">
+            <div class="result-heading"><h3>Browse UniVTAC</h3><a download href="media/trios/univtac.csv">All 135 matched outcomes (CSV)</a></div>
+            <label class="pair-search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" class="findPair" placeholder="Task, baseline or seed" aria-label="Search comparison thumbnails by task, baseline or seed"></label>
+          </div>
+          <div class="pairGallery" aria-label="Comparison thumbnails"></div>
+          <div class="row-controls pager"><span class="browseCount" aria-live="polite"></span>
+            <button class="circle prevPage" aria-label="Previous comparisons page"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle nextPage" aria-label="Next comparisons page"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="univtac-gallery" class="wrap collection block">
+      <div class="section-head">
+        <h2>UniVTAC rollouts</h2>
+        <div class="filters" aria-label="Filter by task type"></div>
+      </div>
+      <div class="grid"></div><div class="show-more"></div>
+    </section>
+
+    <section id="tacmind" class="comparisons compare block">
+      <div class="wrap">
+        <div class="section-head">
+          <div><small class="eyebrow">Simulation · 91 comparisons</small><h2>TacMind</h2></div>
+          <div class="choose">
+            <label class="selectbox"><select class="pairing" aria-label="Filter by methods or outcome"></select><svg class="icon"><use href="#i-down"/></svg></label>
+            <label class="selectbox"><select class="pair" aria-label="Choose a comparison"></select><svg class="icon"><use href="#i-down"/></svg></label>
+          </div>
+        </div>
+        <div class="tm-results" aria-label="TouchICL success rates" role="group">
+          <div id="tmRates"></div>
+          <details id="tmTasks">
+            <summary>All 28 task scores</summary>
+            <div class="tm-task-head">
+              <p>Each task has equal weight. Select a task to watch a same-seed comparison.</p>
+              <a href="media/paper/tacmind-touchicl.csv" download>500 TouchICL trials (CSV) <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+            </div>
+            <div id="tmTaskRows"></div>
+          </details>
+        </div>
+        <div class="dual"></div>
+        <div class="pair-info">
+          <div aria-live="polite"><h3 class="pairName"></h3><p class="pairStory"></p><p class="pairContext"></p>
+            <button class="pairRecovery" hidden><svg class="icon"><use href="#i-replay"/></svg>Replay recovery</button>
+          </div>
+          <div class="row-controls">
+            <span class="pairCount"></span>
+            <button class="circle prevPair" aria-label="Previous comparison"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle nextPair" aria-label="Next comparison"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+        <div class="pair-browser">
+          <div class="browse-tools">
+            <div class="result-heading"><h3>Browse TacMind</h3><a download href="media/trios/tacmind.csv?v=tm68">472 matched outcomes (CSV)</a></div>
+            <label class="pair-search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" class="findPair" placeholder="Task, baseline or seed" aria-label="Search comparison thumbnails by task, baseline or seed"></label>
+          </div>
+          <div class="pairGallery" aria-label="Comparison thumbnails"></div>
+          <div class="row-controls pager"><span class="browseCount" aria-live="polite"></span>
+            <button class="circle prevPage" aria-label="Previous comparisons page"><svg class="icon"><use href="#i-back"/></svg></button>
+            <button class="circle nextPage" aria-label="Next comparisons page"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tacmind-gallery" class="wrap collection block">
+      <div class="section-head">
+        <h2>TacMind rollouts</h2>
+        <div class="filters" aria-label="Filter by task type"></div>
+      </div>
+      <div class="grid"></div><div class="show-more"></div>
+    </section>
+
+    <section id="bibtex" class="wrap block" aria-labelledby="bibHeading">
+      <div class="section-head">
+        <h2 id="bibHeading">BibTeX</h2>
+        <button type="button" id="copyBib" hidden>
+          <svg class="icon copy-icon" aria-hidden="true"><use href="#i-copy"/></svg>
+          <svg class="icon check-icon" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Copy BibTeX</span>
+        </button>
+      </div>
+      <p id="bibStatus" role="status" class="sr-only"></p>
+      <pre><code id="bibEntry"><b>@misc</b>{wen2026touchiclefficientevolvingtactile,
+      <b>title</b>={TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation},
+      <b>author</b>={Jiawen Wen and Yichi Zhang and Xidong Zhang and Xuewei Huang and Wenxuan Song and Yutian Zhang and Fucai Zhu and Haoang Li and Xiaowen Chu and Weihao Yuan},
+      <b>year</b>={2026},
+      <b>eprint</b>={2612.37035},
+      <b>archivePrefix</b>={arXiv},
+      <b>primaryClass</b>={cs.RO},
+      <b>url</b>={https://arxiv.org/abs/2612.37035},
+}</code></pre>
+    </section>
+
+    <noscript>Enable JavaScript to browse the trials or <a href="media/intro/touchicl.mp4?v=pip1">watch the introduction</a>.</noscript>
+  </main>
+  <footer><div class="wrap">
+    <a class="brand" href="#overview"><img src="assets/mark-light.svg?v=pip1" width="32" height="32" alt="">TouchICL</a>
+    <div class="footlinks"><a href="media/intro/TouchICL-1080p.mp4?v=pip1" download="TouchICL-1080p.mp4">Download film (1080p)</a><a href="#overview">Back to top</a></div>
+  </div></footer>
+  <dialog id="figureViewer" aria-labelledby="figureTitle">
+    <div class="view-head">
+      <h2 id="figureTitle">Figure</h2>
+      <div class="row-controls">
+        <button type="button" id="figureZoom" aria-pressed="false">Zoom in</button>
+        <button type="button" class="circle dismiss" aria-label="Close figure" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
+    <div class="figure-scroll" tabindex="0" aria-label="Figure. Scroll to pan when zoomed in."><img alt=""></div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="viewTitle">
+    <div class="view-head"><div><span id="viewMeta"></span><h2 id="viewTitle"></h2></div>
+      <button class="circle dismiss" aria-label="Close video" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="stage"></div>
+    <div id="viewDetail"></div>
+  </dialog>
+</body>
+</html>

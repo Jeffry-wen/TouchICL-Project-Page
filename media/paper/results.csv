@@ -1,0 +1,452 @@
+﻿Study,Dataset,Task or group,Method or variant,Metric,Value,Unit
+Physical trials,RealMan RM75,Gear assembly,TouchICL,Success rate,80,%
+Physical trials,RealMan RM75,Gear assembly,TacTalent,Success rate,0,%
+Physical trials,RealMan RM75,Key unlocking,TouchICL,Success rate,80,%
+Physical trials,RealMan RM75,Key unlocking,TacTalent,Success rate,100,%
+Physical trials,RealMan RM75,Board erasing,TouchICL,Success rate,100,%
+Physical trials,RealMan RM75,Board erasing,TacTalent,Success rate,20,%
+Physical trials,RealMan RM75,Plate wiping,TouchICL,Success rate,80,%
+Physical trials,RealMan RM75,Plate wiping,TacTalent,Success rate,60,%
+Physical trials,RealMan RM75,Overall,TouchICL,Success rate,85.0,%
+Physical trials,RealMan RM75,Overall,TacTalent,Success rate,45.0,%
+Simulation,Three benchmarks,Equal benchmark mean,TouchICL,Success rate,85.92,%
+Simulation,Three benchmarks,Equal benchmark mean,TacTalent,Success rate,78.59,%
+Simulation,Three benchmarks,Equal benchmark mean,GPT-GEAR,Success rate,74.48,%
+Simulation,OpenViTac,Mean (13),TouchICL,Success rate,93.46,%
+Simulation,OpenViTac,Mean (13),TacTalent,Success rate,81.92,%
+Simulation,OpenViTac,Mean (13),GPT-GEAR,Success rate,80.77,%
+Simulation,OpenViTac,Empty can selection,TouchICL,Success rate,85.0,%
+Simulation,OpenViTac,Empty can selection,TacTalent,Success rate,55.0,%
+Simulation,OpenViTac,Empty can selection,GPT-GEAR,Success rate,15.0,%
+Simulation,OpenViTac,Fragile chip,TouchICL,Success rate,95.0,%
+Simulation,OpenViTac,Fragile chip,TacTalent,Success rate,100.0,%
+Simulation,OpenViTac,Fragile chip,GPT-GEAR,Success rate,80.0,%
+Simulation,OpenViTac,Hardness,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,Hardness,TacTalent,Success rate,100.0,%
+Simulation,OpenViTac,Hardness,GPT-GEAR,Success rate,95.0,%
+Simulation,OpenViTac,USB insertion,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,USB insertion,TacTalent,Success rate,90.0,%
+Simulation,OpenViTac,USB insertion,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Block insertion v1,TouchICL,Success rate,95.0,%
+Simulation,OpenViTac,Block insertion v1,TacTalent,Success rate,60.0,%
+Simulation,OpenViTac,Block insertion v1,GPT-GEAR,Success rate,40.0,%
+Simulation,OpenViTac,Block v2 · Cube,TouchICL,Success rate,90.0,%
+Simulation,OpenViTac,Block v2 · Cube,TacTalent,Success rate,40.0,%
+Simulation,OpenViTac,Block v2 · Cube,GPT-GEAR,Success rate,65.0,%
+Simulation,OpenViTac,Block v2 · Half cylinder,TouchICL,Success rate,80.0,%
+Simulation,OpenViTac,Block v2 · Half cylinder,TacTalent,Success rate,90.0,%
+Simulation,OpenViTac,Block v2 · Half cylinder,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Block v2 · Hexagon,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,Block v2 · Hexagon,TacTalent,Success rate,70.0,%
+Simulation,OpenViTac,Block v2 · Hexagon,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Drawer opening,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,Drawer opening,TacTalent,Success rate,100.0,%
+Simulation,OpenViTac,Drawer opening,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Roughness classification,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,Roughness classification,TacTalent,Success rate,100.0,%
+Simulation,OpenViTac,Roughness classification,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Roughness regrasp,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,Roughness regrasp,TacTalent,Success rate,100.0,%
+Simulation,OpenViTac,Roughness regrasp,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Gear assembly,TouchICL,Success rate,100.0,%
+Simulation,OpenViTac,Gear assembly,TacTalent,Success rate,100.0,%
+Simulation,OpenViTac,Gear assembly,GPT-GEAR,Success rate,100.0,%
+Simulation,OpenViTac,Weight classification,TouchICL,Success rate,70.0,%
+Simulation,OpenViTac,Weight classification,TacTalent,Success rate,60.0,%
+Simulation,OpenViTac,Weight classification,GPT-GEAR,Success rate,55.0,%
+Simulation,UniVTAC,Mean,TouchICL,Success rate,96.25,%
+Simulation,UniVTAC,Mean,TacTalent,Success rate,94.38,%
+Simulation,UniVTAC,Mean,GPT-GEAR,Success rate,92.5,%
+Simulation,UniVTAC,Grasp classification,TouchICL,Success rate,100.0,%
+Simulation,UniVTAC,Grasp classification,TacTalent,Success rate,100.0,%
+Simulation,UniVTAC,Grasp classification,GPT-GEAR,Success rate,100.0,%
+Simulation,UniVTAC,HDMI insertion,TouchICL,Success rate,90.0,%
+Simulation,UniVTAC,HDMI insertion,TacTalent,Success rate,90.0,%
+Simulation,UniVTAC,HDMI insertion,GPT-GEAR,Success rate,100.0,%
+Simulation,UniVTAC,Hole insertion,TouchICL,Success rate,90.0,%
+Simulation,UniVTAC,Hole insertion,TacTalent,Success rate,100.0,%
+Simulation,UniVTAC,Hole insertion,GPT-GEAR,Success rate,65.0,%
+Simulation,UniVTAC,Tube insertion,TouchICL,Success rate,90.0,%
+Simulation,UniVTAC,Tube insertion,TacTalent,Success rate,75.0,%
+Simulation,UniVTAC,Tube insertion,GPT-GEAR,Success rate,95.0,%
+Simulation,UniVTAC,Bottle lifting,TouchICL,Success rate,100.0,%
+Simulation,UniVTAC,Bottle lifting,TacTalent,Success rate,100.0,%
+Simulation,UniVTAC,Bottle lifting,GPT-GEAR,Success rate,100.0,%
+Simulation,UniVTAC,Can lifting,TouchICL,Success rate,100.0,%
+Simulation,UniVTAC,Can lifting,TacTalent,Success rate,100.0,%
+Simulation,UniVTAC,Can lifting,GPT-GEAR,Success rate,80.0,%
+Simulation,UniVTAC,Key extraction,TouchICL,Success rate,100.0,%
+Simulation,UniVTAC,Key extraction,TacTalent,Success rate,90.0,%
+Simulation,UniVTAC,Key extraction,GPT-GEAR,Success rate,100.0,%
+Simulation,UniVTAC,Bottle shelving,TouchICL,Success rate,100.0,%
+Simulation,UniVTAC,Bottle shelving,TacTalent,Success rate,100.0,%
+Simulation,UniVTAC,Bottle shelving,GPT-GEAR,Success rate,100.0,%
+Simulation,TacMind,Mean,TouchICL,Success rate,68.04,%
+Simulation,TacMind,Mean,TacTalent,Success rate,59.46,%
+Simulation,TacMind,Mean,GPT-GEAR,Success rate,50.18,%
+Simulation,TacMind,Dynamic manipulation (11),TouchICL,Success rate,57.73,%
+Simulation,TacMind,Dynamic manipulation (11),TacTalent,Success rate,43.18,%
+Simulation,TacMind,Dynamic manipulation (11),GPT-GEAR,Success rate,24.55,%
+Simulation,TacMind,Precision manipulation (6),TouchICL,Success rate,40.83,%
+Simulation,TacMind,Precision manipulation (6),TacTalent,Success rate,29.17,%
+Simulation,TacMind,Precision manipulation (6),GPT-GEAR,Success rate,20.83,%
+Simulation,TacMind,Recognition (11),TouchICL,Success rate,93.18,%
+Simulation,TacMind,Recognition (11),TacTalent,Success rate,92.27,%
+Simulation,TacMind,Recognition (11),GPT-GEAR,Success rate,91.82,%
+Efficiency,TacMind,257 matched scenarios,TouchICL,Demo tokens,26.59,thousands
+Efficiency,TacMind,257 matched scenarios,TacTalent,Demo tokens,34.04,thousands
+Efficiency,TacMind,257 matched scenarios,GPT-GEAR,Demo tokens,73.84,thousands
+Efficiency,TacMind,257 matched scenarios,TouchICL,Calls,13.68,calls
+Efficiency,TacMind,257 matched scenarios,TacTalent,Calls,36.82,calls
+Efficiency,TacMind,257 matched scenarios,GPT-GEAR,Calls,16.51,calls
+Efficiency,TacMind,257 matched scenarios,TouchICL,Control steps,159.07,steps
+Efficiency,TacMind,257 matched scenarios,TacTalent,Control steps,172.29,steps
+Efficiency,TacMind,257 matched scenarios,GPT-GEAR,Control steps,330.62,steps
+Efficiency,TacMind,257 matched scenarios,TouchICL,Time,316.75,seconds
+Efficiency,TacMind,257 matched scenarios,TacTalent,Time,737.42,seconds
+Efficiency,TacMind,257 matched scenarios,GPT-GEAR,Time,469.94,seconds
+Efficiency,TacMind,257 matched scenarios,TouchICL,Total tokens,624.84,thousands
+Efficiency,TacMind,257 matched scenarios,TacTalent,Total tokens,1588.21,thousands
+Efficiency,TacMind,257 matched scenarios,GPT-GEAR,Total tokens,1380.83,thousands
+Efficiency,TacMind,257 matched scenarios,TouchICL,Estimated cost,1.06,USD
+Efficiency,TacMind,257 matched scenarios,TacTalent,Estimated cost,2.67,USD
+Efficiency,TacMind,257 matched scenarios,GPT-GEAR,Estimated cost,2.05,USD
+Components,Three benchmarks,120 matched scenarios,TacTalent,Success rate,64.17,%
+Components,Three benchmarks,120 matched scenarios,TacTalent,Demo tokens,31.15,thousands
+Components,Three benchmarks,120 matched scenarios,TacTalent,Calls,36.13,calls
+Components,Three benchmarks,120 matched scenarios,TacTalent,Total tokens,1530.83,thousands
+Components,Three benchmarks,120 matched scenarios,TacTalent + CCC,Success rate,68.33,%
+Components,Three benchmarks,120 matched scenarios,TacTalent + CCC,Demo tokens,27.68,thousands
+Components,Three benchmarks,120 matched scenarios,TacTalent + CCC,Calls,33.77,calls
+Components,Three benchmarks,120 matched scenarios,TacTalent + CCC,Total tokens,1263.83,thousands
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o CCC,Success rate,79.17,%
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o CCC,Demo tokens,31.13,thousands
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o CCC,Calls,14.68,calls
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o CCC,Total tokens,744.37,thousands
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o ARG,Success rate,75.0,%
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o ARG,Demo tokens,27.66,thousands
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o ARG,Calls,20.69,calls
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o ARG,Total tokens,1192.47,thousands
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o skills,Success rate,76.67,%
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o skills,Demo tokens,27.66,thousands
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o skills,Calls,13.55,calls
+Components,Three benchmarks,120 matched scenarios,TouchICL w/o skills,Total tokens,690.6,thousands
+Components,Three benchmarks,120 matched scenarios,Full TouchICL,Success rate,83.33,%
+Components,Three benchmarks,120 matched scenarios,Full TouchICL,Demo tokens,27.66,thousands
+Components,Three benchmarks,120 matched scenarios,Full TouchICL,Calls,14.55,calls
+Components,Three benchmarks,120 matched scenarios,Full TouchICL,Total tokens,715.41,thousands
+Selection,Three benchmarks,120 matched scenarios,TacTalent,Demo tokens,31.15,thousands
+Selection,Three benchmarks,41 events in 11 demos,TacTalent,Event recall,31.71,%
+Selection,Three benchmarks,120 matched scenarios,TacTalent,Success rate,64.17,%
+Selection,Three benchmarks,120 matched scenarios,Uniform sampling,Demo tokens,27.55,thousands
+Selection,Three benchmarks,41 events in 11 demos,Uniform sampling,Event recall,39.02,%
+Selection,Three benchmarks,120 matched scenarios,Uniform sampling,Success rate,61.67,%
+Selection,Three benchmarks,120 matched scenarios,CCC w/o touch,Demo tokens,27.47,thousands
+Selection,Three benchmarks,41 events in 11 demos,CCC w/o touch,Event recall,39.02,%
+Selection,Three benchmarks,120 matched scenarios,CCC w/o touch,Success rate,66.67,%
+Selection,Three benchmarks,120 matched scenarios,CCC (Ours),Demo tokens,27.68,thousands
+Selection,Three benchmarks,41 events in 11 demos,CCC (Ours),Event recall,53.66,%
+Selection,Three benchmarks,120 matched scenarios,CCC (Ours),Success rate,68.33,%
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,skills,12,skills
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,UniVTAC,35,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,OpenViTac,37,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,TacMind,28,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,SR_percent,83.33,%
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,calls,14.55,calls
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,tokens_K,715.41,thousands
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,successes,100,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,fail_to_success vs initial,0,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 0,success_to_fail vs initial,0,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,skills,20,skills
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,UniVTAC,37,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,OpenViTac,39,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,TacMind,28,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,SR_percent,86.67,%
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,calls,16.31,calls
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,tokens_K,805.06,thousands
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,successes,104,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,fail_to_success vs initial,12,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 1,success_to_fail vs initial,8,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,skills,20,skills
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,UniVTAC,36,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,OpenViTac,39,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,TacMind,29,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,SR_percent,86.67,%
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,calls,17.56,calls
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,tokens_K,929.35,thousands
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,successes,104,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,fail_to_success vs initial,12,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 2,success_to_fail vs initial,8,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,skills,20,skills
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,UniVTAC,34,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,OpenViTac,38,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,TacMind,29,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,SR_percent,84.17,%
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,calls,19.79,calls
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,tokens_K,1072.76,thousands
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,successes,101,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,fail_to_success vs initial,13,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 3,success_to_fail vs initial,12,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,skills,20,skills
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,UniVTAC,30,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,OpenViTac,37,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,TacMind,31,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,SR_percent,81.67,%
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,calls,22.41,calls
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,tokens_K,1269.07,thousands
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,successes,98,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,fail_to_success vs initial,10,scenarios
+Skill evolution,Three benchmarks,120 evolution scenarios,Update 4,success_to_fail vs initial,12,scenarios
+Table 1(b) reference,TacMind,Dynamic manipulation (11),N₀-VTLA,Success rate,3.6,%
+Table 1(b) reference,TacMind,Precision manipulation (6),N₀-VTLA,Success rate,6.7,%
+Table 1(b) reference,TacMind,Recognition (11),N₀-VTLA,Success rate,22.7,%
+Table 1(b) reference,TacMind,Mean,N₀-VTLA,Success rate,11.8,%
+Table 1(b) reference,TacMind,Dynamic manipulation (11),ACT,Success rate,20.0,%
+Table 1(b) reference,TacMind,Precision manipulation (6),ACT,Success rate,16.7,%
+Table 1(b) reference,TacMind,Recognition (11),ACT,Success rate,19.6,%
+Table 1(b) reference,TacMind,Mean,ACT,Success rate,19.1,%
+Table 1(b) reference,TacMind,Dynamic manipulation (11),Openπ0.5,Success rate,3.2,%
+Table 1(b) reference,TacMind,Precision manipulation (6),Openπ0.5,Success rate,12.5,%
+Table 1(b) reference,TacMind,Recognition (11),Openπ0.5,Success rate,47.3,%
+Table 1(b) reference,TacMind,Mean,Openπ0.5,Success rate,22.5,%
+Table 1(b) reference,TacMind,Dynamic manipulation (11),OpenDM,Success rate,16.4,%
+Table 1(b) reference,TacMind,Precision manipulation (6),OpenDM,Success rate,10.8,%
+Table 1(b) reference,TacMind,Recognition (11),OpenDM,Success rate,48.2,%
+Table 1(b) reference,TacMind,Mean,OpenDM,Success rate,27.7,%
+Table 1(b) reference,TacMind,Dynamic manipulation (11),TacMind-0,Success rate,19.1,%
+Table 1(b) reference,TacMind,Precision manipulation (6),TacMind-0,Success rate,20.8,%
+Table 1(b) reference,TacMind,Recognition (11),TacMind-0,Success rate,56.4,%
+Table 1(b) reference,TacMind,Mean,TacMind-0,Success rate,34.1,%
+Task scores,TacMind,Moving power socket,TouchICL,Success rate,45.0,%
+Task scores,TacMind,Moving bulb socket,TouchICL,Success rate,0.0,%
+Task scores,TacMind,Moving USB port,TouchICL,Success rate,50.0,%
+Task scores,TacMind,Moving tube holder,TouchICL,Success rate,90.0,%
+Task scores,TacMind,Tube from a conveyor,TouchICL,Success rate,70.0,%
+Task scores,TacMind,Moving keyhole,TouchICL,Success rate,80.0,%
+Task scores,TacMind,Key from a conveyor,TouchICL,Success rate,40.0,%
+Task scores,TacMind,Moving HDMI port,TouchICL,Success rate,75.0,%
+Task scores,TacMind,HDMI from a conveyor,TouchICL,Success rate,10.0,%
+Task scores,TacMind,Moving gear mount,TouchICL,Success rate,80.0,%
+Task scores,TacMind,Gear from a conveyor,TouchICL,Success rate,95.0,%
+Task scores,TacMind,Rubber tube holder,TouchICL,Success rate,0.0,%
+Task scores,TacMind,Key insertion,TouchICL,Success rate,25.0,%
+Task scores,TacMind,Connector alignment,TouchICL,Success rate,40.0,%
+Task scores,TacMind,Gear placement,TouchICL,Success rate,80.0,%
+Task scores,TacMind,Three-pin plug,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Bulb insertion,TouchICL,Success rate,0.0,%
+Task scores,TacMind,Nut sizing,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Hidden golf ball,TouchICL,Success rate,75.0,%
+Task scores,TacMind,Sawtooth token,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Hidden ribbed cap,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Golf ball selection,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Thread counting,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Wavy token,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Ribbed cap selection,TouchICL,Success rate,100.0,%
+Task scores,TacMind,Peg reorientation,TouchICL,Success rate,60.0,%
+Task scores,TacMind,Hidden object retrieval,TouchICL,Success rate,90.0,%
+Task scores,TacMind,Golf ball pickup,TouchICL,Success rate,100.0,%
+Table 1(a) reference,UniVTAC,Grasp classification,π0.5,Success rate,100,%
+Table 1(a) reference,UniVTAC,HDMI insertion,π0.5,Success rate,30,%
+Table 1(a) reference,UniVTAC,Hole insertion,π0.5,Success rate,72,%
+Table 1(a) reference,UniVTAC,Tube insertion,π0.5,Success rate,72,%
+Table 1(a) reference,UniVTAC,Bottle lifting,π0.5,Success rate,96,%
+Table 1(a) reference,UniVTAC,Can lifting,π0.5,Success rate,58,%
+Table 1(a) reference,UniVTAC,Key extraction,π0.5,Success rate,14,%
+Table 1(a) reference,UniVTAC,Bottle shelving,π0.5,Success rate,10,%
+Table 1(a) reference,UniVTAC,Mean,π0.5,Success rate,56.5,%
+Table 1(a) reference,UniVTAC,Grasp classification,UniVTAC-ACT,Success rate,99,%
+Table 1(a) reference,UniVTAC,HDMI insertion,UniVTAC-ACT,Success rate,28,%
+Table 1(a) reference,UniVTAC,Hole insertion,UniVTAC-ACT,Success rate,24,%
+Table 1(a) reference,UniVTAC,Tube insertion,UniVTAC-ACT,Success rate,56,%
+Table 1(a) reference,UniVTAC,Bottle lifting,UniVTAC-ACT,Success rate,71,%
+Table 1(a) reference,UniVTAC,Can lifting,UniVTAC-ACT,Success rate,29,%
+Table 1(a) reference,UniVTAC,Key extraction,UniVTAC-ACT,Success rate,46,%
+Table 1(a) reference,UniVTAC,Bottle shelving,UniVTAC-ACT,Success rate,31,%
+Table 1(a) reference,UniVTAC,Mean,UniVTAC-ACT,Success rate,48.0,%
+Table 1(a) reference,UniVTAC,Grasp classification,FTP-1,Success rate,100,%
+Table 1(a) reference,UniVTAC,HDMI insertion,FTP-1,Success rate,3,%
+Table 1(a) reference,UniVTAC,Hole insertion,FTP-1,Success rate,64,%
+Table 1(a) reference,UniVTAC,Tube insertion,FTP-1,Success rate,79,%
+Table 1(a) reference,UniVTAC,Bottle lifting,FTP-1,Success rate,97,%
+Table 1(a) reference,UniVTAC,Can lifting,FTP-1,Success rate,65,%
+Table 1(a) reference,UniVTAC,Key extraction,FTP-1,Success rate,48,%
+Table 1(a) reference,UniVTAC,Bottle shelving,FTP-1,Success rate,47,%
+Table 1(a) reference,UniVTAC,Mean,FTP-1,Success rate,62.9,%
+Table 1(a) reference,UniVTAC,Grasp classification,CaTS,Success rate,50,%
+Table 1(a) reference,UniVTAC,HDMI insertion,CaTS,Success rate,53.3,%
+Table 1(a) reference,UniVTAC,Hole insertion,CaTS,Success rate,64.4,%
+Table 1(a) reference,UniVTAC,Tube insertion,CaTS,Success rate,88.9,%
+Table 1(a) reference,UniVTAC,Bottle lifting,CaTS,Success rate,70,%
+Table 1(a) reference,UniVTAC,Can lifting,CaTS,Success rate,63.3,%
+Table 1(a) reference,UniVTAC,Key extraction,CaTS,Success rate,50,%
+Table 1(a) reference,UniVTAC,Bottle shelving,CaTS,Success rate,66.7,%
+Table 1(a) reference,UniVTAC,Mean,CaTS,Success rate,63.3,%
+Table 1(a) reference,UniVTAC,Grasp classification,VISTA,Success rate,100,%
+Table 1(a) reference,UniVTAC,HDMI insertion,VISTA,Success rate,40,%
+Table 1(a) reference,UniVTAC,Hole insertion,VISTA,Success rate,55,%
+Table 1(a) reference,UniVTAC,Tube insertion,VISTA,Success rate,95,%
+Table 1(a) reference,UniVTAC,Bottle lifting,VISTA,Success rate,80,%
+Table 1(a) reference,UniVTAC,Can lifting,VISTA,Success rate,92.5,%
+Table 1(a) reference,UniVTAC,Key extraction,VISTA,Success rate,97.5,%
+Table 1(a) reference,UniVTAC,Bottle shelving,VISTA,Success rate,87.5,%
+Table 1(a) reference,UniVTAC,Mean,VISTA,Success rate,80.9,%
+Table 1(a) reference,UniVTAC,Grasp classification,N₀-VTLA,Success rate,100,%
+Table 1(a) reference,UniVTAC,HDMI insertion,N₀-VTLA,Success rate,25,%
+Table 1(a) reference,UniVTAC,Hole insertion,N₀-VTLA,Success rate,95,%
+Table 1(a) reference,UniVTAC,Tube insertion,N₀-VTLA,Success rate,99,%
+Table 1(a) reference,UniVTAC,Bottle lifting,N₀-VTLA,Success rate,99,%
+Table 1(a) reference,UniVTAC,Can lifting,N₀-VTLA,Success rate,88,%
+Table 1(a) reference,UniVTAC,Key extraction,N₀-VTLA,Success rate,99,%
+Table 1(a) reference,UniVTAC,Bottle shelving,N₀-VTLA,Success rate,60,%
+Table 1(a) reference,UniVTAC,Mean,N₀-VTLA,Success rate,83.1,%
+Table 1(a) reference,UniVTAC,Grasp classification,N₀-TWAM,Success rate,94,%
+Table 1(a) reference,UniVTAC,HDMI insertion,N₀-TWAM,Success rate,68,%
+Table 1(a) reference,UniVTAC,Hole insertion,N₀-TWAM,Success rate,99,%
+Table 1(a) reference,UniVTAC,Tube insertion,N₀-TWAM,Success rate,98,%
+Table 1(a) reference,UniVTAC,Bottle lifting,N₀-TWAM,Success rate,58,%
+Table 1(a) reference,UniVTAC,Can lifting,N₀-TWAM,Success rate,93,%
+Table 1(a) reference,UniVTAC,Key extraction,N₀-TWAM,Success rate,79,%
+Table 1(a) reference,UniVTAC,Bottle shelving,N₀-TWAM,Success rate,87,%
+Table 1(a) reference,UniVTAC,Mean,N₀-TWAM,Success rate,84.5,%
+Table 1(a) reference,UniVTAC,Grasp classification,Contact-WAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,HDMI insertion,Contact-WAM,Success rate,46,%
+Table 1(a) reference,UniVTAC,Hole insertion,Contact-WAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,Tube insertion,Contact-WAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,Bottle lifting,Contact-WAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,Can lifting,Contact-WAM,Success rate,88,%
+Table 1(a) reference,UniVTAC,Key extraction,Contact-WAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,Bottle shelving,Contact-WAM,Success rate,88,%
+Table 1(a) reference,UniVTAC,Mean,Contact-WAM,Success rate,90.3,%
+Table 1(a) reference,UniVTAC,Grasp classification,TouchWAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,HDMI insertion,TouchWAM,Success rate,80,%
+Table 1(a) reference,UniVTAC,Hole insertion,TouchWAM,Success rate,100,%
+Table 1(a) reference,UniVTAC,Tube insertion,TouchWAM,Success rate,99,%
+Table 1(a) reference,UniVTAC,Bottle lifting,TouchWAM,Success rate,98,%
+Table 1(a) reference,UniVTAC,Can lifting,TouchWAM,Success rate,74,%
+Table 1(a) reference,UniVTAC,Key extraction,TouchWAM,Success rate,99,%
+Table 1(a) reference,UniVTAC,Bottle shelving,TouchWAM,Success rate,94,%
+Table 1(a) reference,UniVTAC,Mean,TouchWAM,Success rate,93.0,%
+Table 1(c) reference,OpenViTac,Empty can selection,π0.5,Success rate,48,%
+Table 1(c) reference,OpenViTac,Fragile chip,π0.5,Success rate,39,%
+Table 1(c) reference,OpenViTac,Hardness,π0.5,Success rate,60,%
+Table 1(c) reference,OpenViTac,USB insertion,π0.5,Success rate,14,%
+Table 1(c) reference,OpenViTac,Block insertion v1,π0.5,Success rate,9,%
+Table 1(c) reference,OpenViTac,Block v2 · All 3 shapes,π0.5,Success rate,9.3,%
+Table 1(c) reference,OpenViTac,Drawer opening,π0.5,Success rate,99,%
+Table 1(c) reference,OpenViTac,Roughness classification,π0.5,Success rate,64,%
+Table 1(c) reference,OpenViTac,Roughness regrasp,π0.5,Success rate,52,%
+Table 1(c) reference,OpenViTac,Gear assembly,π0.5,Success rate,87,%
+Table 1(c) reference,OpenViTac,Weight classification,π0.5,Success rate,53,%
+Table 1(c) reference,OpenViTac,Mean (11),π0.5,Success rate,48.6,%
+Table 1(c) reference,OpenViTac,Mean (11),N₀-VTLA,Success rate,51.1,%
+Table 1(c) reference,OpenViTac,Mean (11),N₀-TWAM,Success rate,53.3,%
+Table 1(c) reference,OpenViTac,Empty can selection,FTP-1,Success rate,50,%
+Table 1(c) reference,OpenViTac,Fragile chip,FTP-1,Success rate,60,%
+Table 1(c) reference,OpenViTac,Hardness,FTP-1,Success rate,100,%
+Table 1(c) reference,OpenViTac,USB insertion,FTP-1,Success rate,27,%
+Table 1(c) reference,OpenViTac,Block insertion v1,FTP-1,Success rate,12,%
+Table 1(c) reference,OpenViTac,Block v2 · All 3 shapes,FTP-1,Success rate,8.3,%
+Table 1(c) reference,OpenViTac,Drawer opening,FTP-1,Success rate,94,%
+Table 1(c) reference,OpenViTac,Roughness classification,FTP-1,Success rate,100,%
+Table 1(c) reference,OpenViTac,Roughness regrasp,FTP-1,Success rate,78,%
+Table 1(c) reference,OpenViTac,Gear assembly,FTP-1,Success rate,83,%
+Table 1(c) reference,OpenViTac,Weight classification,FTP-1,Success rate,61,%
+Table 1(c) reference,OpenViTac,Mean (11),FTP-1,Success rate,61.2,%
+Table 1(c) reference,OpenViTac,Empty can selection,OpenVTLA,Success rate,73,%
+Table 1(c) reference,OpenViTac,Fragile chip,OpenVTLA,Success rate,69,%
+Table 1(c) reference,OpenViTac,Hardness,OpenVTLA,Success rate,99,%
+Table 1(c) reference,OpenViTac,USB insertion,OpenVTLA,Success rate,27,%
+Table 1(c) reference,OpenViTac,Block insertion v1,OpenVTLA,Success rate,11,%
+Table 1(c) reference,OpenViTac,Block v2 · All 3 shapes,OpenVTLA,Success rate,8.0,%
+Table 1(c) reference,OpenViTac,Drawer opening,OpenVTLA,Success rate,99,%
+Table 1(c) reference,OpenViTac,Roughness classification,OpenVTLA,Success rate,100,%
+Table 1(c) reference,OpenViTac,Roughness regrasp,OpenVTLA,Success rate,90,%
+Table 1(c) reference,OpenViTac,Gear assembly,OpenVTLA,Success rate,91,%
+Table 1(c) reference,OpenViTac,Weight classification,OpenVTLA,Success rate,89,%
+Table 1(c) reference,OpenViTac,Mean (11),OpenVTLA,Success rate,68.7,%
+Simulation,OpenViTac,Mean (11),TouchICL,Success rate,94.09,%
+Simulation,OpenViTac,Mean (11),TacTalent,Success rate,84.7,%
+Simulation,OpenViTac,Mean (11),GPT-GEAR,Success rate,79.39,%
+Skill use,TacMind,Rectangular peg insertion (recog8),TouchICL w/o CCC,Trials invoking center_guided_feed,0,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),TouchICL w/o CCC,Successful trials,1,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),TouchICL w/o CCC,Trials,10,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),TouchICL w/o ARG,Trials invoking center_guided_feed,3,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),TouchICL w/o ARG,Successful trials,1,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),TouchICL w/o ARG,Trials,10,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),Full TouchICL,Trials invoking center_guided_feed,6,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),Full TouchICL,Successful trials,5,trials
+Skill use,TacMind,Rectangular peg insertion (recog8),Full TouchICL,Trials,10,trials
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 0,SR_percent,74.17,%
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 0,successes,89,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 0,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 0,fail_to_success vs initial,0,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 0,success_to_fail vs initial,0,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 1,SR_percent,84.17,%
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 1,successes,101,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 1,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 1,fail_to_success vs initial,18,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 1,success_to_fail vs initial,6,scenarios
+Library edits,Three benchmarks,Compared with previous library,Update 1,Added skills,8,skills
+Library edits,Three benchmarks,Compared with previous library,Update 1,Revised skills,3,skills
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 2,SR_percent,79.17,%
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 2,successes,95,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 2,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 2,fail_to_success vs initial,16,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 2,success_to_fail vs initial,10,scenarios
+Library edits,Three benchmarks,Compared with previous library,Update 2,Added skills,0,skills
+Library edits,Three benchmarks,Compared with previous library,Update 2,Revised skills,5,skills
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 3,SR_percent,75.83,%
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 3,successes,91,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 3,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 3,fail_to_success vs initial,16,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 3,success_to_fail vs initial,14,scenarios
+Library edits,Three benchmarks,Compared with previous library,Update 3,Added skills,0,skills
+Library edits,Three benchmarks,Compared with previous library,Update 3,Revised skills,6,skills
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 4,SR_percent,78.33,%
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 4,successes,94,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 4,episodes,120,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 4,fail_to_success vs initial,17,scenarios
+Skill evolution,Three benchmarks,120 held-out test scenarios,Update 4,success_to_fail vs initial,12,scenarios
+Library edits,Three benchmarks,Compared with previous library,Update 4,Added skills,0,skills
+Library edits,Three benchmarks,Compared with previous library,Update 4,Revised skills,11,skills
+Tactile interruption,Three benchmarks,State-matched replays (175 pairs),Continue chunk,Task success,68.00,%
+Tactile interruption,Three benchmarks,State-matched replays (175 pairs),Interrupt chunk,Task success,74.86,%
+Tactile interruption,Three benchmarks,First 200 ms after alert (172 pairs),Continue chunk,Peak shift,3.37,mm
+Tactile interruption,Three benchmarks,First 200 ms after alert (172 pairs),Interrupt chunk,Peak shift,1.67,mm
+Tactile interruption,Three benchmarks,First 200 ms after alert (172 pairs),Continue chunk,Peak rotation,4.38,°
+Tactile interruption,Three benchmarks,First 200 ms after alert (172 pairs),Interrupt chunk,Peak rotation,1.81,°
+Tactile interruption,Three benchmarks,After alert to episode end (110 pairs),Continue chunk,Model calls,7.19,calls
+Tactile interruption,Three benchmarks,After alert to episode end (110 pairs),Interrupt chunk,Model calls,9.23,calls
+Tactile interruption,Three benchmarks,After alert to episode end (110 pairs),Continue chunk,Total tokens,371.02,K
+Tactile interruption,Three benchmarks,After alert to episode end (110 pairs),Interrupt chunk,Total tokens,490.96,K
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 50 (0.00 ms)",Continue chunk,Rotation relative to gripper,0.00,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 50 (0.00 ms)",Interrupt chunk,Rotation relative to gripper,0.00,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 51 (16.67 ms)",Continue chunk,Rotation relative to gripper,0.14,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 51 (16.67 ms)",Interrupt chunk,Rotation relative to gripper,0.08,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 52 (33.33 ms)",Continue chunk,Rotation relative to gripper,0.24,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 52 (33.33 ms)",Interrupt chunk,Rotation relative to gripper,0.13,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 53 (50.00 ms)",Continue chunk,Rotation relative to gripper,0.33,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 53 (50.00 ms)",Interrupt chunk,Rotation relative to gripper,0.17,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 54 (66.67 ms)",Continue chunk,Rotation relative to gripper,0.41,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 54 (66.67 ms)",Interrupt chunk,Rotation relative to gripper,0.13,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 55 (83.33 ms)",Continue chunk,Rotation relative to gripper,0.79,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 55 (83.33 ms)",Interrupt chunk,Rotation relative to gripper,0.20,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 56 (100.00 ms)",Continue chunk,Rotation relative to gripper,4.78,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 56 (100.00 ms)",Interrupt chunk,Rotation relative to gripper,0.57,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 57 (116.67 ms)",Continue chunk,Rotation relative to gripper,8.44,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 57 (116.67 ms)",Interrupt chunk,Rotation relative to gripper,0.55,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 58 (133.33 ms)",Continue chunk,Rotation relative to gripper,9.82,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 58 (133.33 ms)",Interrupt chunk,Rotation relative to gripper,0.55,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 59 (150.00 ms)",Continue chunk,Rotation relative to gripper,11.69,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 59 (150.00 ms)",Interrupt chunk,Rotation relative to gripper,0.55,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 60 (166.67 ms)",Continue chunk,Rotation relative to gripper,14.25,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 60 (166.67 ms)",Interrupt chunk,Rotation relative to gripper,0.55,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 61 (183.33 ms)",Continue chunk,Rotation relative to gripper,17.51,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 61 (183.33 ms)",Interrupt chunk,Rotation relative to gripper,0.46,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 62 (200.00 ms)",Continue chunk,Rotation relative to gripper,19.51,°
+Tactile interruption trace,OpenViTac,"Block v1, seed 10046, step 62 (200.00 ms)",Interrupt chunk,Rotation relative to gripper,0.47,°

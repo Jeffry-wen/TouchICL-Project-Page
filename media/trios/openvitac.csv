@@ -1,0 +1,154 @@
+﻿Dataset,Task,Case,Seed,TouchICL,TacTalent,GPT-GEAR,Video ID
+OpenViTac,Empty can selection,can_empty_select_fanta,10000,Success,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_fanta,10001,Success,Failure,Success,
+OpenViTac,Empty can selection,can_empty_select_fanta,10003,Success,Failure,Success,
+OpenViTac,Empty can selection,can_empty_select_fanta,10005,Failure,Success,Failure,openvitac-can_empty_select_fanta-10005
+OpenViTac,Empty can selection,can_empty_select_fanta,10006,Success,Failure,Failure,
+OpenViTac,Empty can selection,can_empty_select_fanta,10008,Success,Failure,Failure,
+OpenViTac,Empty can selection,can_empty_select_fanta,10010,Success,Failure,Failure,
+OpenViTac,Empty can selection,can_empty_select_fanta,10025,Success,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_fanta,10026,Success,Failure,Success,
+OpenViTac,Empty can selection,can_empty_select_fanta,10038,Success,Failure,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10002,Failure,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10004,Success,Failure,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10007,Success,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10009,Success,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10011,Failure,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10014,Success,Success,Failure,openvitac-can_empty_select_pepsi-10014
+OpenViTac,Empty can selection,can_empty_select_pepsi,10030,Success,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10034,Success,Success,Failure,
+OpenViTac,Empty can selection,can_empty_select_pepsi,10037,Success,Failure,Failure,openvitac-can_empty_select_pepsi-10037
+OpenViTac,Empty can selection,can_empty_select_pepsi,10038,Success,Success,Failure,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10000,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10001,Failure,Success,Success,openvitac-grasp_fragile_chip-10001
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10002,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10003,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10004,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10005,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10006,Success,Success,Success,openvitac-grasp_fragile_chip-10006
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10007,Success,Success,Failure,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10008,Success,Success,Failure,openvitac-grasp_fragile_chip-10008
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10009,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10010,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10015,Success,Success,Failure,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10022,Success,Success,Failure,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10057,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10061,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10067,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10075,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10082,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10095,Success,Success,Success,
+OpenViTac,Fragile chip transfer,grasp_fragile_chip,10099,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_hard,10002,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_hard,10003,Success,Success,Success,openvitac-hardness_classify_hard-10003
+OpenViTac,Hardness sorting,hardness_classify_hard,10005,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_hard,10006,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_hard,10026,Success,Success,Success,openvitac-hardness_classify_hard-10026
+OpenViTac,Hardness sorting,hardness_classify_hard,10027,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_hard,10040,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10000,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10001,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10004,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10007,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10024,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10032,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10044,Success,Success,Success,
+OpenViTac,Hardness sorting,hardness_classify_soft,10048,Success,Success,Success,
+OpenViTac,USB transfer,insert_USB,10009,Success,Failure,Success,openvitac-insert_usb-10009
+OpenViTac,USB transfer,insert_USB,10026,Success,Success,Success,openvitac-insert_usb-10026
+OpenViTac,USB transfer,insert_USB,10029,Success,Success,Success,openvitac-insert_usb-10029
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10000,Failure,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10003,Success,Success,Failure,openvitac-insert_block_v1_cube_layout_014-10003
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10004,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10005,Success,Failure,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10007,Success,Failure,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10008,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10010,Success,Failure,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10012,Success,Success,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10036,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_014,10046,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10001,Success,Failure,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10002,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10006,Success,Failure,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10009,Success,Failure,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10011,Success,Failure,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10013,Success,Success,Success,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10016,Success,Failure,Failure,openvitac-insert_block_v1_cube_layout_132-10016
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10026,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10028,Success,Success,Failure,
+OpenViTac,Cube insertion,insert_block_v1_cube_layout_132,10038,Success,Success,Success,openvitac-insert_block_v1_cube_layout_132-10038
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10000,Success,Failure,Failure,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10002,Success,Success,Success,openvitac-insert_block_v2_cube_layout_014-10002
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10004,Success,Failure,Failure,openvitac-insert_block_v2_cube_layout_014-10004
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10005,Success,Success,Failure,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10007,Success,Success,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10009,Success,Success,Failure,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10012,Success,Success,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10021,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10036,Failure,Success,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_014,10038,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10001,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10003,Success,Failure,Failure,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10006,Success,Success,Success,openvitac-insert_block_v2_cube_layout_132-10006
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10008,Failure,Success,Failure,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10010,Success,Failure,Failure,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10011,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10013,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10016,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10018,Success,Failure,Success,
+OpenViTac,Cube alignment,insert_block_v2_cube_layout_132,10045,Success,Failure,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10000,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10003,Failure,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10006,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10008,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10009,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10011,Failure,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10016,Success,Success,Success,openvitac-insert_block_v2_half_cylinder_layout_014-10016
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10034,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10035,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_014,10046,Failure,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10001,Success,Success,Success,openvitac-insert_block_v2_half_cylinder_layout_132-10001
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10002,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10004,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10005,Success,Failure,Success,openvitac-insert_block_v2_half_cylinder_layout_132-10005
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10007,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10010,Success,Failure,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10012,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10013,Failure,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10019,Success,Success,Success,
+OpenViTac,Half cylinder insertion,insert_block_v2_half_cylinder_layout_132,10026,Success,Success,Success,
+OpenViTac,Hexagonal slot,insert_block_v2_hexagon_layout_014,10013,Success,Failure,Success,openvitac-insert_block_v2_hexagon_layout_014-10013
+OpenViTac,Hexagonal slot,insert_block_v2_hexagon_layout_014,10017,Success,Success,Success,openvitac-insert_block_v2_hexagon_layout_014-10017
+OpenViTac,Hexagonal slot,insert_block_v2_hexagon_layout_132,10005,Success,Success,Success,openvitac-insert_block_v2_hexagon_layout_132-10005
+OpenViTac,Drawer opening,pull_drawer,10004,Success,Success,Success,openvitac-pull_drawer-10004
+OpenViTac,Drawer opening,pull_drawer,10018,Success,Success,Success,openvitac-pull_drawer-10018
+OpenViTac,Drawer opening,pull_drawer,10039,Success,Success,Success,openvitac-pull_drawer-10039
+OpenViTac,Surface sorting,roughness_classify_rough,10001,Success,Success,Success,
+OpenViTac,Surface sorting,roughness_classify_smooth,10015,Success,Success,Success,openvitac-roughness_classify_smooth-10015
+OpenViTac,Surface sorting,roughness_classify_smooth,10017,Success,Success,Success,openvitac-roughness_classify_smooth-10017
+OpenViTac,Rough block retrieval,roughness_regrasp_left,10002,Success,Success,Success,openvitac-roughness_regrasp_left-10002
+OpenViTac,Rough block retrieval,roughness_regrasp_left,10008,Success,Success,Success,openvitac-roughness_regrasp_left-10008
+OpenViTac,Rough block retrieval,roughness_regrasp_right,10000,Success,Success,Success,
+OpenViTac,Meshing two gears,turn_gear_pair,10011,Success,Success,Success,openvitac-turn_gear_pair-10011
+OpenViTac,Meshing two gears,turn_gear_pair,10026,Success,Success,Success,openvitac-turn_gear_pair-10026
+OpenViTac,Meshing two gears,turn_gear_pair,10030,Success,Success,Success,openvitac-turn_gear_pair-10030
+OpenViTac,Weight sorting,weight_classify_heavy,10004,Failure,Failure,Failure,
+OpenViTac,Weight sorting,weight_classify_heavy,10006,Failure,Success,Failure,openvitac-weight_classify_heavy-10006
+OpenViTac,Weight sorting,weight_classify_heavy,10009,Failure,Failure,Failure,
+OpenViTac,Weight sorting,weight_classify_heavy,10011,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_heavy,10013,Success,Success,Failure,
+OpenViTac,Weight sorting,weight_classify_heavy,10016,Success,Success,Failure,
+OpenViTac,Weight sorting,weight_classify_heavy,10028,Success,Success,Failure,
+OpenViTac,Weight sorting,weight_classify_heavy,10034,Failure,Failure,Failure,
+OpenViTac,Weight sorting,weight_classify_heavy,10038,Success,Failure,Success,openvitac-weight_classify_heavy-10038
+OpenViTac,Weight sorting,weight_classify_heavy,10047,Failure,Failure,Failure,
+OpenViTac,Weight sorting,weight_classify_light,10000,Success,Success,Success,openvitac-weight_classify_light-10000
+OpenViTac,Weight sorting,weight_classify_light,10001,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_light,10002,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_light,10003,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_light,10005,Success,Failure,Success,
+OpenViTac,Weight sorting,weight_classify_light,10007,Success,Failure,Success,
+OpenViTac,Weight sorting,weight_classify_light,10008,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_light,10010,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_light,10012,Success,Success,Success,
+OpenViTac,Weight sorting,weight_classify_light,10025,Failure,Failure,Failure,

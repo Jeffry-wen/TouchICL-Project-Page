@@ -1,0 +1,1934 @@
+[
+  {
+    "id": "gears",
+    "title": "Gear assembly",
+    "benchmark": "OpenViTac",
+    "seed": 10070,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/gears-ours.mp4?v=d8d91af1de",
+      "poster": "media/compare/gears-ours.jpg?v=76f26af242",
+      "duration": 6.577,
+      "outcome": "Success",
+      "seed": 10070,
+      "steps": 171,
+      "decisions": 26
+    },
+    "theirs": {
+      "src": "media/compare/gears-theirs.mp4?v=3ea774cf00",
+      "poster": "media/compare/gears-theirs.jpg?v=72d4cdf16c",
+      "duration": 3.692,
+      "outcome": "Success",
+      "seed": 10070,
+      "steps": 96,
+      "decisions": 11
+    },
+    "description": "Both methods seat the red gear and turn the pair. TouchICL takes 171 control steps and TacTalent takes 96.",
+    "pairing": "same"
+  },
+  {
+    "id": "t2-mount",
+    "title": "Gear placement on a conveyor",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-mount-ours.mp4",
+      "poster": "media/compare/t2-mount-ours.jpg",
+      "duration": 9.3333,
+      "seed": 10012,
+      "steps": 224,
+      "decisions": 20,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-mount-theirs.mp4",
+      "poster": "media/compare/t2-mount-theirs.jpg",
+      "duration": 15.8333,
+      "seed": 10012,
+      "steps": 380,
+      "decisions": 87,
+      "outcome": "Failure"
+    },
+    "description": "Line up a gear with its post as the base travels past the arm.",
+    "pairing": "same",
+    "task": "dynamic9",
+    "seed": 10012
+  },
+  {
+    "id": "u2-hdmi-2",
+    "title": "HDMI insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-hdmi-2-ours.mp4",
+      "poster": "media/compare/u2-hdmi-2-ours.jpg",
+      "duration": 12.781,
+      "outcome": "Success",
+      "seed": 1000002,
+      "steps": 205
+    },
+    "theirs": {
+      "src": "media/compare/u2-hdmi-2-theirs.mp4",
+      "poster": "media/compare/u2-hdmi-2-theirs.jpg",
+      "duration": 16.75,
+      "outcome": "Failure",
+      "seed": 1000002,
+      "steps": 267
+    },
+    "description": "The gripper lifts and rotates the plug during the GPT-GEAR attempt. TouchICL seats the connector.",
+    "seed": 1000002,
+    "pairing": "same"
+  },
+  {
+    "id": "o2-usb",
+    "title": "USB insertion",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "TouchICL seats the plug. In the other layout, the metal tip remains above the red socket.",
+    "ours": {
+      "src": "media/compare/o2-usb-ours.mp4?v=fc3d54a55b",
+      "poster": "media/compare/o2-usb-ours.jpg?v=dc53cfc2aa",
+      "duration": 6.273,
+      "outcome": "Success",
+      "seed": 10001,
+      "steps": 138,
+      "decisions": 17
+    },
+    "theirs": {
+      "src": "media/compare/o2-usb-theirs.mp4",
+      "poster": "media/compare/o2-usb-theirs.jpg",
+      "duration": 13.636,
+      "outcome": "Failure",
+      "seed": 10009,
+      "steps": 300,
+      "decisions": 60
+    },
+    "pairing": "different"
+  },
+  {
+    "id": "t2-fixture",
+    "title": "Gear alignment",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-fixture-ours.mp4",
+      "poster": "media/compare/t2-fixture-ours.jpg",
+      "duration": 5.5417,
+      "seed": 10014,
+      "steps": 133,
+      "decisions": 12,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-fixture-theirs.mp4",
+      "poster": "media/compare/t2-fixture-theirs.jpg",
+      "duration": 10.4167,
+      "seed": 10014,
+      "steps": 250,
+      "decisions": 50,
+      "outcome": "Failure"
+    },
+    "description": "Pick up the gear and fit its bore over a post on the white base.",
+    "seed": 10014,
+    "pairing": "same",
+    "task": "precision3",
+    "recoveryClip": "gear-seat"
+  },
+  {
+    "id": "u2-tube-3",
+    "title": "Tube insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/u2-tube-3-ours.mp4",
+      "poster": "media/compare/u2-tube-3-ours.jpg",
+      "duration": 4.556,
+      "outcome": "Success",
+      "seed": 1000003,
+      "steps": 41,
+      "decisions": 3
+    },
+    "theirs": {
+      "src": "media/compare/u2-tube-3-theirs.mp4",
+      "poster": "media/compare/u2-tube-3-theirs.jpg",
+      "duration": 6.611,
+      "outcome": "Failure",
+      "seed": 1000008,
+      "steps": 60,
+      "decisions": 12
+    },
+    "description": "The wrist view shows the tube approaching the small opening in the sloped face.",
+    "pairing": "different"
+  },
+  {
+    "id": "o2-light",
+    "title": "Light block sorting",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The light block belongs on the blue pad. TacTalent leaves it on yellow.",
+    "ours": {
+      "src": "media/compare/o2-light-ours.mp4?v=ccf743d676",
+      "poster": "media/compare/o2-light-ours.jpg?v=42acd64f6e",
+      "duration": 4.688,
+      "outcome": "Success",
+      "seed": 10012,
+      "steps": 75,
+      "decisions": 8
+    },
+    "theirs": {
+      "src": "media/compare/o2-light-theirs.mp4",
+      "poster": "media/compare/o2-light-theirs.jpg",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 10007,
+      "steps": 200,
+      "decisions": 40
+    },
+    "pairing": "different"
+  },
+  {
+    "id": "t2-grip",
+    "title": "Golf ball retrieval",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-grip-ours.mp4",
+      "poster": "media/compare/t2-grip-ours.jpg",
+      "duration": 5.625,
+      "seed": 10012,
+      "steps": 135,
+      "decisions": 12,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-grip-theirs.mp4",
+      "poster": "media/compare/t2-grip-theirs.jpg",
+      "duration": 19.3333,
+      "seed": 10012,
+      "steps": 464,
+      "decisions": 95,
+      "outcome": "Failure"
+    },
+    "description": "Retrieve the golf ball from the tray.",
+    "pairing": "same",
+    "task": "recog1",
+    "seed": 10012
+  },
+  {
+    "id": "u2-can-63",
+    "title": "Can lifting",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-can-63-ours.mp4",
+      "poster": "media/compare/u2-can-63-ours.jpg",
+      "duration": 6.042,
+      "outcome": "Success",
+      "seed": 1000063,
+      "steps": 73
+    },
+    "theirs": {
+      "src": "media/compare/u2-can-63-theirs.mp4",
+      "poster": "media/compare/u2-can-63-theirs.jpg",
+      "duration": 10.667,
+      "outcome": "Failure",
+      "seed": 1000005,
+      "steps": 127
+    },
+    "description": "The can starts on its side. TouchICL lifts it clear of the table and rotates it upright.",
+    "pairing": "different"
+  },
+  {
+    "id": "o2-chip",
+    "title": "Fragile chip transfer",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both methods place the fragile chip on the dish. The scoring rule accepts a stable placement even before the gripper releases the chip.",
+    "seed": 10004,
+    "ours": {
+      "src": "media/compare/o2-chip-ours.mp4?v=a818e2e074",
+      "poster": "media/compare/o2-chip-ours.jpg?v=77e8c01e1a",
+      "duration": 5.438,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 87,
+      "decisions": 10
+    },
+    "theirs": {
+      "src": "media/compare/o2-chip-theirs.mp4",
+      "poster": "media/compare/o2-chip-theirs.jpg",
+      "duration": 10.875,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 175,
+      "decisions": 19
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "hdmi",
+    "title": "HDMI insertion",
+    "benchmark": "UniVTAC",
+    "seed": 1000000,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/hdmi-ours.mp4",
+      "poster": "media/compare/hdmi-ours.jpg",
+      "duration": 5.417,
+      "outcome": "Success",
+      "seed": 1000000,
+      "steps": 98,
+      "decisions": 11
+    },
+    "theirs": {
+      "src": "media/compare/hdmi-theirs.mp4",
+      "poster": "media/compare/hdmi-theirs.jpg",
+      "duration": 16.667,
+      "outcome": "Failure",
+      "seed": 1000000,
+      "steps": 300,
+      "decisions": 60
+    },
+    "description": "TouchICL seats the plug in 95 commands. TacTalent reaches the 300-command limit.",
+    "pairing": "same",
+    "recoveryClip": "hdmi-insertion"
+  },
+  {
+    "id": "t2-lock",
+    "title": "Key insertion on a conveyor",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-lock-ours.mp4",
+      "poster": "media/compare/t2-lock-ours.jpg",
+      "duration": 7.125,
+      "seed": 10007,
+      "steps": 171,
+      "decisions": 12,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-lock-theirs.mp4",
+      "poster": "media/compare/t2-lock-theirs.jpg",
+      "duration": 17.3333,
+      "seed": 10007,
+      "steps": 416,
+      "decisions": 84,
+      "outcome": "Failure"
+    },
+    "description": "Carry a key from the table and guide it into a lock on a conveyor.",
+    "seed": 10007,
+    "pairing": "same",
+    "task": "dynamic5",
+    "recoveryClip": "moving-key"
+  },
+  {
+    "id": "weight",
+    "title": "Weight sorting",
+    "benchmark": "OpenViTac",
+    "seed": 10009,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/weight-ours.mp4?v=1e427bf6fd",
+      "poster": "media/compare/weight-ours.jpg?v=dc5e10695b",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 10009,
+      "steps": 200,
+      "decisions": 16
+    },
+    "theirs": {
+      "src": "media/compare/weight-theirs.mp4",
+      "poster": "media/compare/weight-theirs.jpg",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 10009,
+      "steps": 200,
+      "decisions": 40
+    },
+    "description": "The heavy block belongs on the yellow pad. Neither method sorts it correctly in this trial.",
+    "pairing": "same"
+  },
+  {
+    "id": "t2-power",
+    "title": "Three-pin plug alignment",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-power-ours.mp4",
+      "poster": "media/compare/t2-power-ours.jpg",
+      "duration": 2.8333,
+      "seed": 10004,
+      "steps": 68,
+      "decisions": 7,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-power-theirs.mp4",
+      "poster": "media/compare/t2-power-theirs.jpg",
+      "duration": 11.9583,
+      "seed": 10004,
+      "steps": 287,
+      "decisions": 60,
+      "outcome": "Failure"
+    },
+    "description": "Guide three pins into a socket and check the seated plug.",
+    "pairing": "same",
+    "task": "precision4",
+    "seed": 10004,
+    "recoveryClip": "three-pin"
+  },
+  {
+    "id": "u2-hole-3",
+    "title": "Hidden-angle insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-hole-3-ours.mp4",
+      "poster": "media/compare/u2-hole-3-ours.jpg",
+      "duration": 6.364,
+      "outcome": "Success",
+      "seed": 1000003,
+      "steps": 70
+    },
+    "theirs": {
+      "src": "media/compare/u2-hole-3-theirs.mp4",
+      "poster": "media/compare/u2-hole-3-theirs.jpg",
+      "duration": 6.636,
+      "outcome": "Failure",
+      "seed": 1000003,
+      "steps": 72
+    },
+    "description": "Watch the two grippers tilt in opposite directions as they probe the purple block.",
+    "seed": 1000003,
+    "pairing": "same"
+  },
+  {
+    "id": "moving-usb",
+    "title": "Moving USB socket",
+    "benchmark": "TacMind",
+    "seed": 10001,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/moving-usb-ours.mp4",
+      "poster": "media/compare/moving-usb-ours.jpg",
+      "duration": 8.9583,
+      "seed": 10001,
+      "steps": 215,
+      "decisions": 15,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/moving-usb-theirs.mp4",
+      "poster": "media/compare/moving-usb-theirs.jpg",
+      "duration": 3.9167,
+      "seed": 10001,
+      "steps": 94,
+      "decisions": 19,
+      "outcome": "Success"
+    },
+    "description": "Bring a held USB plug into line with a traveling socket.",
+    "pairing": "same",
+    "task": "dynamic2"
+  },
+  {
+    "id": "shelf",
+    "title": "Bottle placement",
+    "benchmark": "UniVTAC",
+    "seed": 1000000,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/shelf-ours.mp4",
+      "poster": "media/compare/shelf-ours.jpg",
+      "duration": 8.867,
+      "outcome": "Success",
+      "seed": 1000000,
+      "steps": 133,
+      "decisions": 6
+    },
+    "theirs": {
+      "src": "media/compare/shelf-theirs.mp4",
+      "poster": "media/compare/shelf-theirs.jpg",
+      "duration": 12.433,
+      "outcome": "Success",
+      "seed": 1000000,
+      "steps": 187,
+      "decisions": 19
+    },
+    "description": "Both robots place the bottle on the shelf. TouchICL uses 6 model calls and TacTalent uses 19.",
+    "pairing": "same"
+  },
+  {
+    "id": "o2-cube",
+    "title": "Square slot",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "TouchICL aligns the cube with the square opening and completes the insertion. TacTalent does not.",
+    "seed": 10003,
+    "ours": {
+      "src": "media/compare/o2-cube-ours.mp4?v=5b6bb32006",
+      "poster": "media/compare/o2-cube-ours.jpg?v=7bafa85f59",
+      "duration": 2.773,
+      "outcome": "Success",
+      "seed": 10003,
+      "steps": 61,
+      "decisions": 6
+    },
+    "theirs": {
+      "src": "media/compare/o2-cube-theirs.mp4",
+      "poster": "media/compare/o2-cube-theirs.jpg",
+      "duration": 13.636,
+      "outcome": "Failure",
+      "seed": 10003,
+      "steps": 300,
+      "decisions": 34
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "t2-keyhole",
+    "title": "Tracking a moving lock",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-keyhole-ours.mp4",
+      "poster": "media/compare/t2-keyhole-ours.jpg",
+      "duration": 5.875,
+      "seed": 10004,
+      "steps": 141,
+      "decisions": 9,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-keyhole-theirs.mp4",
+      "poster": "media/compare/t2-keyhole-theirs.jpg",
+      "duration": 17.3333,
+      "seed": 10004,
+      "steps": 416,
+      "decisions": 84,
+      "outcome": "Failure"
+    },
+    "description": "Carry a key from the table and guide it into a lock on a conveyor.",
+    "pairing": "same",
+    "task": "dynamic5",
+    "seed": 10004
+  },
+  {
+    "id": "u2-classify-5",
+    "title": "Texture sorting",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-classify-5-ours.mp4",
+      "poster": "media/compare/u2-classify-5-ours.jpg",
+      "duration": 1.182,
+      "outcome": "Success",
+      "seed": 1000005,
+      "steps": 13
+    },
+    "theirs": {
+      "src": "media/compare/u2-classify-5-theirs.mp4",
+      "poster": "media/compare/u2-classify-5-theirs.jpg",
+      "duration": 14.091,
+      "outcome": "Success",
+      "seed": 1000005,
+      "steps": 154
+    },
+    "description": "TouchICL moves toward the green pad. GPT-GEAR first visits the red pad before switching to green.",
+    "seed": 1000005,
+    "pairing": "same"
+  },
+  {
+    "id": "power",
+    "title": "Power plug insertion",
+    "benchmark": "TacMind",
+    "seed": 10001,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/power-ours.mp4",
+      "poster": "media/compare/power-ours.jpg",
+      "duration": 2.75,
+      "seed": 10001,
+      "steps": 66,
+      "decisions": 5,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/power-theirs.mp4",
+      "poster": "media/compare/power-theirs.jpg",
+      "duration": 11.9583,
+      "seed": 10001,
+      "steps": 287,
+      "decisions": 58,
+      "outcome": "Failure"
+    },
+    "description": "Guide three pins into a socket and check the seated plug.",
+    "pairing": "same",
+    "task": "precision4"
+  },
+  {
+    "id": "t2-tube",
+    "title": "Moving tube holder",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-tube-ours.mp4",
+      "poster": "media/compare/t2-tube-ours.jpg",
+      "duration": 7.0,
+      "seed": 10015,
+      "steps": 168,
+      "decisions": 14,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-tube-theirs.mp4",
+      "poster": "media/compare/t2-tube-theirs.jpg",
+      "duration": 15.4167,
+      "seed": 10015,
+      "steps": 370,
+      "decisions": 84,
+      "outcome": "Failure"
+    },
+    "description": "Transfer a test tube into an angled opening on the moving platform.",
+    "pairing": "same",
+    "task": "dynamic3",
+    "seed": 10015
+  },
+  {
+    "id": "o2-fanta",
+    "title": "Empty orange can",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "TouchICL puts the empty orange can in the basket. TacTalent selects the blue can.",
+    "seed": 10003,
+    "ours": {
+      "src": "media/compare/o2-fanta-ours.mp4?v=d10fac55e1",
+      "poster": "media/compare/o2-fanta-ours.jpg?v=ba6c0bb763",
+      "duration": 5.607,
+      "outcome": "Success",
+      "seed": 10003,
+      "steps": 157,
+      "decisions": 14
+    },
+    "theirs": {
+      "src": "media/compare/o2-fanta-theirs.mp4",
+      "poster": "media/compare/o2-fanta-theirs.jpg",
+      "duration": 14.286,
+      "outcome": "Failure",
+      "seed": 10003,
+      "steps": 400,
+      "decisions": 40
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "key",
+    "title": "Key extraction",
+    "benchmark": "UniVTAC",
+    "seed": 1000002,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/key-ours.mp4",
+      "poster": "media/compare/key-ours.jpg",
+      "duration": 11.062,
+      "outcome": "Success",
+      "seed": 1000002,
+      "steps": 177,
+      "decisions": 15
+    },
+    "theirs": {
+      "src": "media/compare/key-theirs.mp4",
+      "poster": "media/compare/key-theirs.jpg",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 1000002,
+      "steps": 200,
+      "decisions": 40
+    },
+    "description": "TouchICL pulls the key free. TacTalent reaches the end of its 200-step trial.",
+    "pairing": "same"
+  },
+  {
+    "id": "can",
+    "title": "Empty can selection",
+    "benchmark": "OpenViTac",
+    "seed": 10004,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/can-ours.mp4?v=adc95ef23a",
+      "poster": "media/compare/can-ours.jpg?v=c4cf9fca9d",
+      "duration": 4.846,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 126,
+      "decisions": 16
+    },
+    "theirs": {
+      "src": "media/compare/can-theirs.mp4",
+      "poster": "media/compare/can-theirs.jpg",
+      "duration": 15.385,
+      "outcome": "Failure",
+      "seed": 10004,
+      "steps": 400,
+      "decisions": 40
+    },
+    "description": "The blue can is empty. TouchICL puts it in the basket, while TacTalent picks the orange can.",
+    "pairing": "same"
+  },
+  {
+    "id": "lift-can",
+    "title": "Can lifting",
+    "benchmark": "UniVTAC",
+    "seed": 1000001,
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/lift-can-ours.mp4",
+      "poster": "media/compare/lift-can-ours.jpg",
+      "duration": 7.375,
+      "outcome": "Success",
+      "seed": 1000001,
+      "steps": 89
+    },
+    "theirs": {
+      "src": "media/compare/lift-can-theirs.mp4",
+      "poster": "media/compare/lift-can-theirs.jpg",
+      "duration": 6.75,
+      "outcome": "Failure",
+      "seed": 1000001,
+      "steps": 80
+    },
+    "description": "TouchICL lifts the can upright. In the GPT-GEAR run, the can stays on the table.",
+    "pairing": "same"
+  },
+  {
+    "id": "half",
+    "title": "Half-cylinder insertion",
+    "benchmark": "OpenViTac",
+    "seed": 10010,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/half-ours.mp4?v=916299c192",
+      "poster": "media/compare/half-ours.jpg?v=f0d00ad357",
+      "duration": 8.545,
+      "outcome": "Success",
+      "seed": 10010,
+      "steps": 188,
+      "decisions": 39
+    },
+    "theirs": {
+      "src": "media/compare/half-theirs.mp4",
+      "poster": "media/compare/half-theirs.jpg",
+      "duration": 13.636,
+      "outcome": "Failure",
+      "seed": 10010,
+      "steps": 300,
+      "decisions": 37
+    },
+    "description": "The gripper has to orient the flat edge of the blue block to match the opening.",
+    "pairing": "same"
+  },
+  {
+    "id": "peg",
+    "title": "Peg retrieval",
+    "benchmark": "TacMind",
+    "seed": 10006,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/peg-ours.mp4",
+      "poster": "media/compare/peg-ours.jpg",
+      "duration": 10.1667,
+      "seed": 10006,
+      "steps": 244,
+      "decisions": 17,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/peg-theirs.mp4",
+      "poster": "media/compare/peg-theirs.jpg",
+      "duration": 20.625,
+      "seed": 10006,
+      "steps": 495,
+      "decisions": 101,
+      "outcome": "Failure"
+    },
+    "description": "Lift a horizontal peg from the box and turn it upright for insertion.",
+    "pairing": "same",
+    "task": "recog8"
+  },
+  {
+    "id": "hole",
+    "title": "Hidden-angle insertion",
+    "benchmark": "UniVTAC",
+    "seed": 1000001,
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/hole-ours.mp4",
+      "poster": "media/compare/hole-ours.jpg",
+      "duration": 5.792,
+      "outcome": "Success",
+      "seed": 1000001,
+      "steps": 70
+    },
+    "theirs": {
+      "src": "media/compare/hole-theirs.mp4",
+      "poster": "media/compare/hole-theirs.jpg",
+      "duration": 6.833,
+      "outcome": "Failure",
+      "seed": 1000001,
+      "steps": 81
+    },
+    "description": "Both tubes start upright. The hidden channel inside the purple block slopes to the left.",
+    "pairing": "same"
+  },
+  {
+    "id": "hexagon",
+    "title": "Hexagon insertion",
+    "benchmark": "OpenViTac",
+    "seed": 10003,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/hexagon-ours.mp4?v=d30a2301b8",
+      "poster": "media/compare/hexagon-ours.jpg?v=d6ad2508be",
+      "duration": 3.636,
+      "outcome": "Success",
+      "seed": 10003,
+      "steps": 80,
+      "decisions": 8
+    },
+    "theirs": {
+      "src": "media/compare/hexagon-theirs.mp4",
+      "poster": "media/compare/hexagon-theirs.jpg",
+      "duration": 13.636,
+      "outcome": "Failure",
+      "seed": 10003,
+      "steps": 300,
+      "decisions": 32
+    },
+    "description": "The red block must line up with the hexagonal opening before it can slide into the yellow box.",
+    "pairing": "same"
+  },
+  {
+    "id": "tube",
+    "title": "Tube insertion",
+    "benchmark": "UniVTAC",
+    "seed": 1000037,
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/tube-ours.mp4",
+      "poster": "media/compare/tube-ours.jpg",
+      "duration": 7.167,
+      "outcome": "Success",
+      "seed": 1000037,
+      "steps": 65,
+      "decisions": 5
+    },
+    "theirs": {
+      "src": "media/compare/tube-theirs.mp4",
+      "poster": "media/compare/tube-theirs.jpg",
+      "duration": 6.389,
+      "outcome": "Failure",
+      "seed": 1000037,
+      "steps": 58,
+      "decisions": 12
+    },
+    "description": "A 20 mm tube has to fit into a 20.5 mm hole on an inclined surface.",
+    "pairing": "same"
+  },
+  {
+    "id": "u2-can-68",
+    "title": "Can lifting",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-can-68-ours.mp4",
+      "poster": "media/compare/u2-can-68-ours.jpg",
+      "duration": 9.417,
+      "outcome": "Success",
+      "seed": 1000068,
+      "steps": 113
+    },
+    "theirs": {
+      "src": "media/compare/u2-can-68-theirs.mp4",
+      "poster": "media/compare/u2-can-68-theirs.jpg",
+      "duration": 10.167,
+      "outcome": "Failure",
+      "seed": 1000068,
+      "steps": 121
+    },
+    "description": "TouchICL lifts and rotates the can. The can falls back onto its side in the GPT-GEAR run.",
+    "seed": 1000068,
+    "pairing": "same"
+  },
+  {
+    "id": "u2-tube-46",
+    "title": "Tube insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/u2-tube-46-ours.mp4",
+      "poster": "media/compare/u2-tube-46-ours.jpg",
+      "duration": 5.667,
+      "outcome": "Success",
+      "seed": 1000046,
+      "steps": 51,
+      "decisions": 3
+    },
+    "theirs": {
+      "src": "media/compare/u2-tube-46-theirs.mp4",
+      "poster": "media/compare/u2-tube-46-theirs.jpg",
+      "duration": 6.833,
+      "outcome": "Failure",
+      "seed": 1000071,
+      "steps": 62,
+      "decisions": 13
+    },
+    "description": "The tube and opening differ in diameter by just half a millimeter.",
+    "pairing": "different"
+  },
+  {
+    "id": "t2-usb",
+    "title": "Moving USB port",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-usb-ours.mp4",
+      "poster": "media/compare/t2-usb-ours.jpg",
+      "duration": 8.5833,
+      "seed": 10004,
+      "steps": 206,
+      "decisions": 13,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-usb-theirs.mp4",
+      "poster": "media/compare/t2-usb-theirs.jpg",
+      "duration": 14.2917,
+      "seed": 10004,
+      "steps": 343,
+      "decisions": 69,
+      "outcome": "Failure"
+    },
+    "description": "Bring a held USB plug into line with a traveling socket.",
+    "pairing": "same",
+    "task": "dynamic2",
+    "seed": 10004
+  },
+  {
+    "id": "u2-key-3",
+    "title": "Key extraction",
+    "benchmark": "UniVTAC",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/u2-key-3-ours.mp4",
+      "poster": "media/compare/u2-key-3-ours.jpg",
+      "duration": 6.786,
+      "outcome": "Success",
+      "seed": 1000003,
+      "steps": 95,
+      "decisions": 6
+    },
+    "theirs": {
+      "src": "media/compare/u2-key-3-theirs.mp4",
+      "poster": "media/compare/u2-key-3-theirs.jpg",
+      "duration": 14.286,
+      "outcome": "Failure",
+      "seed": 1000050,
+      "steps": 200,
+      "decisions": 40
+    },
+    "description": "The key must rotate before it can slide out of the purple lock.",
+    "pairing": "different"
+  },
+  {
+    "id": "o2-drawer",
+    "title": "Drawer opening",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both arms pull the upper drawer open. Watch how far the handle travels with each pull.",
+    "seed": 10002,
+    "ours": {
+      "src": "media/compare/o2-drawer-ours.mp4?v=c6dd23bafd",
+      "poster": "media/compare/o2-drawer-ours.jpg?v=702e7b6430",
+      "duration": 6.0,
+      "outcome": "Success",
+      "seed": 10002,
+      "steps": 72,
+      "decisions": 6
+    },
+    "theirs": {
+      "src": "media/compare/o2-drawer-theirs.mp4",
+      "poster": "media/compare/o2-drawer-theirs.jpg",
+      "duration": 7.333,
+      "outcome": "Success",
+      "seed": 10002,
+      "steps": 88,
+      "decisions": 18
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "u2-shelf-1",
+    "title": "Bottle placement",
+    "benchmark": "UniVTAC",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/u2-shelf-1-ours.mp4",
+      "poster": "media/compare/u2-shelf-1-ours.jpg",
+      "duration": 7.5,
+      "outcome": "Success",
+      "seed": 1000001,
+      "steps": 113,
+      "decisions": 7
+    },
+    "theirs": {
+      "src": "media/compare/u2-shelf-1-theirs.mp4",
+      "poster": "media/compare/u2-shelf-1-theirs.jpg",
+      "duration": 14.7,
+      "outcome": "Success",
+      "seed": 1000006,
+      "steps": 221,
+      "decisions": 23
+    },
+    "description": "Both grippers tilt the bottle to fit it through the shelf opening and then stand it upright.",
+    "pairing": "different"
+  },
+  {
+    "id": "o2-cylinder",
+    "title": "Curved slot",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The flat face of the blue block has to align with the straight edge of the slot.",
+    "ours": {
+      "src": "media/compare/o2-cylinder-ours.mp4?v=16bc341eb2",
+      "poster": "media/compare/o2-cylinder-ours.jpg?v=2505321f37",
+      "duration": 2.958,
+      "outcome": "Success",
+      "seed": 10007,
+      "steps": 71,
+      "decisions": 9
+    },
+    "theirs": {
+      "src": "media/compare/o2-cylinder-theirs.mp4",
+      "poster": "media/compare/o2-cylinder-theirs.jpg",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 10005,
+      "steps": 300,
+      "decisions": 33
+    },
+    "pairing": "different"
+  },
+  {
+    "id": "o2-gear",
+    "title": "Gear rotation",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both robots seat the red gear on its post and turn the pair.",
+    "seed": 10003,
+    "ours": {
+      "src": "media/compare/o2-gear-ours.mp4?v=d66636c027",
+      "poster": "media/compare/o2-gear-ours.jpg?v=34a8d17ee8",
+      "duration": 4.312,
+      "outcome": "Success",
+      "seed": 10003,
+      "steps": 69,
+      "decisions": 7
+    },
+    "theirs": {
+      "src": "media/compare/o2-gear-theirs.mp4",
+      "poster": "media/compare/o2-gear-theirs.jpg",
+      "duration": 9.188,
+      "outcome": "Success",
+      "seed": 10003,
+      "steps": 147,
+      "decisions": 15
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "u2-hole-14",
+    "title": "Hidden-angle insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-hole-14-ours.mp4",
+      "poster": "media/compare/u2-hole-14-ours.jpg",
+      "duration": 5.318,
+      "outcome": "Success",
+      "seed": 1000014,
+      "steps": 59
+    },
+    "theirs": {
+      "src": "media/compare/u2-hole-14-theirs.mp4",
+      "poster": "media/compare/u2-hole-14-theirs.jpg",
+      "duration": 8.182,
+      "outcome": "Failure",
+      "seed": 1000017,
+      "steps": 89
+    },
+    "description": "The opening is visible from above, but the direction of the channel is hidden inside the block.",
+    "pairing": "different"
+  },
+  {
+    "id": "t2-caps",
+    "title": "Cap sorting",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-caps-ours.mp4",
+      "poster": "media/compare/t2-caps-ours.jpg",
+      "duration": 6.9167,
+      "seed": 10000,
+      "steps": 166,
+      "decisions": 11,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-caps-theirs.mp4",
+      "poster": "media/compare/t2-caps-theirs.jpg",
+      "duration": 20.9167,
+      "seed": 10000,
+      "steps": 502,
+      "decisions": 103,
+      "outcome": "Success"
+    },
+    "description": "Find the ribbed cap in the tray and transfer it to the bowl.",
+    "seed": 10000,
+    "pairing": "same",
+    "task": "recog3"
+  },
+  {
+    "id": "o2-offset",
+    "title": "Cube alignment",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Neither cube enters the square opening. The two trials use different seeds.",
+    "ours": {
+      "src": "media/compare/o2-offset-ours.mp4?v=2cd19ec749",
+      "poster": "media/compare/o2-offset-ours.jpg?v=32c746392e",
+      "duration": 11.111,
+      "outcome": "Failure",
+      "seed": 10000,
+      "steps": 200,
+      "decisions": 21
+    },
+    "theirs": {
+      "src": "media/compare/o2-offset-theirs.mp4",
+      "poster": "media/compare/o2-offset-theirs.jpg",
+      "duration": 11.111,
+      "outcome": "Failure",
+      "seed": 10005,
+      "steps": 200,
+      "decisions": 21
+    },
+    "pairing": "different"
+  },
+  {
+    "id": "u2-tube-64",
+    "title": "Tube insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-tube-64-ours.mp4",
+      "poster": "media/compare/u2-tube-64-ours.jpg",
+      "duration": 6.611,
+      "outcome": "Success",
+      "seed": 1000064,
+      "steps": 60
+    },
+    "theirs": {
+      "src": "media/compare/u2-tube-64-theirs.mp4",
+      "poster": "media/compare/u2-tube-64-theirs.jpg",
+      "duration": 5.889,
+      "outcome": "Failure",
+      "seed": 1000064,
+      "steps": 52
+    },
+    "description": "TouchICL guides the black tube into the inclined opening. The GPT-GEAR trial ends early.",
+    "seed": 1000064,
+    "pairing": "same"
+  },
+  {
+    "id": "t2-handoff",
+    "title": "Key transfer",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-handoff-ours.mp4",
+      "poster": "media/compare/t2-handoff-ours.jpg",
+      "duration": 6.7917,
+      "seed": 10007,
+      "steps": 163,
+      "decisions": 12,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-handoff-theirs.mp4",
+      "poster": "media/compare/t2-handoff-theirs.jpg",
+      "duration": 28.1667,
+      "seed": 10007,
+      "steps": 676,
+      "decisions": 137,
+      "outcome": "Failure"
+    },
+    "description": "Withdraw a key from a moving lock and fit it into a fixed one.",
+    "pairing": "same",
+    "task": "dynamic6",
+    "seed": 10007
+  },
+  {
+    "id": "o2-soft",
+    "title": "Soft block sorting",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both grippers squeeze the soft block before moving it to the blue pad.",
+    "seed": 10001,
+    "ours": {
+      "src": "media/compare/o2-soft-ours.mp4?v=a35305f9e9",
+      "poster": "media/compare/o2-soft-ours.jpg?v=5796a31110",
+      "duration": 4.571,
+      "outcome": "Success",
+      "seed": 10001,
+      "steps": 32,
+      "decisions": 4
+    },
+    "theirs": {
+      "src": "media/compare/o2-soft-theirs.mp4",
+      "poster": "media/compare/o2-soft-theirs.jpg",
+      "duration": 4.857,
+      "outcome": "Success",
+      "seed": 10001,
+      "steps": 34,
+      "decisions": 7
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "u2-hdmi-6",
+    "title": "HDMI insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/u2-hdmi-6-ours.mp4",
+      "poster": "media/compare/u2-hdmi-6-ours.jpg",
+      "duration": 1.389,
+      "outcome": "Success",
+      "seed": 1000006,
+      "steps": 25,
+      "decisions": 3
+    },
+    "theirs": {
+      "src": "media/compare/u2-hdmi-6-theirs.mp4",
+      "poster": "media/compare/u2-hdmi-6-theirs.jpg",
+      "duration": 16.667,
+      "outcome": "Failure",
+      "seed": 1000002,
+      "steps": 300,
+      "decisions": 60
+    },
+    "description": "The socket leaves little room for the plug to move sideways during insertion.",
+    "pairing": "different"
+  },
+  {
+    "id": "t2-press",
+    "title": "Gear transfer from a belt",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-press-ours.mp4",
+      "poster": "media/compare/t2-press-ours.jpg",
+      "duration": 8.0,
+      "seed": 10011,
+      "steps": 192,
+      "decisions": 17,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-press-theirs.mp4",
+      "poster": "media/compare/t2-press-theirs.jpg",
+      "duration": 16.9583,
+      "seed": 10011,
+      "steps": 407,
+      "decisions": 86,
+      "outcome": "Failure"
+    },
+    "description": "Lift a gear from the moving platform and press it onto the table fixture.",
+    "pairing": "same",
+    "task": "dynamic10",
+    "seed": 10011
+  },
+  {
+    "id": "o2-heavy",
+    "title": "Heavy block sorting",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The heavy block belongs on the yellow pad. TacTalent moves it to the blue one.",
+    "ours": {
+      "src": "media/compare/o2-heavy-ours.mp4?v=98432bdcd8",
+      "poster": "media/compare/o2-heavy-ours.jpg?v=5dc590897d",
+      "duration": 6.071,
+      "outcome": "Success",
+      "seed": 10013,
+      "steps": 85,
+      "decisions": 8
+    },
+    "theirs": {
+      "src": "media/compare/o2-heavy-theirs.mp4",
+      "poster": "media/compare/o2-heavy-theirs.jpg",
+      "duration": 14.286,
+      "outcome": "Failure",
+      "seed": 10034,
+      "steps": 200,
+      "decisions": 40
+    },
+    "pairing": "different"
+  },
+  {
+    "id": "u2-bottle-89",
+    "title": "Bottle lifting",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-bottle-89-ours.mp4",
+      "poster": "media/compare/u2-bottle-89-ours.jpg",
+      "duration": 5.094,
+      "outcome": "Success",
+      "seed": 1000089,
+      "steps": 82
+    },
+    "theirs": {
+      "src": "media/compare/u2-bottle-89-theirs.mp4",
+      "poster": "media/compare/u2-bottle-89-theirs.jpg",
+      "duration": 15.688,
+      "outcome": "Success",
+      "seed": 1000004,
+      "steps": 250
+    },
+    "description": "The bottle starts on its side. Both robots raise it upright beside the purple wall.",
+    "pairing": "different"
+  },
+  {
+    "id": "t2-flat-peg",
+    "title": "Peg rotation in a box",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-flat-peg-ours.mp4",
+      "poster": "media/compare/t2-flat-peg-ours.jpg",
+      "duration": 7.5,
+      "seed": 10003,
+      "steps": 180,
+      "decisions": 13,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-flat-peg-theirs.mp4",
+      "poster": "media/compare/t2-flat-peg-theirs.jpg",
+      "duration": 20.625,
+      "seed": 10003,
+      "steps": 495,
+      "decisions": 102,
+      "outcome": "Failure"
+    },
+    "description": "Lift a horizontal peg from the box and turn it upright for insertion.",
+    "seed": 10003,
+    "pairing": "same",
+    "task": "recog8"
+  },
+  {
+    "id": "o2-hex",
+    "title": "Hexagonal slot",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The red prism clears the opening on the left. On the right it stays on the lid.",
+    "seed": 10007,
+    "ours": {
+      "src": "media/compare/o2-hex-ours.mp4?v=03260bbcd8",
+      "poster": "media/compare/o2-hex-ours.jpg?v=f82f96209d",
+      "duration": 3.25,
+      "outcome": "Success",
+      "seed": 10007,
+      "steps": 78,
+      "decisions": 6
+    },
+    "theirs": {
+      "src": "media/compare/o2-hex-theirs.mp4",
+      "poster": "media/compare/o2-hex-theirs.jpg",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 10007,
+      "steps": 300,
+      "decisions": 32
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "t2-hdmi",
+    "title": "Moving HDMI port",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-hdmi-ours.mp4",
+      "poster": "media/compare/t2-hdmi-ours.jpg",
+      "duration": 5.2083,
+      "seed": 10017,
+      "steps": 125,
+      "decisions": 10,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-hdmi-theirs.mp4",
+      "poster": "media/compare/t2-hdmi-theirs.jpg",
+      "duration": 17.0,
+      "seed": 10017,
+      "steps": 408,
+      "decisions": 84,
+      "outcome": "Failure"
+    },
+    "description": "Pick up the connector and follow the port as it travels along the belt.",
+    "seed": 10017,
+    "pairing": "same",
+    "task": "dynamic7"
+  },
+  {
+    "id": "o2-pepsi",
+    "title": "Empty blue can",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both grippers pick out the empty blue can and drop it into the basket.",
+    "seed": 10009,
+    "ours": {
+      "src": "media/compare/o2-pepsi-ours.mp4?v=6f0bd040af",
+      "poster": "media/compare/o2-pepsi-ours.jpg?v=0779b0202f",
+      "duration": 7.4,
+      "outcome": "Success",
+      "seed": 10009,
+      "steps": 148,
+      "decisions": 12
+    },
+    "theirs": {
+      "src": "media/compare/o2-pepsi-theirs.mp4",
+      "poster": "media/compare/o2-pepsi-theirs.jpg",
+      "duration": 11.9,
+      "outcome": "Success",
+      "seed": 10009,
+      "steps": 238,
+      "decisions": 24
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "o2-regrasp",
+    "title": "Grip by texture",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The two blocks look alike. Both grippers use touch to select the rough block on the left.",
+    "seed": 10004,
+    "ours": {
+      "src": "media/compare/o2-regrasp-ours.mp4?v=558bb00d60",
+      "poster": "media/compare/o2-regrasp-ours.jpg?v=a0805cc16e",
+      "duration": 5.857,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 41,
+      "decisions": 5
+    },
+    "theirs": {
+      "src": "media/compare/o2-regrasp-theirs.mp4",
+      "poster": "media/compare/o2-regrasp-theirs.jpg",
+      "duration": 4.714,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 33,
+      "decisions": 7
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "u2-can-89",
+    "title": "Can lifting",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-can-89-ours.mp4",
+      "poster": "media/compare/u2-can-89-ours.jpg",
+      "duration": 7.864,
+      "outcome": "Success",
+      "seed": 1000089,
+      "steps": 87
+    },
+    "theirs": {
+      "src": "media/compare/u2-can-89-theirs.mp4",
+      "poster": "media/compare/u2-can-89-theirs.jpg",
+      "duration": 12.364,
+      "outcome": "Failure",
+      "seed": 1000014,
+      "steps": 135
+    },
+    "description": "TouchICL rotates the can in its grasp. The can stays on the table in the GPT-GEAR trial.",
+    "pairing": "different"
+  },
+  {
+    "id": "t2-gears",
+    "title": "Fit a gear to a moving post",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-gears-ours.mp4",
+      "poster": "media/compare/t2-gears-ours.jpg",
+      "duration": 10.2917,
+      "seed": 10001,
+      "steps": 247,
+      "decisions": 19,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-gears-theirs.mp4",
+      "poster": "media/compare/t2-gears-theirs.jpg",
+      "duration": 15.8333,
+      "seed": 10001,
+      "steps": 380,
+      "decisions": 85,
+      "outcome": "Failure"
+    },
+    "description": "Line up a gear with its post as the base travels past the arm.",
+    "seed": 10001,
+    "pairing": "same",
+    "task": "dynamic9"
+  },
+  {
+    "id": "o2-smooth",
+    "title": "Smooth block sorting",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both robots place the smooth block on the blue pad.",
+    "seed": 10005,
+    "ours": {
+      "src": "media/compare/o2-smooth-ours.mp4?v=f21db35709",
+      "poster": "media/compare/o2-smooth-ours.jpg?v=123a65da21",
+      "duration": 5.0,
+      "outcome": "Success",
+      "seed": 10005,
+      "steps": 35,
+      "decisions": 5
+    },
+    "theirs": {
+      "src": "media/compare/o2-smooth-theirs.mp4",
+      "poster": "media/compare/o2-smooth-theirs.jpg",
+      "duration": 5.143,
+      "outcome": "Success",
+      "seed": 10005,
+      "steps": 36,
+      "decisions": 9
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "u2-hole-68",
+    "title": "Hidden-angle insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "GPT-GEAR",
+    "ours": {
+      "src": "media/compare/u2-hole-68-ours.mp4",
+      "poster": "media/compare/u2-hole-68-ours.jpg",
+      "duration": 5.45,
+      "outcome": "Success",
+      "seed": 1000068,
+      "steps": 55
+    },
+    "theirs": {
+      "src": "media/compare/u2-hole-68-theirs.mp4",
+      "poster": "media/compare/u2-hole-68-theirs.jpg",
+      "duration": 7.1,
+      "outcome": "Failure",
+      "seed": 1000068,
+      "steps": 70
+    },
+    "description": "The wrist view follows the tip as the tube tilts inside the block.",
+    "seed": 1000068,
+    "pairing": "same"
+  },
+  {
+    "id": "t2-threads",
+    "title": "Threaded part selection",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-threads-ours.mp4",
+      "poster": "media/compare/t2-threads-ours.jpg",
+      "duration": 5.0833,
+      "seed": 10004,
+      "steps": 122,
+      "decisions": 6,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-threads-theirs.mp4",
+      "poster": "media/compare/t2-threads-theirs.jpg",
+      "duration": 4.1667,
+      "seed": 10004,
+      "steps": 100,
+      "decisions": 21,
+      "outcome": "Success"
+    },
+    "description": "Select the cylinder with the most threads from six parts of equal size.",
+    "seed": 10004,
+    "pairing": "same",
+    "task": "recog5",
+    "recoveryClip": "thread-count"
+  },
+  {
+    "id": "o2-usb-fit",
+    "title": "USB alignment",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both plugs reach the socket. TouchICL completes the insertion in 73 control steps and TacTalent in 190.",
+    "seed": 10004,
+    "ours": {
+      "src": "media/compare/o2-usb-fit-ours.mp4?v=8b19902e8a",
+      "poster": "media/compare/o2-usb-fit-ours.jpg?v=4992f6246e",
+      "duration": 3.65,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 73,
+      "decisions": 9
+    },
+    "theirs": {
+      "src": "media/compare/o2-usb-fit-theirs.mp4",
+      "poster": "media/compare/o2-usb-fit-theirs.jpg",
+      "duration": 9.5,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 190,
+      "decisions": 38
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "u2-hdmi-1",
+    "title": "HDMI insertion",
+    "benchmark": "UniVTAC",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/u2-hdmi-1-ours.mp4",
+      "poster": "media/compare/u2-hdmi-1-ours.jpg",
+      "duration": 2.8,
+      "outcome": "Success",
+      "seed": 1000001,
+      "steps": 42,
+      "decisions": 6
+    },
+    "theirs": {
+      "src": "media/compare/u2-hdmi-1-theirs.mp4",
+      "poster": "media/compare/u2-hdmi-1-theirs.jpg",
+      "duration": 14.6,
+      "outcome": "Success",
+      "seed": 1000001,
+      "steps": 219,
+      "decisions": 44
+    },
+    "description": "Both plugs seat successfully. TouchICL uses 39 motion commands and TacTalent uses 219.",
+    "seed": 1000001,
+    "pairing": "same"
+  },
+  {
+    "id": "t2-ball",
+    "title": "Golf ball lift",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-ball-ours.mp4",
+      "poster": "media/compare/t2-ball-ours.jpg",
+      "duration": 3.7083,
+      "seed": 10003,
+      "steps": 89,
+      "decisions": 8,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-ball-theirs.mp4",
+      "poster": "media/compare/t2-ball-theirs.jpg",
+      "duration": 4.875,
+      "seed": 10003,
+      "steps": 117,
+      "decisions": 24,
+      "outcome": "Success"
+    },
+    "description": "Recenter the fingers after the ball slips back onto the rail.",
+    "seed": 10003,
+    "pairing": "same",
+    "task": "recog10"
+  },
+  {
+    "id": "o2-hard",
+    "title": "Hard block sorting",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both robots identify the hard block and move it to the yellow pad.",
+    "seed": 10005,
+    "ours": {
+      "src": "media/compare/o2-hard-ours.mp4?v=35ed425428",
+      "poster": "media/compare/o2-hard-ours.jpg?v=b5891d276f",
+      "duration": 4.714,
+      "outcome": "Success",
+      "seed": 10005,
+      "steps": 33,
+      "decisions": 5
+    },
+    "theirs": {
+      "src": "media/compare/o2-hard-theirs.mp4",
+      "poster": "media/compare/o2-hard-theirs.jpg",
+      "duration": 4.857,
+      "outcome": "Success",
+      "seed": 10005,
+      "steps": 34,
+      "decisions": 7
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "t2-pickup",
+    "title": "Tube pickup from a belt",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-pickup-ours.mp4",
+      "poster": "media/compare/t2-pickup-ours.jpg",
+      "duration": 6.2917,
+      "seed": 10002,
+      "steps": 151,
+      "decisions": 10,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-pickup-theirs.mp4",
+      "poster": "media/compare/t2-pickup-theirs.jpg",
+      "duration": 7.375,
+      "seed": 10002,
+      "steps": 177,
+      "decisions": 36,
+      "outcome": "Success"
+    },
+    "description": "Lift a tube from the belt and transfer it to a stationary angled opening.",
+    "seed": 10002,
+    "pairing": "same",
+    "task": "dynamic4"
+  },
+  {
+    "id": "o2-rough",
+    "title": "Rough block sorting",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "Both grippers place the rough block on the yellow pad.",
+    "seed": 10004,
+    "ours": {
+      "src": "media/compare/o2-rough-ours.mp4?v=227eca600e",
+      "poster": "media/compare/o2-rough-ours.jpg?v=a05194aa40",
+      "duration": 5.429,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 38,
+      "decisions": 5
+    },
+    "theirs": {
+      "src": "media/compare/o2-rough-theirs.mp4",
+      "poster": "media/compare/o2-rough-theirs.jpg",
+      "duration": 5.0,
+      "outcome": "Success",
+      "seed": 10004,
+      "steps": 35,
+      "decisions": 7
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "t2-nut",
+    "title": "Nut selection",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-nut-ours.mp4",
+      "poster": "media/compare/t2-nut-ours.jpg",
+      "duration": 3.7917,
+      "seed": 10003,
+      "steps": 91,
+      "decisions": 8,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-nut-theirs.mp4",
+      "poster": "media/compare/t2-nut-theirs.jpg",
+      "duration": 4.5,
+      "seed": 10003,
+      "steps": 108,
+      "decisions": 22,
+      "outcome": "Success"
+    },
+    "description": "Select the larger of two nuts from a compartment tray.",
+    "seed": 10003,
+    "pairing": "same",
+    "task": "recog0"
+  },
+  {
+    "id": "o2-cube-turn",
+    "title": "Cube reorientation",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "TouchICL inserts the cube through the square opening. TacTalent keeps the cube above the lid.",
+    "seed": 10009,
+    "ours": {
+      "src": "media/compare/o2-cube-turn-ours.mp4?v=facce19aa5",
+      "poster": "media/compare/o2-cube-turn-ours.jpg?v=c3ea2c008a",
+      "duration": 6.65,
+      "outcome": "Success",
+      "seed": 10009,
+      "steps": 133,
+      "decisions": 18
+    },
+    "theirs": {
+      "src": "media/compare/o2-cube-turn-theirs.mp4",
+      "poster": "media/compare/o2-cube-turn-theirs.jpg",
+      "duration": 10.0,
+      "outcome": "Failure",
+      "seed": 10009,
+      "steps": 200,
+      "decisions": 35
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "t2-shape",
+    "title": "Sawtooth token selection",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-shape-ours.mp4",
+      "poster": "media/compare/t2-shape-ours.jpg",
+      "duration": 3.875,
+      "seed": 10013,
+      "steps": 93,
+      "decisions": 9,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-shape-theirs.mp4",
+      "poster": "media/compare/t2-shape-theirs.jpg",
+      "duration": 2.8333,
+      "seed": 10013,
+      "steps": 68,
+      "decisions": 14,
+      "outcome": "Success"
+    },
+    "description": "Lift the token with a sawtooth edge and place it on the round mat.",
+    "seed": 10013,
+    "pairing": "same",
+    "task": "recog2"
+  },
+  {
+    "id": "o2-half",
+    "title": "Half cylinder alignment",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "TacTalent inserts the half cylinder in 238 control steps. TouchICL reaches the 300-step limit without a successful insertion.",
+    "seed": 10011,
+    "ours": {
+      "src": "media/compare/o2-half-ours.mp4?v=c36557d9dc",
+      "poster": "media/compare/o2-half-ours.jpg?v=b6b86748f2",
+      "duration": 15.0,
+      "outcome": "Failure",
+      "seed": 10011,
+      "steps": 300,
+      "decisions": 28
+    },
+    "theirs": {
+      "src": "media/compare/o2-half-theirs.mp4",
+      "poster": "media/compare/o2-half-theirs.jpg",
+      "duration": 11.9,
+      "outcome": "Success",
+      "seed": 10011,
+      "steps": 238,
+      "decisions": 24
+    },
+    "pairing": "same"
+  },
+  {
+    "id": "t2-plug",
+    "title": "Power socket insertion",
+    "benchmark": "TacMind",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/compare/t2-plug-ours.mp4",
+      "poster": "media/compare/t2-plug-ours.jpg",
+      "duration": 1.75,
+      "seed": 10002,
+      "steps": 42,
+      "decisions": 3,
+      "outcome": "Success"
+    },
+    "theirs": {
+      "src": "media/compare/t2-plug-theirs.mp4",
+      "poster": "media/compare/t2-plug-theirs.jpg",
+      "duration": 11.9583,
+      "seed": 10002,
+      "steps": 287,
+      "decisions": 78,
+      "outcome": "Failure"
+    },
+    "description": "Guide three pins into a socket and check the seated plug.",
+    "seed": 10002,
+    "pairing": "same",
+    "task": "precision4"
+  },
+  {
+    "id": "o2-mesh",
+    "title": "Meshing two gears",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The gears start in different positions. Both grippers align the bore with the spindle and turn the pair.",
+    "ours": {
+      "src": "media/compare/o2-mesh-ours.mp4?v=99fb90a1d2",
+      "poster": "media/compare/o2-mesh-ours.jpg?v=3f0a2ece1b",
+      "duration": 4.05,
+      "outcome": "Success",
+      "seed": 10001,
+      "steps": 81,
+      "decisions": 9
+    },
+    "theirs": {
+      "src": "media/compare/o2-mesh-theirs.mp4",
+      "poster": "media/compare/o2-mesh-theirs.jpg",
+      "duration": 11.05,
+      "outcome": "Success",
+      "seed": 10026,
+      "steps": 221,
+      "decisions": 23
+    },
+    "pairing": "different"
+  },
+  {
+    "id": "o2-prism",
+    "title": "Prism alignment",
+    "benchmark": "OpenViTac",
+    "baseline": "TacTalent",
+    "description": "The red prism slides through the hexagonal slot on the left and catches at the opening on the right.",
+    "ours": {
+      "src": "media/compare/o2-prism-ours.mp4?v=37cb35bb00",
+      "poster": "media/compare/o2-prism-ours.jpg?v=7ebc4b08ec",
+      "duration": 6.042,
+      "outcome": "Success",
+      "seed": 10010,
+      "steps": 145,
+      "decisions": 16
+    },
+    "theirs": {
+      "src": "media/compare/o2-prism-theirs.mp4",
+      "poster": "media/compare/o2-prism-theirs.jpg",
+      "duration": 12.5,
+      "outcome": "Failure",
+      "seed": 10020,
+      "steps": 300,
+      "decisions": 31
+    },
+    "pairing": "different"
+  }
+]

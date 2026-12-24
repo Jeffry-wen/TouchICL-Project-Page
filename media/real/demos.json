@@ -1,0 +1,626 @@
+[
+  {
+    "id": "demo-gear",
+    "title": "Gear assembly",
+    "description": "The demonstrator guides the gray gear onto the center shaft beside the white gear.",
+    "robot": "RealMan",
+    "category": "Demonstration",
+    "collection": "TouchICL demonstrations",
+    "view": "External",
+    "speed": 2,
+    "src": "media/real/demo-gear.mp4",
+    "poster": "media/real/demo-gear.jpg",
+    "duration": 12.75,
+    "demo": true,
+    "views": {
+      "wrist": {
+        "src": "media/real/demo-gear-wrist.mp4",
+        "poster": "media/real/demo-gear-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/demo-gear-wrist.mp4",
+      "poster": "media/real/demo-gear-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "original": true
+  },
+  {
+    "id": "demo-ram",
+    "title": "Memory installation",
+    "description": "The demonstrator picks up a memory module from its foam support and lowers it into the first slot.",
+    "robot": "RealMan",
+    "category": "Demonstration",
+    "collection": "TouchICL demonstrations",
+    "view": "External",
+    "speed": 3,
+    "src": "media/real/demo-ram.mp4",
+    "poster": "media/real/demo-ram.jpg",
+    "duration": 17.667,
+    "demo": true,
+    "views": {
+      "wrist": {
+        "src": "media/real/demo-ram-wrist.mp4",
+        "poster": "media/real/demo-ram-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/demo-ram-wrist.mp4",
+      "poster": "media/real/demo-ram-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "original": true
+  },
+  {
+    "id": "demo-dish",
+    "title": "Dish wiping",
+    "description": "The gripper picks up a blue cloth, wipes the inside of the metal dish and puts the cloth back down.",
+    "robot": "RealMan",
+    "category": "Demonstration",
+    "collection": "TouchICL demonstrations",
+    "view": "External",
+    "speed": 2,
+    "src": "media/real/demo-dish.mp4",
+    "poster": "media/real/demo-dish.jpg",
+    "duration": 15,
+    "demo": true,
+    "views": {
+      "wrist": {
+        "src": "media/real/demo-dish-wrist.mp4",
+        "poster": "media/real/demo-dish-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/demo-dish-wrist.mp4",
+      "poster": "media/real/demo-dish-wrist.jpg"
+    },
+    "original": true,
+    "highlightDemo": true
+  },
+  {
+    "id": "demo-board",
+    "title": "Whiteboard erasing",
+    "description": "A guided sweep clears the handwritten project name from the board.",
+    "robot": "RealMan",
+    "category": "Demonstration",
+    "collection": "TouchICL demonstrations",
+    "view": "External",
+    "speed": 3,
+    "src": "media/real/demo-board.mp4",
+    "poster": "media/real/demo-board.jpg",
+    "duration": 16.667,
+    "demo": true,
+    "views": {
+      "wrist": {
+        "src": "media/real/demo-board-wrist.mp4",
+        "poster": "media/real/demo-board-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/demo-board-wrist.mp4",
+      "poster": "media/real/demo-board-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "original": true
+  },
+  {
+    "id": "demo-key",
+    "title": "Key extraction",
+    "description": "The gripper closes on the key, turns it and lifts it out of the lock.",
+    "robot": "RealMan",
+    "category": "Demonstration",
+    "collection": "TouchICL demonstrations",
+    "view": "External",
+    "speed": 2,
+    "src": "media/real/demo-key.mp4",
+    "poster": "media/real/demo-key.jpg",
+    "duration": 13.0,
+    "demo": true,
+    "views": {
+      "wrist": {
+        "src": "media/real/demo-key-wrist.mp4",
+        "poster": "media/real/demo-key-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/demo-key-wrist.mp4",
+      "poster": "media/real/demo-key-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "original": true
+  },
+  {
+    "id": "demo-archive-pen-to-cup",
+    "title": "Pen into a cup",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 17.4 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 1,
+    "duration": 17.417,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/pen-to-cup-wrist.mp4",
+        "poster": "media/real/examples/pen-to-cup-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/pen-to-cup-wrist.mp4",
+      "poster": "media/real/examples/pen-to-cup-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "src": "media/real/examples/pen-to-cup.mp4",
+    "poster": "media/real/examples/pen-to-cup.jpg"
+  },
+  {
+    "id": "demo-archive-fold-tshirt",
+    "title": "Folding a T-shirt",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 94.3 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 6,
+    "duration": 15.708,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/fold-tshirt-wrist.mp4",
+        "poster": "media/real/examples/fold-tshirt-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/fold-tshirt-wrist.mp4",
+      "poster": "media/real/examples/fold-tshirt-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "src": "media/real/examples/fold-tshirt.mp4",
+    "poster": "media/real/examples/fold-tshirt.jpg"
+  },
+  {
+    "id": "demo-archive-insert-plug",
+    "title": "Plug insertion",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 49.4 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 3,
+    "duration": 16.458,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/insert-plug-wrist.mp4",
+        "poster": "media/real/examples/insert-plug-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/insert-plug-wrist.mp4",
+      "poster": "media/real/examples/insert-plug-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "src": "media/real/examples/insert-plug.mp4",
+    "poster": "media/real/examples/insert-plug.jpg"
+  },
+  {
+    "id": "demo-archive-tidy-toolbox",
+    "title": "Organizing a toolbox",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 101.9 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 6,
+    "duration": 16.958,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/tidy-toolbox-wrist.mp4",
+        "poster": "media/real/examples/tidy-toolbox-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/tidy-toolbox-wrist.mp4",
+      "poster": "media/real/examples/tidy-toolbox-wrist.jpg"
+    },
+    "highlightDemo": true,
+    "src": "media/real/examples/tidy-toolbox.mp4",
+    "poster": "media/real/examples/tidy-toolbox.jpg"
+  },
+  {
+    "id": "demo-archive-thread-ties",
+    "title": "Threading a cable tie",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the right wrist camera. 80.4 s recorded.",
+    "view": "Overhead",
+    "arm": "Right",
+    "speed": 6,
+    "duration": 13.375,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/thread-ties-wrist.mp4",
+        "poster": "media/real/examples/thread-ties-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/thread-ties-wrist.mp4",
+      "poster": "media/real/examples/thread-ties-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/thread-ties.mp4",
+    "poster": "media/real/examples/thread-ties.jpg"
+  },
+  {
+    "id": "demo-archive-stack-three-cup",
+    "title": "Stacking three cups",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 24.5 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 2,
+    "duration": 12.25,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/stack-three-cup-wrist.mp4",
+        "poster": "media/real/examples/stack-three-cup-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/stack-three-cup-wrist.mp4",
+      "poster": "media/real/examples/stack-three-cup-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/stack-three-cup.mp4",
+    "poster": "media/real/examples/stack-three-cup.jpg"
+  },
+  {
+    "id": "demo-archive-pen-to-pencilcase",
+    "title": "Packing a pencil case",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 115.5 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 8,
+    "duration": 14.458,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/pen-to-pencilcase-wrist.mp4",
+        "poster": "media/real/examples/pen-to-pencilcase-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/pen-to-pencilcase-wrist.mp4",
+      "poster": "media/real/examples/pen-to-pencilcase-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/pen-to-pencilcase.mp4",
+    "poster": "media/real/examples/pen-to-pencilcase.jpg"
+  },
+  {
+    "id": "demo-archive-pack-iphone15",
+    "title": "Packing an iPhone",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 49.8 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 3,
+    "duration": 16.583,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/pack-iphone15-wrist.mp4",
+        "poster": "media/real/examples/pack-iphone15-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/pack-iphone15-wrist.mp4",
+      "poster": "media/real/examples/pack-iphone15-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/pack-iphone15.mp4",
+    "poster": "media/real/examples/pack-iphone15.jpg"
+  },
+  {
+    "id": "demo-archive-assembling-box",
+    "title": "Assembling a carton",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the right wrist camera. 146.0 s recorded.",
+    "view": "Overhead",
+    "arm": "Right",
+    "speed": 10,
+    "duration": 14.583,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/assembling-box-wrist.mp4",
+        "poster": "media/real/examples/assembling-box-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/assembling-box-wrist.mp4",
+      "poster": "media/real/examples/assembling-box-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/assembling-box.mp4",
+    "poster": "media/real/examples/assembling-box.jpg"
+  },
+  {
+    "id": "demo-archive-setup-lamp",
+    "title": "Setting up a lamp",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 66.5 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 4,
+    "duration": 16.625,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/setup-lamp-wrist.mp4",
+        "poster": "media/real/examples/setup-lamp-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/setup-lamp-wrist.mp4",
+      "poster": "media/real/examples/setup-lamp-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/setup-lamp.mp4",
+    "poster": "media/real/examples/setup-lamp.jpg"
+  },
+  {
+    "id": "demo-archive-fold-towel",
+    "title": "Folding a towel",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 136.7 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 8,
+    "duration": 17.083,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/fold-towel-wrist.mp4",
+        "poster": "media/real/examples/fold-towel-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/fold-towel-wrist.mp4",
+      "poster": "media/real/examples/fold-towel-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/fold-towel.mp4",
+    "poster": "media/real/examples/fold-towel.jpg"
+  },
+  {
+    "id": "demo-archive-tube-to-holder",
+    "title": "Loading a test tube rack",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 102.7 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 6,
+    "duration": 17.125,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/tube-to-holder-wrist.mp4",
+        "poster": "media/real/examples/tube-to-holder-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/tube-to-holder-wrist.mp4",
+      "poster": "media/real/examples/tube-to-holder-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/tube-to-holder.mp4",
+    "poster": "media/real/examples/tube-to-holder.jpg"
+  },
+  {
+    "id": "demo-archive-cup-to-plate",
+    "title": "Cup on a plate",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 27.9 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 2,
+    "duration": 13.958,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/cup-to-plate-wrist.mp4",
+        "poster": "media/real/examples/cup-to-plate-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/cup-to-plate-wrist.mp4",
+      "poster": "media/real/examples/cup-to-plate-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/cup-to-plate.mp4",
+    "poster": "media/real/examples/cup-to-plate.jpg"
+  },
+  {
+    "id": "demo-archive-tidy-student-desk",
+    "title": "Tidying a desk",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 237.5 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 15,
+    "duration": 15.833,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/tidy-student-desk-wrist.mp4",
+        "poster": "media/real/examples/tidy-student-desk-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/tidy-student-desk-wrist.mp4",
+      "poster": "media/real/examples/tidy-student-desk-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/tidy-student-desk.mp4",
+    "poster": "media/real/examples/tidy-student-desk.jpg"
+  },
+  {
+    "id": "demo-archive-bag-into-storage-box",
+    "title": "Stowing a bag",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 102.1 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 6,
+    "duration": 17.0,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/bag-into-storage-box-wrist.mp4",
+        "poster": "media/real/examples/bag-into-storage-box-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/bag-into-storage-box-wrist.mp4",
+      "poster": "media/real/examples/bag-into-storage-box-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/bag-into-storage-box.mp4",
+    "poster": "media/real/examples/bag-into-storage-box.jpg"
+  },
+  {
+    "id": "demo-archive-tidy-stationery",
+    "title": "Sorting stationery",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 159.2 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 10,
+    "duration": 15.917,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/tidy-stationery-wrist.mp4",
+        "poster": "media/real/examples/tidy-stationery-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/tidy-stationery-wrist.mp4",
+      "poster": "media/real/examples/tidy-stationery-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/tidy-stationery.mp4",
+    "poster": "media/real/examples/tidy-stationery.jpg"
+  },
+  {
+    "id": "demo-archive-pencilbag-to-tote",
+    "title": "Pencil case into a tote",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 27.5 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 2,
+    "duration": 13.75,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/pencilbag-to-tote-wrist.mp4",
+        "poster": "media/real/examples/pencilbag-to-tote-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/pencilbag-to-tote-wrist.mp4",
+      "poster": "media/real/examples/pencilbag-to-tote-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/pencilbag-to-tote.mp4",
+    "poster": "media/real/examples/pencilbag-to-tote.jpg"
+  },
+  {
+    "id": "demo-archive-pack-canvas-bag",
+    "title": "Packing a canvas bag",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 212.9 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 12,
+    "duration": 17.75,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/pack-canvas-bag-wrist.mp4",
+        "poster": "media/real/examples/pack-canvas-bag-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/pack-canvas-bag-wrist.mp4",
+      "poster": "media/real/examples/pack-canvas-bag-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/pack-canvas-bag.mp4",
+    "poster": "media/real/examples/pack-canvas-bag.jpg"
+  },
+  {
+    "id": "demo-archive-bottle",
+    "title": "Bottle into a basket",
+    "category": "Demonstration",
+    "collection": "RealMan archive",
+    "robot": "RealMan",
+    "demo": true,
+    "description": "Overhead view with the left wrist camera. 27.9 s recorded.",
+    "view": "Overhead",
+    "arm": "Left",
+    "speed": 2,
+    "duration": 13.917,
+    "views": {
+      "wrist": {
+        "src": "media/real/examples/bottle-wrist.mp4",
+        "poster": "media/real/examples/bottle-wrist.jpg"
+      }
+    },
+    "inset": {
+      "src": "media/real/examples/bottle-wrist.mp4",
+      "poster": "media/real/examples/bottle-wrist.jpg"
+    },
+    "highlightDemo": false,
+    "src": "media/real/examples/bottle.mp4",
+    "poster": "media/real/examples/bottle.jpg"
+  }
+]

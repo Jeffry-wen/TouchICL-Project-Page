@@ -1,0 +1,4038 @@
+[
+  {
+    "benchmark": "OpenViTac",
+    "title": "Cube alignment",
+    "id": "openvitac-insert_block_v2_cube_layout_014-10004",
+    "seed": 10004,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_014-10004-0.mp4?v=7a6ed28f54",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_014-10004-0.webp?v=288d425fe6",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_014-10004-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_014-10004-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_014-10004-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_014-10004-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "HDMI insertion",
+    "id": "univtac-insert_hdmi-1000002",
+    "seed": 1000002,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_hdmi-1000002-0.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_hdmi-1000002-1.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000002-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_hdmi-1000002-2.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving gear mount",
+    "id": "tacmind-dynamic9-10002",
+    "seed": 10002,
+    "task": "dynamic9",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic9-10002-0.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic9-10002-1.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10002-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic9-10002-2.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10002-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Gear placement",
+    "id": "tacmind-precision3-10014",
+    "seed": 10014,
+    "task": "precision3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision3-10014-0.mp4",
+        "poster": "media/trios/tacmind-precision3-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision3-10014-1.mp4",
+        "poster": "media/trios/tacmind-precision3-10014-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision3-10014-2.mp4",
+        "poster": "media/trios/tacmind-precision3-10014-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving HDMI port",
+    "id": "tacmind-dynamic7-10017",
+    "seed": 10017,
+    "task": "dynamic7",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic7-10017-0.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10017-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic7-10017-1.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10017-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic7-10017-2.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10017-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Gear from a conveyor",
+    "id": "tacmind-dynamic10-10003",
+    "seed": 10003,
+    "task": "dynamic10",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic10-10003-0.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10003-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic10-10003-1.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10003-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic10-10003-2.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10003-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Key insertion",
+    "id": "tacmind-precision1-10014",
+    "seed": 10014,
+    "task": "precision1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision1-10014-0.mp4",
+        "poster": "media/trios/tacmind-precision1-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision1-10014-1.mp4",
+        "poster": "media/trios/tacmind-precision1-10014-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision1-10014-2.mp4",
+        "poster": "media/trios/tacmind-precision1-10014-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving power socket",
+    "id": "tacmind-dynamic0-10005",
+    "seed": 10005,
+    "task": "dynamic0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic0-10005-0.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10005-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic0-10005-1.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10005-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic0-10005-2.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10005-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Peg reorientation",
+    "id": "tacmind-recog8-10004",
+    "seed": 10004,
+    "task": "recog8",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog8-10004-0.mp4",
+        "poster": "media/trios/tacmind-recog8-10004-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog8-10004-1.mp4",
+        "poster": "media/trios/tacmind-recog8-10004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog8-10004-2.mp4",
+        "poster": "media/trios/tacmind-recog8-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Three-pin plug",
+    "id": "tacmind-precision4-10004",
+    "seed": 10004,
+    "task": "precision4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision4-10004-0.mp4",
+        "poster": "media/trios/tacmind-precision4-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision4-10004-1.mp4",
+        "poster": "media/trios/tacmind-precision4-10004-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision4-10004-2.mp4",
+        "poster": "media/trios/tacmind-precision4-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving keyhole",
+    "id": "tacmind-dynamic5-10012",
+    "seed": 10012,
+    "task": "dynamic5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic5-10012-0.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic5-10012-1.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10012-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic5-10012-2.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10012-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "USB transfer",
+    "id": "openvitac-insert_usb-10009",
+    "seed": 10009,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_usb-10009-0.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10009-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_usb-10009-1.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10009-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_usb-10009-2.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10009-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Empty can selection",
+    "id": "openvitac-can_empty_select_pepsi-10037",
+    "seed": 10037,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-can_empty_select_pepsi-10037-0.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_pepsi-10037-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-can_empty_select_pepsi-10037-1.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_pepsi-10037-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-can_empty_select_pepsi-10037-2.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_pepsi-10037-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Meshing two gears",
+    "id": "openvitac-turn_gear_pair-10030",
+    "seed": 10030,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-turn_gear_pair-10030-0.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10030-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-turn_gear_pair-10030-1.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10030-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-turn_gear_pair-10030-2.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10030-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Hexagonal slot",
+    "id": "openvitac-insert_block_v2_hexagon_layout_014-10013",
+    "seed": 10013,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10013-0.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10013-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10013-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10013-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10013-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10013-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Weight sorting",
+    "id": "openvitac-weight_classify_heavy-10038",
+    "seed": 10038,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-weight_classify_heavy-10038-0.mp4",
+        "poster": "media/trios/openvitac-weight_classify_heavy-10038-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-weight_classify_heavy-10038-1.mp4",
+        "poster": "media/trios/openvitac-weight_classify_heavy-10038-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-weight_classify_heavy-10038-2.mp4",
+        "poster": "media/trios/openvitac-weight_classify_heavy-10038-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Fragile chip transfer",
+    "id": "openvitac-grasp_fragile_chip-10008",
+    "seed": 10008,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10008-0.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10008-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10008-1.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10008-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10008-2.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10008-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Half cylinder insertion",
+    "id": "openvitac-insert_block_v2_half_cylinder_layout_132-10005",
+    "seed": 10005,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10005-0.mp4?v=ddc0d44c89",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10005-0.webp?v=a1bc2c11b3",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10005-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10005-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10005-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10005-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Cube insertion",
+    "id": "openvitac-insert_block_v1_cube_layout_132-10016",
+    "seed": 10016,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_132-10016-0.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_132-10016-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_132-10016-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_132-10016-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_132-10016-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_132-10016-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Drawer opening",
+    "id": "openvitac-pull_drawer-10039",
+    "seed": 10039,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-pull_drawer-10039-0.mp4?v=b19de4bcac",
+        "poster": "media/trios/openvitac-pull_drawer-10039-0.webp?v=3933710faf",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-pull_drawer-10039-1.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10039-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-pull_drawer-10039-2.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10039-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Hardness sorting",
+    "id": "openvitac-hardness_classify_hard-10026",
+    "seed": 10026,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-hardness_classify_hard-10026-0.mp4",
+        "poster": "media/trios/openvitac-hardness_classify_hard-10026-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-hardness_classify_hard-10026-1.mp4",
+        "poster": "media/trios/openvitac-hardness_classify_hard-10026-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-hardness_classify_hard-10026-2.mp4",
+        "poster": "media/trios/openvitac-hardness_classify_hard-10026-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Rough block retrieval",
+    "id": "openvitac-roughness_regrasp_left-10008",
+    "seed": 10008,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-roughness_regrasp_left-10008-0.mp4",
+        "poster": "media/trios/openvitac-roughness_regrasp_left-10008-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-roughness_regrasp_left-10008-1.mp4",
+        "poster": "media/trios/openvitac-roughness_regrasp_left-10008-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-roughness_regrasp_left-10008-2.mp4",
+        "poster": "media/trios/openvitac-roughness_regrasp_left-10008-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Surface sorting",
+    "id": "openvitac-roughness_classify_smooth-10015",
+    "seed": 10015,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-roughness_classify_smooth-10015-0.mp4",
+        "poster": "media/trios/openvitac-roughness_classify_smooth-10015-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-roughness_classify_smooth-10015-1.mp4",
+        "poster": "media/trios/openvitac-roughness_classify_smooth-10015-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-roughness_classify_smooth-10015-2.mp4",
+        "poster": "media/trios/openvitac-roughness_classify_smooth-10015-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "USB transfer",
+    "id": "openvitac-insert_usb-10026",
+    "seed": 10026,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_usb-10026-0.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10026-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_usb-10026-1.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10026-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_usb-10026-2.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10026-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Cube alignment",
+    "id": "openvitac-insert_block_v2_cube_layout_014-10002",
+    "seed": 10002,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_014-10002-0.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_014-10002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_014-10002-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_014-10002-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_014-10002-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_014-10002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Empty can selection",
+    "id": "openvitac-can_empty_select_pepsi-10014",
+    "seed": 10014,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-can_empty_select_pepsi-10014-0.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_pepsi-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-can_empty_select_pepsi-10014-1.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_pepsi-10014-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-can_empty_select_pepsi-10014-2.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_pepsi-10014-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Meshing two gears",
+    "id": "openvitac-turn_gear_pair-10011",
+    "seed": 10011,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-turn_gear_pair-10011-0.mp4?v=221bff7194",
+        "poster": "media/trios/openvitac-turn_gear_pair-10011-0.webp?v=d788db73d0",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-turn_gear_pair-10011-1.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10011-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-turn_gear_pair-10011-2.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10011-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Hexagonal slot",
+    "id": "openvitac-insert_block_v2_hexagon_layout_014-10017",
+    "seed": 10017,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10017-0.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10017-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10017-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10017-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10017-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_014-10017-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Weight sorting",
+    "id": "openvitac-weight_classify_light-10000",
+    "seed": 10000,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-weight_classify_light-10000-0.mp4",
+        "poster": "media/trios/openvitac-weight_classify_light-10000-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-weight_classify_light-10000-1.mp4",
+        "poster": "media/trios/openvitac-weight_classify_light-10000-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-weight_classify_light-10000-2.mp4",
+        "poster": "media/trios/openvitac-weight_classify_light-10000-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Fragile chip transfer",
+    "id": "openvitac-grasp_fragile_chip-10006",
+    "seed": 10006,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10006-0.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10006-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10006-1.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10006-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10006-2.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10006-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Half cylinder insertion",
+    "id": "openvitac-insert_block_v2_half_cylinder_layout_014-10016",
+    "seed": 10016,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_014-10016-0.mp4?v=a672658ed5",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_014-10016-0.webp?v=3cc0db3272",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_014-10016-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_014-10016-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_014-10016-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_014-10016-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Cube insertion",
+    "id": "openvitac-insert_block_v1_cube_layout_014-10003",
+    "seed": 10003,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_014-10003-0.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_014-10003-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_014-10003-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_014-10003-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_014-10003-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_014-10003-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Drawer opening",
+    "id": "openvitac-pull_drawer-10004",
+    "seed": 10004,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-pull_drawer-10004-0.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-pull_drawer-10004-1.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-pull_drawer-10004-2.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Hardness sorting",
+    "id": "openvitac-hardness_classify_hard-10003",
+    "seed": 10003,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-hardness_classify_hard-10003-0.mp4",
+        "poster": "media/trios/openvitac-hardness_classify_hard-10003-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-hardness_classify_hard-10003-1.mp4",
+        "poster": "media/trios/openvitac-hardness_classify_hard-10003-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-hardness_classify_hard-10003-2.mp4",
+        "poster": "media/trios/openvitac-hardness_classify_hard-10003-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Rough block retrieval",
+    "id": "openvitac-roughness_regrasp_left-10002",
+    "seed": 10002,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-roughness_regrasp_left-10002-0.mp4",
+        "poster": "media/trios/openvitac-roughness_regrasp_left-10002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-roughness_regrasp_left-10002-1.mp4",
+        "poster": "media/trios/openvitac-roughness_regrasp_left-10002-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-roughness_regrasp_left-10002-2.mp4",
+        "poster": "media/trios/openvitac-roughness_regrasp_left-10002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Surface sorting",
+    "id": "openvitac-roughness_classify_smooth-10017",
+    "seed": 10017,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-roughness_classify_smooth-10017-0.mp4",
+        "poster": "media/trios/openvitac-roughness_classify_smooth-10017-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-roughness_classify_smooth-10017-1.mp4",
+        "poster": "media/trios/openvitac-roughness_classify_smooth-10017-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-roughness_classify_smooth-10017-2.mp4",
+        "poster": "media/trios/openvitac-roughness_classify_smooth-10017-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "USB transfer",
+    "id": "openvitac-insert_usb-10029",
+    "seed": 10029,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_usb-10029-0.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10029-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_usb-10029-1.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10029-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_usb-10029-2.mp4",
+        "poster": "media/trios/openvitac-insert_usb-10029-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Cube alignment",
+    "id": "openvitac-insert_block_v2_cube_layout_132-10006",
+    "seed": 10006,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_132-10006-0.mp4?v=dce171c918",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_132-10006-0.webp?v=13c40bee3a",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_132-10006-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_132-10006-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_cube_layout_132-10006-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_cube_layout_132-10006-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Empty can selection",
+    "id": "openvitac-can_empty_select_fanta-10005",
+    "seed": 10005,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-can_empty_select_fanta-10005-0.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_fanta-10005-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-can_empty_select_fanta-10005-1.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_fanta-10005-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-can_empty_select_fanta-10005-2.mp4",
+        "poster": "media/trios/openvitac-can_empty_select_fanta-10005-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Meshing two gears",
+    "id": "openvitac-turn_gear_pair-10026",
+    "seed": 10026,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-turn_gear_pair-10026-0.mp4?v=259a434e2e",
+        "poster": "media/trios/openvitac-turn_gear_pair-10026-0.webp?v=7274261d0f",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-turn_gear_pair-10026-1.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10026-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-turn_gear_pair-10026-2.mp4",
+        "poster": "media/trios/openvitac-turn_gear_pair-10026-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Hexagonal slot",
+    "id": "openvitac-insert_block_v2_hexagon_layout_132-10005",
+    "seed": 10005,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_132-10005-0.mp4?v=5f092adb97",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_132-10005-0.webp?v=f89d49c16a",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_132-10005-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_132-10005-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_hexagon_layout_132-10005-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_hexagon_layout_132-10005-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Weight sorting",
+    "id": "openvitac-weight_classify_heavy-10006",
+    "seed": 10006,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-weight_classify_heavy-10006-0.mp4",
+        "poster": "media/trios/openvitac-weight_classify_heavy-10006-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-weight_classify_heavy-10006-1.mp4",
+        "poster": "media/trios/openvitac-weight_classify_heavy-10006-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-weight_classify_heavy-10006-2.mp4",
+        "poster": "media/trios/openvitac-weight_classify_heavy-10006-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Fragile chip transfer",
+    "id": "openvitac-grasp_fragile_chip-10001",
+    "seed": 10001,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10001-0.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10001-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10001-1.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10001-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-grasp_fragile_chip-10001-2.mp4",
+        "poster": "media/trios/openvitac-grasp_fragile_chip-10001-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Half cylinder insertion",
+    "id": "openvitac-insert_block_v2_half_cylinder_layout_132-10001",
+    "seed": 10001,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10001-0.mp4?v=778868ecf3",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10001-0.webp?v=c2e273d3c6",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10001-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10001-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10001-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v2_half_cylinder_layout_132-10001-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Cube insertion",
+    "id": "openvitac-insert_block_v1_cube_layout_132-10038",
+    "seed": 10038,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_132-10038-0.mp4?v=7901e08d6a",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_132-10038-0.webp?v=24ad3cc3eb",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_132-10038-1.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_132-10038-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-insert_block_v1_cube_layout_132-10038-2.mp4",
+        "poster": "media/trios/openvitac-insert_block_v1_cube_layout_132-10038-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "OpenViTac",
+    "title": "Drawer opening",
+    "id": "openvitac-pull_drawer-10018",
+    "seed": 10018,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/openvitac-pull_drawer-10018-0.mp4?v=be0ca75148",
+        "poster": "media/trios/openvitac-pull_drawer-10018-0.webp?v=15941df57e",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/openvitac-pull_drawer-10018-1.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10018-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/openvitac-pull_drawer-10018-2.mp4",
+        "poster": "media/trios/openvitac-pull_drawer-10018-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Inclined tube insertion",
+    "id": "univtac-insert_tube-1000037",
+    "seed": 1000037,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_tube-1000037-0.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000037-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_tube-1000037-1.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000037-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_tube-1000037-2.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000037-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Can righting",
+    "id": "univtac-lift_can-1000068",
+    "seed": 1000068,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-lift_can-1000068-0.mp4",
+        "poster": "media/trios/univtac-lift_can-1000068-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-lift_can-1000068-1.mp4",
+        "poster": "media/trios/univtac-lift_can-1000068-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-lift_can-1000068-2.mp4",
+        "poster": "media/trios/univtac-lift_can-1000068-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Key extraction",
+    "id": "univtac-pull_out_key-1000050",
+    "seed": 1000050,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-pull_out_key-1000050-0.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000050-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-pull_out_key-1000050-1.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000050-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-pull_out_key-1000050-2.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000050-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Straight tube insertion",
+    "id": "univtac-insert_hole-1000068",
+    "seed": 1000068,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_hole-1000068-0.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000068-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_hole-1000068-1.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000068-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_hole-1000068-2.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000068-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Bottle shelving",
+    "id": "univtac-put_bottle_in_shelf-1000001",
+    "seed": 1000001,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000001-0.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000001-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000001-1.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000001-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000001-2.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000001-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Bottle righting",
+    "id": "univtac-lift_bottle-1000010",
+    "seed": 1000010,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-lift_bottle-1000010-0.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000010-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-lift_bottle-1000010-1.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000010-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-lift_bottle-1000010-2.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000010-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Prism sorting",
+    "id": "univtac-grasp_classify-1000008",
+    "seed": 1000008,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-grasp_classify-1000008-0.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000008-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-grasp_classify-1000008-1.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000008-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-grasp_classify-1000008-2.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000008-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Inclined tube insertion",
+    "id": "univtac-insert_tube-1000085",
+    "seed": 1000085,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_tube-1000085-0.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000085-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_tube-1000085-1.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000085-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_tube-1000085-2.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000085-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "HDMI insertion",
+    "id": "univtac-insert_hdmi-1000004",
+    "seed": 1000004,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_hdmi-1000004-0.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_hdmi-1000004-1.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_hdmi-1000004-2.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Can righting",
+    "id": "univtac-lift_can-1000089",
+    "seed": 1000089,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-lift_can-1000089-0.mp4",
+        "poster": "media/trios/univtac-lift_can-1000089-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-lift_can-1000089-1.mp4",
+        "poster": "media/trios/univtac-lift_can-1000089-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-lift_can-1000089-2.mp4",
+        "poster": "media/trios/univtac-lift_can-1000089-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Key extraction",
+    "id": "univtac-pull_out_key-1000004",
+    "seed": 1000004,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-pull_out_key-1000004-0.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-pull_out_key-1000004-1.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-pull_out_key-1000004-2.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Straight tube insertion",
+    "id": "univtac-insert_hole-1000085",
+    "seed": 1000085,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_hole-1000085-0.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000085-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_hole-1000085-1.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000085-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_hole-1000085-2.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000085-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Bottle shelving",
+    "id": "univtac-put_bottle_in_shelf-1000002",
+    "seed": 1000002,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000002-0.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000002-1.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000002-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000002-2.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Bottle righting",
+    "id": "univtac-lift_bottle-1000075",
+    "seed": 1000075,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-lift_bottle-1000075-0.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000075-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-lift_bottle-1000075-1.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000075-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-lift_bottle-1000075-2.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000075-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Prism sorting",
+    "id": "univtac-grasp_classify-1000003",
+    "seed": 1000003,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-grasp_classify-1000003-0.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000003-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-grasp_classify-1000003-1.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000003-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-grasp_classify-1000003-2.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000003-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Inclined tube insertion",
+    "id": "univtac-insert_tube-1000013",
+    "seed": 1000013,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_tube-1000013-0.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000013-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_tube-1000013-1.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000013-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_tube-1000013-2.mp4",
+        "poster": "media/trios/univtac-insert_tube-1000013-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "HDMI insertion",
+    "id": "univtac-insert_hdmi-1000008",
+    "seed": 1000008,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_hdmi-1000008-0.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000008-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_hdmi-1000008-1.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000008-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_hdmi-1000008-2.mp4",
+        "poster": "media/trios/univtac-insert_hdmi-1000008-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Can righting",
+    "id": "univtac-lift_can-1000005",
+    "seed": 1000005,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-lift_can-1000005-0.mp4",
+        "poster": "media/trios/univtac-lift_can-1000005-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-lift_can-1000005-1.mp4",
+        "poster": "media/trios/univtac-lift_can-1000005-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-lift_can-1000005-2.mp4",
+        "poster": "media/trios/univtac-lift_can-1000005-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Key extraction",
+    "id": "univtac-pull_out_key-1000002",
+    "seed": 1000002,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-pull_out_key-1000002-0.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-pull_out_key-1000002-1.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000002-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-pull_out_key-1000002-2.mp4",
+        "poster": "media/trios/univtac-pull_out_key-1000002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Straight tube insertion",
+    "id": "univtac-insert_hole-1000004",
+    "seed": 1000004,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-insert_hole-1000004-0.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000004-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-insert_hole-1000004-1.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-insert_hole-1000004-2.mp4",
+        "poster": "media/trios/univtac-insert_hole-1000004-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Bottle shelving",
+    "id": "univtac-put_bottle_in_shelf-1000004",
+    "seed": 1000004,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000004-0.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000004-1.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-put_bottle_in_shelf-1000004-2.mp4",
+        "poster": "media/trios/univtac-put_bottle_in_shelf-1000004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Bottle righting",
+    "id": "univtac-lift_bottle-1000089",
+    "seed": 1000089,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-lift_bottle-1000089-0.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000089-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-lift_bottle-1000089-1.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000089-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-lift_bottle-1000089-2.mp4",
+        "poster": "media/trios/univtac-lift_bottle-1000089-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "UniVTAC",
+    "title": "Prism sorting",
+    "id": "univtac-grasp_classify-1000068",
+    "seed": 1000068,
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/univtac-grasp_classify-1000068-0.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000068-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/univtac-grasp_classify-1000068-1.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000068-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/univtac-grasp_classify-1000068-2.mp4",
+        "poster": "media/trios/univtac-grasp_classify-1000068-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving HDMI port",
+    "id": "tacmind-dynamic7-10019",
+    "seed": 10019,
+    "task": "dynamic7",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic7-10019-0.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10019-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic7-10019-1.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10019-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic7-10019-2.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10019-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving gear mount",
+    "id": "tacmind-dynamic9-10019",
+    "seed": 10019,
+    "task": "dynamic9",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic9-10019-0.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10019-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic9-10019-1.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10019-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic9-10019-2.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10019-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving USB port",
+    "id": "tacmind-dynamic2-10004",
+    "seed": 10004,
+    "task": "dynamic2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic2-10004-0.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic2-10004-1.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10004-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic2-10004-2.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10004-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Peg reorientation",
+    "id": "tacmind-recog8-10012",
+    "seed": 10012,
+    "task": "recog8",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog8-10012-0.mp4",
+        "poster": "media/trios/tacmind-recog8-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog8-10012-1.mp4",
+        "poster": "media/trios/tacmind-recog8-10012-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog8-10012-2.mp4",
+        "poster": "media/trios/tacmind-recog8-10012-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Gear placement",
+    "id": "tacmind-precision3-10001",
+    "seed": 10001,
+    "task": "precision3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision3-10001-0.mp4",
+        "poster": "media/trios/tacmind-precision3-10001-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision3-10001-1.mp4",
+        "poster": "media/trios/tacmind-precision3-10001-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision3-10001-2.mp4",
+        "poster": "media/trios/tacmind-precision3-10001-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving tube holder",
+    "id": "tacmind-dynamic3-10015",
+    "seed": 10015,
+    "task": "dynamic3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic3-10015-0.mp4",
+        "poster": "media/trios/tacmind-dynamic3-10015-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic3-10015-1.mp4",
+        "poster": "media/trios/tacmind-dynamic3-10015-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic3-10015-2.mp4",
+        "poster": "media/trios/tacmind-dynamic3-10015-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Key insertion",
+    "id": "tacmind-precision1-10013",
+    "seed": 10013,
+    "task": "precision1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision1-10013-0.mp4",
+        "poster": "media/trios/tacmind-precision1-10013-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision1-10013-1.mp4",
+        "poster": "media/trios/tacmind-precision1-10013-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision1-10013-2.mp4",
+        "poster": "media/trios/tacmind-precision1-10013-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Key from a conveyor",
+    "id": "tacmind-dynamic6-10016",
+    "seed": 10016,
+    "task": "dynamic6",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic6-10016-0.mp4",
+        "poster": "media/trios/tacmind-dynamic6-10016-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic6-10016-1.mp4",
+        "poster": "media/trios/tacmind-dynamic6-10016-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic6-10016-2.mp4",
+        "poster": "media/trios/tacmind-dynamic6-10016-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Gear from a conveyor",
+    "id": "tacmind-dynamic10-10011",
+    "seed": 10011,
+    "task": "dynamic10",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic10-10011-0.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10011-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic10-10011-1.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10011-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic10-10011-2.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10011-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Three-pin plug",
+    "id": "tacmind-precision4-10001",
+    "seed": 10001,
+    "task": "precision4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision4-10001-0.mp4",
+        "poster": "media/trios/tacmind-precision4-10001-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision4-10001-1.mp4",
+        "poster": "media/trios/tacmind-precision4-10001-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision4-10001-2.mp4",
+        "poster": "media/trios/tacmind-precision4-10001-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving power socket",
+    "id": "tacmind-dynamic0-10015",
+    "seed": 10015,
+    "task": "dynamic0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic0-10015-0.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10015-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic0-10015-1.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10015-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic0-10015-2.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10015-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Golf ball pickup",
+    "id": "tacmind-recog10-10002",
+    "seed": 10002,
+    "task": "recog10",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog10-10002-0.mp4",
+        "poster": "media/trios/tacmind-recog10-10002-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog10-10002-1.mp4",
+        "poster": "media/trios/tacmind-recog10-10002-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog10-10002-2.mp4",
+        "poster": "media/trios/tacmind-recog10-10002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "HDMI from a conveyor",
+    "id": "tacmind-dynamic8-10010",
+    "seed": 10010,
+    "task": "dynamic8",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic8-10010-0.mp4",
+        "poster": "media/trios/tacmind-dynamic8-10010-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic8-10010-1.mp4",
+        "poster": "media/trios/tacmind-dynamic8-10010-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic8-10010-2.mp4",
+        "poster": "media/trios/tacmind-dynamic8-10010-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Connector alignment",
+    "id": "tacmind-precision2-10018",
+    "seed": 10018,
+    "task": "precision2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision2-10018-0.mp4",
+        "poster": "media/trios/tacmind-precision2-10018-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision2-10018-1.mp4",
+        "poster": "media/trios/tacmind-precision2-10018-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision2-10018-2.mp4",
+        "poster": "media/trios/tacmind-precision2-10018-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Thread counting",
+    "id": "tacmind-recog5-10012",
+    "seed": 10012,
+    "task": "recog5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog5-10012-0.mp4",
+        "poster": "media/trios/tacmind-recog5-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog5-10012-1.mp4",
+        "poster": "media/trios/tacmind-recog5-10012-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog5-10012-2.mp4",
+        "poster": "media/trios/tacmind-recog5-10012-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Tube from a conveyor",
+    "id": "tacmind-dynamic4-10006",
+    "seed": 10006,
+    "task": "dynamic4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic4-10006-0.mp4",
+        "poster": "media/trios/tacmind-dynamic4-10006-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic4-10006-1.mp4",
+        "poster": "media/trios/tacmind-dynamic4-10006-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic4-10006-2.mp4",
+        "poster": "media/trios/tacmind-dynamic4-10006-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Hidden object retrieval",
+    "id": "tacmind-recog9-10012",
+    "seed": 10012,
+    "task": "recog9",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog9-10012-0.mp4",
+        "poster": "media/trios/tacmind-recog9-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog9-10012-1.mp4",
+        "poster": "media/trios/tacmind-recog9-10012-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog9-10012-2.mp4",
+        "poster": "media/trios/tacmind-recog9-10012-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Hidden golf ball",
+    "id": "tacmind-recog1-10012",
+    "seed": 10012,
+    "task": "recog1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog1-10012-0.mp4",
+        "poster": "media/trios/tacmind-recog1-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog1-10012-1.mp4",
+        "poster": "media/trios/tacmind-recog1-10012-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog1-10012-2.mp4",
+        "poster": "media/trios/tacmind-recog1-10012-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Ribbed cap selection",
+    "id": "tacmind-recog7-10005",
+    "seed": 10005,
+    "task": "recog7",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog7-10005-0.mp4",
+        "poster": "media/trios/tacmind-recog7-10005-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog7-10005-1.mp4",
+        "poster": "media/trios/tacmind-recog7-10005-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog7-10005-2.mp4",
+        "poster": "media/trios/tacmind-recog7-10005-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Golf ball selection",
+    "id": "tacmind-recog4-10014",
+    "seed": 10014,
+    "task": "recog4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog4-10014-0.mp4",
+        "poster": "media/trios/tacmind-recog4-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog4-10014-1.mp4",
+        "poster": "media/trios/tacmind-recog4-10014-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog4-10014-2.mp4",
+        "poster": "media/trios/tacmind-recog4-10014-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Nut sizing",
+    "id": "tacmind-recog0-10003",
+    "seed": 10003,
+    "task": "recog0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog0-10003-0.mp4",
+        "poster": "media/trios/tacmind-recog0-10003-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog0-10003-1.mp4",
+        "poster": "media/trios/tacmind-recog0-10003-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog0-10003-2.mp4",
+        "poster": "media/trios/tacmind-recog0-10003-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Sawtooth token",
+    "id": "tacmind-recog2-10012",
+    "seed": 10012,
+    "task": "recog2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog2-10012-0.mp4",
+        "poster": "media/trios/tacmind-recog2-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog2-10012-1.mp4",
+        "poster": "media/trios/tacmind-recog2-10012-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog2-10012-2.mp4",
+        "poster": "media/trios/tacmind-recog2-10012-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Wavy token",
+    "id": "tacmind-recog6-10011",
+    "seed": 10011,
+    "task": "recog6",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog6-10011-0.mp4",
+        "poster": "media/trios/tacmind-recog6-10011-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog6-10011-1.mp4",
+        "poster": "media/trios/tacmind-recog6-10011-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog6-10011-2.mp4",
+        "poster": "media/trios/tacmind-recog6-10011-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Hidden ribbed cap",
+    "id": "tacmind-recog3-10010",
+    "seed": 10010,
+    "task": "recog3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog3-10010-0.mp4",
+        "poster": "media/trios/tacmind-recog3-10010-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog3-10010-1.mp4",
+        "poster": "media/trios/tacmind-recog3-10010-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog3-10010-2.mp4",
+        "poster": "media/trios/tacmind-recog3-10010-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving bulb socket",
+    "id": "tacmind-dynamic1-10002",
+    "seed": 10002,
+    "task": "dynamic1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic1-10002-0.mp4",
+        "poster": "media/trios/tacmind-dynamic1-10002-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic1-10002-1.mp4",
+        "poster": "media/trios/tacmind-dynamic1-10002-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic1-10002-2.mp4",
+        "poster": "media/trios/tacmind-dynamic1-10002-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Bulb insertion",
+    "id": "tacmind-precision5-10001",
+    "seed": 10001,
+    "task": "precision5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision5-10001-0.mp4",
+        "poster": "media/trios/tacmind-precision5-10001-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision5-10001-1.mp4",
+        "poster": "media/trios/tacmind-precision5-10001-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision5-10001-2.mp4",
+        "poster": "media/trios/tacmind-precision5-10001-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Rubber tube holder",
+    "id": "tacmind-precision0-10012",
+    "seed": 10012,
+    "task": "precision0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision0-10012-0.mp4",
+        "poster": "media/trios/tacmind-precision0-10012-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision0-10012-1.mp4",
+        "poster": "media/trios/tacmind-precision0-10012-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision0-10012-2.mp4",
+        "poster": "media/trios/tacmind-precision0-10012-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving keyhole",
+    "id": "tacmind-dynamic5-10017",
+    "seed": 10017,
+    "task": "dynamic5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic5-10017-0.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10017-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic5-10017-1.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10017-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic5-10017-2.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10017-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving HDMI port",
+    "id": "tacmind-dynamic7-10012",
+    "seed": 10012,
+    "task": "dynamic7",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic7-10012-0.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic7-10012-1.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10012-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic7-10012-2.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10012-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving gear mount",
+    "id": "tacmind-dynamic9-10018",
+    "seed": 10018,
+    "task": "dynamic9",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic9-10018-0.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10018-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic9-10018-1.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10018-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic9-10018-2.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10018-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving USB port",
+    "id": "tacmind-dynamic2-10001",
+    "seed": 10001,
+    "task": "dynamic2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic2-10001-0.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10001-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic2-10001-1.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10001-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic2-10001-2.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10001-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Peg reorientation",
+    "id": "tacmind-recog8-10010",
+    "seed": 10010,
+    "task": "recog8",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog8-10010-0.mp4",
+        "poster": "media/trios/tacmind-recog8-10010-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog8-10010-1.mp4",
+        "poster": "media/trios/tacmind-recog8-10010-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog8-10010-2.mp4",
+        "poster": "media/trios/tacmind-recog8-10010-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Gear placement",
+    "id": "tacmind-precision3-10016",
+    "seed": 10016,
+    "task": "precision3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision3-10016-0.mp4",
+        "poster": "media/trios/tacmind-precision3-10016-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision3-10016-1.mp4",
+        "poster": "media/trios/tacmind-precision3-10016-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision3-10016-2.mp4",
+        "poster": "media/trios/tacmind-precision3-10016-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving tube holder",
+    "id": "tacmind-dynamic3-10019",
+    "seed": 10019,
+    "task": "dynamic3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic3-10019-0.mp4",
+        "poster": "media/trios/tacmind-dynamic3-10019-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic3-10019-1.mp4",
+        "poster": "media/trios/tacmind-dynamic3-10019-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic3-10019-2.mp4",
+        "poster": "media/trios/tacmind-dynamic3-10019-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Key insertion",
+    "id": "tacmind-precision1-10019",
+    "seed": 10019,
+    "task": "precision1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision1-10019-0.mp4",
+        "poster": "media/trios/tacmind-precision1-10019-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision1-10019-1.mp4",
+        "poster": "media/trios/tacmind-precision1-10019-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision1-10019-2.mp4",
+        "poster": "media/trios/tacmind-precision1-10019-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Key from a conveyor",
+    "id": "tacmind-dynamic6-10011",
+    "seed": 10011,
+    "task": "dynamic6",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic6-10011-0.mp4",
+        "poster": "media/trios/tacmind-dynamic6-10011-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic6-10011-1.mp4",
+        "poster": "media/trios/tacmind-dynamic6-10011-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic6-10011-2.mp4",
+        "poster": "media/trios/tacmind-dynamic6-10011-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Gear from a conveyor",
+    "id": "tacmind-dynamic10-10013",
+    "seed": 10013,
+    "task": "dynamic10",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic10-10013-0.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10013-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic10-10013-1.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10013-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic10-10013-2.mp4",
+        "poster": "media/trios/tacmind-dynamic10-10013-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Three-pin plug",
+    "id": "tacmind-precision4-10012",
+    "seed": 10012,
+    "task": "precision4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision4-10012-0.mp4",
+        "poster": "media/trios/tacmind-precision4-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision4-10012-1.mp4",
+        "poster": "media/trios/tacmind-precision4-10012-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision4-10012-2.mp4",
+        "poster": "media/trios/tacmind-precision4-10012-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving power socket",
+    "id": "tacmind-dynamic0-10004",
+    "seed": 10004,
+    "task": "dynamic0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic0-10004-0.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic0-10004-1.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10004-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic0-10004-2.mp4",
+        "poster": "media/trios/tacmind-dynamic0-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Golf ball pickup",
+    "id": "tacmind-recog10-10005",
+    "seed": 10005,
+    "task": "recog10",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog10-10005-0.mp4",
+        "poster": "media/trios/tacmind-recog10-10005-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog10-10005-1.mp4",
+        "poster": "media/trios/tacmind-recog10-10005-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog10-10005-2.mp4",
+        "poster": "media/trios/tacmind-recog10-10005-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "HDMI from a conveyor",
+    "id": "tacmind-dynamic8-10004",
+    "seed": 10004,
+    "task": "dynamic8",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic8-10004-0.mp4",
+        "poster": "media/trios/tacmind-dynamic8-10004-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic8-10004-1.mp4",
+        "poster": "media/trios/tacmind-dynamic8-10004-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic8-10004-2.mp4",
+        "poster": "media/trios/tacmind-dynamic8-10004-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Connector alignment",
+    "id": "tacmind-precision2-10007",
+    "seed": 10007,
+    "task": "precision2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision2-10007-0.mp4",
+        "poster": "media/trios/tacmind-precision2-10007-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision2-10007-1.mp4",
+        "poster": "media/trios/tacmind-precision2-10007-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision2-10007-2.mp4",
+        "poster": "media/trios/tacmind-precision2-10007-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Thread counting",
+    "id": "tacmind-recog5-10011",
+    "seed": 10011,
+    "task": "recog5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog5-10011-0.mp4",
+        "poster": "media/trios/tacmind-recog5-10011-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog5-10011-1.mp4",
+        "poster": "media/trios/tacmind-recog5-10011-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog5-10011-2.mp4",
+        "poster": "media/trios/tacmind-recog5-10011-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Tube from a conveyor",
+    "id": "tacmind-dynamic4-10001",
+    "seed": 10001,
+    "task": "dynamic4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic4-10001-0.mp4",
+        "poster": "media/trios/tacmind-dynamic4-10001-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic4-10001-1.mp4",
+        "poster": "media/trios/tacmind-dynamic4-10001-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic4-10001-2.mp4",
+        "poster": "media/trios/tacmind-dynamic4-10001-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Hidden object retrieval",
+    "id": "tacmind-recog9-10005",
+    "seed": 10005,
+    "task": "recog9",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog9-10005-0.mp4",
+        "poster": "media/trios/tacmind-recog9-10005-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog9-10005-1.mp4",
+        "poster": "media/trios/tacmind-recog9-10005-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog9-10005-2.mp4",
+        "poster": "media/trios/tacmind-recog9-10005-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Hidden golf ball",
+    "id": "tacmind-recog1-10004",
+    "seed": 10004,
+    "task": "recog1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog1-10004-0.mp4",
+        "poster": "media/trios/tacmind-recog1-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog1-10004-1.mp4",
+        "poster": "media/trios/tacmind-recog1-10004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog1-10004-2.mp4",
+        "poster": "media/trios/tacmind-recog1-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Ribbed cap selection",
+    "id": "tacmind-recog7-10011",
+    "seed": 10011,
+    "task": "recog7",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog7-10011-0.mp4",
+        "poster": "media/trios/tacmind-recog7-10011-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog7-10011-1.mp4",
+        "poster": "media/trios/tacmind-recog7-10011-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog7-10011-2.mp4",
+        "poster": "media/trios/tacmind-recog7-10011-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Golf ball selection",
+    "id": "tacmind-recog4-10004",
+    "seed": 10004,
+    "task": "recog4",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog4-10004-0.mp4",
+        "poster": "media/trios/tacmind-recog4-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog4-10004-1.mp4",
+        "poster": "media/trios/tacmind-recog4-10004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog4-10004-2.mp4",
+        "poster": "media/trios/tacmind-recog4-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Nut sizing",
+    "id": "tacmind-recog0-10014",
+    "seed": 10014,
+    "task": "recog0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog0-10014-0.mp4",
+        "poster": "media/trios/tacmind-recog0-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog0-10014-1.mp4",
+        "poster": "media/trios/tacmind-recog0-10014-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog0-10014-2.mp4",
+        "poster": "media/trios/tacmind-recog0-10014-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Sawtooth token",
+    "id": "tacmind-recog2-10014",
+    "seed": 10014,
+    "task": "recog2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog2-10014-0.mp4",
+        "poster": "media/trios/tacmind-recog2-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog2-10014-1.mp4",
+        "poster": "media/trios/tacmind-recog2-10014-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog2-10014-2.mp4",
+        "poster": "media/trios/tacmind-recog2-10014-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Wavy token",
+    "id": "tacmind-recog6-10004",
+    "seed": 10004,
+    "task": "recog6",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog6-10004-0.mp4",
+        "poster": "media/trios/tacmind-recog6-10004-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog6-10004-1.mp4",
+        "poster": "media/trios/tacmind-recog6-10004-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog6-10004-2.mp4",
+        "poster": "media/trios/tacmind-recog6-10004-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Hidden ribbed cap",
+    "id": "tacmind-recog3-10012",
+    "seed": 10012,
+    "task": "recog3",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-recog3-10012-0.mp4",
+        "poster": "media/trios/tacmind-recog3-10012-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-recog3-10012-1.mp4",
+        "poster": "media/trios/tacmind-recog3-10012-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-recog3-10012-2.mp4",
+        "poster": "media/trios/tacmind-recog3-10012-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving bulb socket",
+    "id": "tacmind-dynamic1-10001",
+    "seed": 10001,
+    "task": "dynamic1",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic1-10001-0.mp4",
+        "poster": "media/trios/tacmind-dynamic1-10001-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic1-10001-1.mp4",
+        "poster": "media/trios/tacmind-dynamic1-10001-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic1-10001-2.mp4",
+        "poster": "media/trios/tacmind-dynamic1-10001-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Bulb insertion",
+    "id": "tacmind-precision5-10003",
+    "seed": 10003,
+    "task": "precision5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision5-10003-0.mp4",
+        "poster": "media/trios/tacmind-precision5-10003-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision5-10003-1.mp4",
+        "poster": "media/trios/tacmind-precision5-10003-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision5-10003-2.mp4",
+        "poster": "media/trios/tacmind-precision5-10003-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Rubber tube holder",
+    "id": "tacmind-precision0-10001",
+    "seed": 10001,
+    "task": "precision0",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-precision0-10001-0.mp4",
+        "poster": "media/trios/tacmind-precision0-10001-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-precision0-10001-1.mp4",
+        "poster": "media/trios/tacmind-precision0-10001-1.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-precision0-10001-2.mp4",
+        "poster": "media/trios/tacmind-precision0-10001-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving keyhole",
+    "id": "tacmind-dynamic5-10014",
+    "seed": 10014,
+    "task": "dynamic5",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic5-10014-0.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10014-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic5-10014-1.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10014-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic5-10014-2.mp4",
+        "poster": "media/trios/tacmind-dynamic5-10014-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving HDMI port",
+    "id": "tacmind-dynamic7-10001",
+    "seed": 10001,
+    "task": "dynamic7",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic7-10001-0.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10001-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic7-10001-1.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10001-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic7-10001-2.mp4",
+        "poster": "media/trios/tacmind-dynamic7-10001-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving gear mount",
+    "id": "tacmind-dynamic9-10014",
+    "seed": 10014,
+    "task": "dynamic9",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic9-10014-0.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10014-0.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic9-10014-1.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10014-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic9-10014-2.mp4",
+        "poster": "media/trios/tacmind-dynamic9-10014-2.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      }
+    ]
+  },
+  {
+    "benchmark": "TacMind",
+    "title": "Moving USB port",
+    "id": "tacmind-dynamic2-10002",
+    "seed": 10002,
+    "task": "dynamic2",
+    "pairing": "same",
+    "baseline": "TacTalent + GPT-GEAR",
+    "tracks": [
+      {
+        "name": "TouchICL",
+        "src": "media/trios/tacmind-dynamic2-10002-0.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10002-0.webp",
+        "duration": 8,
+        "outcome": "Failure"
+      },
+      {
+        "name": "TacTalent",
+        "src": "media/trios/tacmind-dynamic2-10002-1.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10002-1.webp",
+        "duration": 8,
+        "outcome": "Success"
+      },
+      {
+        "name": "GPT-GEAR",
+        "src": "media/trios/tacmind-dynamic2-10002-2.mp4",
+        "poster": "media/trios/tacmind-dynamic2-10002-2.webp",
+        "duration": 8,
+        "outcome": "Success"
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <title>TouchICL · Pip</title>
+  <path d="M60 29V16L72 10" stroke="#F3531B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="75" cy="10" r="7.5" fill="#FFA511"/>
+  <rect x="3" y="39" width="114" height="23" rx="8" fill="#F3531B"/>
+  <rect x="13" y="22" width="94" height="56" rx="24" fill="#FFF5E5" stroke="#181A21" stroke-width="4"/>
+  <rect x="22" y="32" width="76" height="36" rx="16" fill="#171920"/>
+  <rect x="36.5" y="40" width="10" height="20" rx="5" fill="#FFF5E5"/>
+  <path d="M69 53L77 46L85 53" stroke="#FFF5E5" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="#F3531B" d="M22 74Q29 82 41 83L33 91L36 96L39 97L38 110L29 108Q27 107 25 104L17 93Q15 90 16 87Z"/>
+  <path fill="#F3531B" transform="translate(120) scale(-1 1)" d="M22 74Q29 82 41 83L33 91L36 96L39 97L38 110L29 108Q27 107 25 104L17 93Q15 90 16 87Z"/>
+  <path fill="#FFA511" d="M60 82C61.3 82 62 83.4 62.8 86.6Q65.2 95.1 74.4 97.4C77.7 98.3 77.7 100.1 74.4 101Q65.2 103.4 62.8 112.4C61.3 117.6 58.7 117.6 57.2 112.4Q54.8 103.4 45.6 101C42.3 100.1 42.3 98.3 45.6 97.4Q54.8 95.1 57.2 86.6C58 83.4 58.7 82 60 82Z"/>
+</svg>

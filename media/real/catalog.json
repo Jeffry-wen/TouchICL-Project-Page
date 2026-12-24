@@ -1,0 +1,2400 @@
+[
+  {
+    "id": "gear-05",
+    "title": "Gear assembly",
+    "robot": "RealMan",
+    "category": "Gear assembly",
+    "description": "The gripper adjusts the gray gear over the center peg, then lowers it beside the white gear.",
+    "speed": 8,
+    "src": "media/real/gear-05.mp4",
+    "poster": "media/real/gear-05.jpg",
+    "duration": 19.959,
+    "outcome": "Success",
+    "views": {
+      "wrist": {
+        "src": "media/real/gear-05-wrist.mp4",
+        "poster": "media/real/gear-05-wrist.jpg"
+      },
+      "left": {
+        "src": "media/real/gear-05-left.mp4",
+        "poster": "media/real/gear-05-left.jpg"
+      },
+      "right": {
+        "src": "media/real/gear-05-right.mp4",
+        "poster": "media/real/gear-05-right.jpg"
+      }
+    },
+    "recovery": {
+      "id": "gear-05",
+      "title": "Realign a tilted gear",
+      "issue": "The gear catches on the middle peg.",
+      "action": "The gripper backs off, levels the gear and adjusts its angle.",
+      "outcome": "The teeth mesh and the gripper releases.",
+      "trigger": 11.958,
+      "recoveryStart": 12.125,
+      "recoveryEnd": 13.708,
+      "type": "Tactile alert"
+    },
+    "skills": [
+      {
+        "start": 12.125,
+        "end": 13.708,
+        "name": "Align bore with peg"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Gear assembly",
+        "kind": "run"
+      },
+      {
+        "at": 11.958,
+        "header": "Tactile alert",
+        "text": "Realigning the gear",
+        "kind": "adjust"
+      },
+      {
+        "at": 13.958,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 19.209,
+        "header": "Complete",
+        "text": "Gear seated",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/gear-05.mp4",
+      "poster": "media/real/insets/gear-05.jpg"
+    }
+  },
+  {
+    "id": "unlock-02",
+    "title": "Key extraction",
+    "robot": "RealMan",
+    "category": "Key unlocking",
+    "description": "The wrist turns through half a revolution before lifting the key clear of the cylinder.",
+    "speed": 8,
+    "src": "media/real/unlock-02.mp4",
+    "poster": "media/real/unlock-02.jpg",
+    "duration": 16.834,
+    "outcome": "Success",
+    "views": {
+      "wrist": {
+        "src": "media/real/unlock-02-wrist.mp4",
+        "poster": "media/real/unlock-02-wrist.jpg"
+      },
+      "left": {
+        "src": "media/real/unlock-02-left.mp4",
+        "poster": "media/real/unlock-02-left.jpg"
+      },
+      "right": {
+        "src": "media/real/unlock-02-right.mp4",
+        "poster": "media/real/unlock-02-right.jpg"
+      }
+    },
+    "skills": [],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 16.084,
+        "header": "Complete",
+        "text": "Key removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/unlock-02.mp4",
+      "poster": "media/real/insets/unlock-02.jpg"
+    }
+  },
+  {
+    "id": "board-01",
+    "title": "Whiteboard erasing",
+    "robot": "RealMan",
+    "category": "Whiteboard erasing",
+    "description": "The arm picks up the eraser, wipes away the lettering and returns the eraser to the table.",
+    "speed": 8,
+    "src": "media/real/board-01.mp4",
+    "poster": "media/real/board-01.jpg",
+    "duration": 34.959,
+    "outcome": "Success",
+    "views": {
+      "wrist": {
+        "src": "media/real/board-01-wrist.mp4",
+        "poster": "media/real/board-01-wrist.jpg"
+      },
+      "left": {
+        "src": "media/real/board-01-left.mp4",
+        "poster": "media/real/board-01-left.jpg"
+      },
+      "right": {
+        "src": "media/real/board-01-right.mp4",
+        "poster": "media/real/board-01-right.jpg"
+      }
+    },
+    "recovery": {
+      "id": "board-01",
+      "title": "Secure the eraser",
+      "issue": "Contact changes as the gripper picks up the eraser.",
+      "action": "A short test lift confirms the eraser is moving with the fingers.",
+      "outcome": "The arm wipes the writing from the board.",
+      "trigger": 6.917,
+      "recoveryStart": 7.083,
+      "recoveryEnd": 7.792,
+      "type": "Tactile alert"
+    },
+    "skills": [
+      {
+        "start": 7.083,
+        "end": 7.792,
+        "name": "Verify load transfer"
+      },
+      {
+        "start": 16.583,
+        "end": 17.042,
+        "name": "Unload blocked contact"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Board wiping",
+        "kind": "run"
+      },
+      {
+        "at": 6.917,
+        "header": "Tactile alert",
+        "text": "Testing the lift",
+        "kind": "adjust"
+      },
+      {
+        "at": 8.417,
+        "header": "Resuming",
+        "text": "Eraser pickup",
+        "kind": "run"
+      },
+      {
+        "at": 12,
+        "header": "In progress",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 16.417,
+        "header": "Force limit",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 17.917,
+        "header": "Resuming",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 34.209,
+        "header": "Complete",
+        "text": "Writing cleared",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/board-01.mp4",
+      "poster": "media/real/insets/board-01.jpg"
+    }
+  },
+  {
+    "id": "gear-06",
+    "title": "Meshing gear teeth",
+    "robot": "RealMan",
+    "category": "Gear assembly",
+    "description": "The arm makes several small adjustments until the teeth of both gears mesh.",
+    "speed": 8,
+    "src": "media/real/gear-06.mp4",
+    "poster": "media/real/gear-06.jpg",
+    "duration": 27.375,
+    "outcome": "Success",
+    "views": {
+      "wrist": {
+        "src": "media/real/gear-06-wrist.mp4",
+        "poster": "media/real/gear-06-wrist.jpg"
+      },
+      "left": {
+        "src": "media/real/gear-06-left.mp4",
+        "poster": "media/real/gear-06-left.jpg"
+      },
+      "right": {
+        "src": "media/real/gear-06-right.mp4",
+        "poster": "media/real/gear-06-right.jpg"
+      }
+    },
+    "recovery": {
+      "id": "gear-06",
+      "title": "Meshing stubborn teeth",
+      "issue": "The gray gear stops on the teeth of its neighbor.",
+      "action": "The robot lifts the gear slightly and changes its angle.",
+      "outcome": "The two gears settle side by side.",
+      "trigger": 13.75,
+      "recoveryStart": 13.917,
+      "recoveryEnd": 15.125,
+      "type": "Force limit"
+    },
+    "skills": [
+      {
+        "start": 11.75,
+        "end": 12.875,
+        "name": "Unload blocked contact"
+      },
+      {
+        "start": 13.917,
+        "end": 15.125,
+        "name": "Align bore with peg"
+      },
+      {
+        "start": 17.25,
+        "end": 18.375,
+        "name": "Align gear teeth"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Gear assembly",
+        "kind": "run"
+      },
+      {
+        "at": 11.625,
+        "header": "Force limit",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 13.125,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 13.75,
+        "header": "Force limit",
+        "text": "Realigning the gear",
+        "kind": "adjust"
+      },
+      {
+        "at": 15.375,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 17.125,
+        "header": "Force limit",
+        "text": "Adjusting tooth angle",
+        "kind": "adjust"
+      },
+      {
+        "at": 18.625,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 26.625,
+        "header": "Complete",
+        "text": "Gear seated",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/gear-06.mp4",
+      "poster": "media/real/insets/gear-06.jpg"
+    }
+  },
+  {
+    "id": "unlock-04",
+    "title": "Recovering a turn",
+    "robot": "RealMan",
+    "category": "Key unlocking",
+    "description": "After meeting resistance, the arm adjusts its grip on the turn and pulls the key free.",
+    "speed": 8,
+    "src": "media/real/unlock-04.mp4",
+    "poster": "media/real/unlock-04.jpg",
+    "duration": 34.5,
+    "outcome": "Success",
+    "views": {
+      "wrist": {
+        "src": "media/real/unlock-04-wrist.mp4",
+        "poster": "media/real/unlock-04-wrist.jpg"
+      },
+      "left": {
+        "src": "media/real/unlock-04-left.mp4",
+        "poster": "media/real/unlock-04-left.jpg"
+      },
+      "right": {
+        "src": "media/real/unlock-04-right.mp4",
+        "poster": "media/real/unlock-04-right.jpg"
+      }
+    },
+    "recovery": {
+      "id": "unlock-04",
+      "title": "Free a stuck key",
+      "issue": "The key resists the turn.",
+      "action": "The wrist backs off slightly and tries a short pull.",
+      "outcome": "The gripper turns again and extracts the key.",
+      "trigger": 7.708,
+      "recoveryStart": 7.875,
+      "recoveryEnd": 9.625,
+      "type": "Force limit"
+    },
+    "skills": [
+      {
+        "start": 7.208,
+        "end": 7.5,
+        "name": "Preserve engagement"
+      },
+      {
+        "start": 7.875,
+        "end": 9.625,
+        "name": "Unload rotation"
+      },
+      {
+        "start": 13.417,
+        "end": 13.667,
+        "name": "Unload rotation"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 7.042,
+        "header": "Force limit",
+        "text": "Keeping the key seated",
+        "kind": "adjust"
+      },
+      {
+        "at": 7.708,
+        "header": "Force limit",
+        "text": "Easing the twist",
+        "kind": "adjust"
+      },
+      {
+        "at": 9.875,
+        "header": "Resuming",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 13.25,
+        "header": "Force limit",
+        "text": "Easing the twist",
+        "kind": "adjust"
+      },
+      {
+        "at": 14.75,
+        "header": "Resuming",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 33.75,
+        "header": "Complete",
+        "text": "Key removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/unlock-04.mp4",
+      "poster": "media/real/insets/unlock-04.jpg"
+    }
+  },
+  {
+    "id": "gear-03",
+    "title": "Centering a gear",
+    "robot": "RealMan",
+    "category": "Gear assembly",
+    "description": "The gripper centers the bore over the peg and releases the gear in place.",
+    "speed": 8,
+    "src": "media/real/gear-03.mp4",
+    "poster": "media/real/gear-03.jpg",
+    "duration": 21.292,
+    "outcome": "Success",
+    "recovery": {
+      "id": "gear-03",
+      "title": "Center the hub",
+      "issue": "The hub is off center as it meets the peg.",
+      "action": "The arm lifts the gear and shifts it sideways before descending.",
+      "outcome": "The gear slides onto the peg.",
+      "trigger": 12.792,
+      "recoveryStart": 12.875,
+      "recoveryEnd": 14.625,
+      "type": "Force limit"
+    },
+    "skills": [
+      {
+        "start": 12.875,
+        "end": 14.625,
+        "name": "Align bore with peg"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Gear assembly",
+        "kind": "run"
+      },
+      {
+        "at": 12.792,
+        "header": "Force limit",
+        "text": "Realigning the gear",
+        "kind": "adjust"
+      },
+      {
+        "at": 14.875,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 20.542,
+        "header": "Complete",
+        "text": "Gear seated",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/gear-03.mp4",
+      "poster": "media/real/insets/gear-03.jpg"
+    }
+  },
+  {
+    "id": "unlock-01",
+    "title": "Turning a key",
+    "robot": "RealMan",
+    "category": "Key unlocking",
+    "description": "A close view of the gripper closing on the key, turning it and lifting it free.",
+    "speed": 8,
+    "src": "media/real/unlock-01.mp4",
+    "poster": "media/real/unlock-01.jpg",
+    "duration": 19.584,
+    "outcome": "Success",
+    "skills": [],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 18.834,
+        "header": "Complete",
+        "text": "Key removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/unlock-01.mp4",
+      "poster": "media/real/insets/unlock-01.jpg"
+    }
+  },
+  {
+    "id": "gear-07",
+    "title": "Seating a gear",
+    "robot": "RealMan",
+    "category": "Gear assembly",
+    "description": "The gear slides down the middle peg and stays in place as the fingers open.",
+    "speed": 8,
+    "src": "media/real/gear-07.mp4",
+    "poster": "media/real/gear-07.jpg",
+    "duration": 23.334,
+    "outcome": "Success",
+    "recovery": {
+      "id": "gear-07",
+      "title": "Adjust the tooth angle",
+      "issue": "The gear stops partway down the peg.",
+      "action": "The wrist makes a small turn before the gripper lowers the gear.",
+      "outcome": "The gray gear seats beside the white one.",
+      "trigger": 14.583,
+      "recoveryStart": 14.75,
+      "recoveryEnd": 16.792,
+      "type": "Force limit"
+    },
+    "skills": [
+      {
+        "start": 14.75,
+        "end": 16.792,
+        "name": "Align bore with peg"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Gear assembly",
+        "kind": "run"
+      },
+      {
+        "at": 14.583,
+        "header": "Force limit",
+        "text": "Realigning the gear",
+        "kind": "adjust"
+      },
+      {
+        "at": 17.042,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 22.584,
+        "header": "Complete",
+        "text": "Gear seated",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/gear-07.mp4",
+      "poster": "media/real/insets/gear-07.jpg"
+    }
+  },
+  {
+    "id": "unlock-05",
+    "title": "Freeing a key",
+    "robot": "RealMan",
+    "category": "Key unlocking",
+    "description": "The arm pauses during rotation, resumes the turn and withdraws the key.",
+    "speed": 8,
+    "src": "media/real/unlock-05.mp4",
+    "poster": "media/real/unlock-05.jpg",
+    "duration": 37.125,
+    "outcome": "Success",
+    "recovery": {
+      "id": "unlock-05",
+      "title": "Release the twist",
+      "issue": "The key resists extraction.",
+      "action": "The wrist reverses a small part of the turn before lifting.",
+      "outcome": "The key comes free.",
+      "trigger": 7.708,
+      "recoveryStart": 7.833,
+      "recoveryEnd": 9.667,
+      "type": "Force limit"
+    },
+    "skills": [
+      {
+        "start": 7.833,
+        "end": 9.667,
+        "name": "Unload rotation"
+      },
+      {
+        "start": 14.333,
+        "end": 14.542,
+        "name": "Preserve engagement"
+      },
+      {
+        "start": 15.542,
+        "end": 17.417,
+        "name": "Unload rotation"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 7.708,
+        "header": "Force limit",
+        "text": "Easing the twist",
+        "kind": "adjust"
+      },
+      {
+        "at": 9.917,
+        "header": "Resuming",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 14.125,
+        "header": "Force limit",
+        "text": "Keeping the key seated",
+        "kind": "adjust"
+      },
+      {
+        "at": 15.417,
+        "header": "Force limit",
+        "text": "Easing the twist",
+        "kind": "adjust"
+      },
+      {
+        "at": 17.667,
+        "header": "Resuming",
+        "text": "Key extraction",
+        "kind": "run"
+      },
+      {
+        "at": 36.375,
+        "header": "Complete",
+        "text": "Key removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/unlock-05.mp4",
+      "poster": "media/real/insets/unlock-05.jpg"
+    }
+  },
+  {
+    "id": "gear-08",
+    "title": "Checking the fit",
+    "robot": "RealMan",
+    "category": "Gear assembly",
+    "description": "The gripper settles the gear against its neighbor and withdraws.",
+    "speed": 8,
+    "src": "media/real/gear-08.mp4",
+    "poster": "media/real/gear-08.jpg",
+    "duration": 32.042,
+    "outcome": "Success",
+    "recovery": {
+      "id": "gear-08",
+      "title": "Recenter the grip",
+      "issue": "One finger makes contact before the other.",
+      "action": "The gripper retreats and opens again to clear the hub.",
+      "outcome": "The gripper secures the gear and fits it onto the peg.",
+      "trigger": 6.875,
+      "recoveryStart": 7.042,
+      "recoveryEnd": 7.833,
+      "type": "Force limit"
+    },
+    "skills": [
+      {
+        "start": 7.042,
+        "end": 7.833,
+        "name": "Unload blocked contact"
+      },
+      {
+        "start": 17.708,
+        "end": 19.75,
+        "name": "Align bore with peg"
+      },
+      {
+        "start": 23.875,
+        "end": 25.0,
+        "name": "Verify gear seating"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Gear assembly",
+        "kind": "run"
+      },
+      {
+        "at": 6.875,
+        "header": "Force limit",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 8.375,
+        "header": "Resuming",
+        "text": "Gear pickup",
+        "kind": "run"
+      },
+      {
+        "at": 17.542,
+        "header": "Force limit",
+        "text": "Realigning the gear",
+        "kind": "adjust"
+      },
+      {
+        "at": 20.0,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 23.708,
+        "header": "Force limit",
+        "text": "Checking the fit",
+        "kind": "adjust"
+      },
+      {
+        "at": 25.25,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 31.292,
+        "header": "Complete",
+        "text": "Gear seated",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/gear-08.mp4",
+      "poster": "media/real/insets/gear-08.jpg"
+    }
+  },
+  {
+    "id": "gear-02",
+    "title": "Gear pickup and insertion",
+    "robot": "RealMan",
+    "category": "Gear assembly",
+    "description": "The fingers reopen around the gray gear, grip it again and lower it onto the center peg.",
+    "speed": 8,
+    "src": "media/real/tr-gear-02.mp4",
+    "poster": "media/real/tr-gear-02.jpg",
+    "duration": 28.333,
+    "outcome": "Success",
+    "skills": [
+      {
+        "start": 2.9,
+        "end": 4.9,
+        "name": "Unload blocked contact",
+        "approximate": true
+      },
+      {
+        "start": 6.0,
+        "end": 7.4,
+        "name": "Unload blocked contact",
+        "approximate": true
+      },
+      {
+        "start": 20.9,
+        "end": 22.4,
+        "name": "Align gear teeth",
+        "approximate": true
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Gear assembly",
+        "kind": "run"
+      },
+      {
+        "at": 2.9,
+        "header": "Adjustment",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 5.15,
+        "header": "Resuming",
+        "text": "Gear pickup",
+        "kind": "run"
+      },
+      {
+        "at": 6.0,
+        "header": "Adjustment",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 7.65,
+        "header": "Resuming",
+        "text": "Gear pickup",
+        "kind": "run"
+      },
+      {
+        "at": 20.9,
+        "header": "Adjustment",
+        "text": "Adjusting tooth angle",
+        "kind": "adjust"
+      },
+      {
+        "at": 22.65,
+        "header": "Resuming",
+        "text": "Gear alignment",
+        "kind": "run"
+      },
+      {
+        "at": 27.583,
+        "header": "Complete",
+        "text": "Gear seated",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/tr-gear-02.mp4",
+      "poster": "media/real/insets/tr-gear-02.jpg",
+      "stills": true
+    }
+  },
+  {
+    "id": "board-02",
+    "title": "Testing the grip",
+    "robot": "RealMan",
+    "category": "Whiteboard erasing",
+    "description": "The arm eases the load and tests the return stroke.",
+    "speed": 8,
+    "recovery": {
+      "id": "board-02",
+      "title": "Change direction",
+      "issue": "Contact changes at the end of a stroke.",
+      "action": "The arm eases the load and tests the return stroke.",
+      "outcome": "The robot clears the writing and returns the eraser.",
+      "trigger": 29.625,
+      "type": "Tactile alert",
+      "recoveryStart": 29.792,
+      "recoveryEnd": 30.292
+    },
+    "src": "media/real/board-ours-02.mp4",
+    "poster": "media/real/board-ours-02.jpg",
+    "outcome": "Success",
+    "duration": 55.833,
+    "skills": [
+      {
+        "start": 5.667,
+        "end": 6.0,
+        "name": "Verify load transfer"
+      },
+      {
+        "start": 6.417,
+        "end": 6.833,
+        "name": "Verify load transfer"
+      },
+      {
+        "start": 10.875,
+        "end": 11.292,
+        "name": "Unload blocked contact"
+      },
+      {
+        "start": 11.625,
+        "end": 12.0,
+        "name": "Check eraser contact"
+      },
+      {
+        "start": 29.792,
+        "end": 30.292,
+        "name": "Test return stroke"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Board wiping",
+        "kind": "run"
+      },
+      {
+        "at": 5.5,
+        "header": "Force limit",
+        "text": "Testing the lift",
+        "kind": "adjust"
+      },
+      {
+        "at": 6.25,
+        "header": "Force limit",
+        "text": "Testing the lift",
+        "kind": "adjust"
+      },
+      {
+        "at": 7.75,
+        "header": "Resuming",
+        "text": "Eraser pickup",
+        "kind": "run"
+      },
+      {
+        "at": 10.708,
+        "header": "Force limit",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 11.5,
+        "header": "Force limit",
+        "text": "Checking contact",
+        "kind": "adjust"
+      },
+      {
+        "at": 13.0,
+        "header": "Resuming",
+        "text": "Eraser pickup",
+        "kind": "run"
+      },
+      {
+        "at": 22,
+        "header": "In progress",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 29.625,
+        "header": "Tactile alert",
+        "text": "Reversing the stroke",
+        "kind": "adjust"
+      },
+      {
+        "at": 31.125,
+        "header": "Resuming",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 55.083,
+        "header": "Complete",
+        "text": "Writing cleared",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/board-ours-02.mp4",
+      "poster": "media/real/insets/board-ours-02.jpg"
+    }
+  },
+  {
+    "id": "board-03",
+    "title": "Keeping the eraser flat",
+    "robot": "RealMan",
+    "category": "Whiteboard erasing",
+    "description": "The arm probes a short distance to the left.",
+    "speed": 8,
+    "recovery": {
+      "id": "board-03",
+      "title": "Check eraser travel",
+      "issue": "Contact changes during wiping.",
+      "action": "The arm probes a short distance to the left.",
+      "outcome": "The robot clears the writing and returns the eraser.",
+      "trigger": 14.458,
+      "type": "Tactile alert",
+      "recoveryStart": 14.542,
+      "recoveryEnd": 15.25
+    },
+    "src": "media/real/board-ours-03.mp4",
+    "poster": "media/real/board-ours-03.jpg",
+    "outcome": "Success",
+    "duration": 35.667,
+    "skills": [
+      {
+        "start": 14.542,
+        "end": 15.25,
+        "name": "Check eraser contact"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Board wiping",
+        "kind": "run"
+      },
+      {
+        "at": 13,
+        "header": "In progress",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 14.458,
+        "header": "Tactile alert",
+        "text": "Checking contact",
+        "kind": "adjust"
+      },
+      {
+        "at": 15.958,
+        "header": "Resuming",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 34.917,
+        "header": "Complete",
+        "text": "Writing cleared",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/board-ours-03.mp4",
+      "poster": "media/real/insets/board-ours-03.jpg"
+    }
+  },
+  {
+    "id": "board-04",
+    "title": "Lifting to relieve pressure",
+    "robot": "RealMan",
+    "category": "Whiteboard erasing",
+    "description": "A short lift relieves pressure on the board.",
+    "speed": 8,
+    "recovery": {
+      "id": "board-04",
+      "title": "Ease the grip load",
+      "issue": "The fingers spread under load.",
+      "action": "A short lift relieves pressure on the board.",
+      "outcome": "The robot clears the writing and returns the eraser.",
+      "trigger": 14.167,
+      "type": "Grip opening",
+      "recoveryStart": 14.333,
+      "recoveryEnd": 14.583
+    },
+    "src": "media/real/board-ours-04.mp4",
+    "poster": "media/real/board-ours-04.jpg",
+    "outcome": "Success",
+    "duration": 30.0,
+    "skills": [
+      {
+        "start": 14.333,
+        "end": 14.583,
+        "name": "Check eraser contact"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Board wiping",
+        "kind": "run"
+      },
+      {
+        "at": 12,
+        "header": "In progress",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 14.167,
+        "header": "Grip opens",
+        "text": "Checking contact",
+        "kind": "adjust"
+      },
+      {
+        "at": 15.667,
+        "header": "Resuming",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 29.25,
+        "header": "Complete",
+        "text": "Writing cleared",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/board-ours-04.mp4",
+      "poster": "media/real/insets/board-ours-04.jpg"
+    }
+  },
+  {
+    "id": "board-05",
+    "title": "Lifting the eraser to reduce pressure",
+    "robot": "RealMan",
+    "category": "Whiteboard erasing",
+    "description": "TouchICL raises the eraser slightly before resuming.",
+    "speed": 8,
+    "recovery": {
+      "id": "board-05",
+      "title": "Back off under load",
+      "issue": "The grip opens as pressure rises.",
+      "action": "TouchICL raises the eraser slightly before resuming.",
+      "outcome": "The robot clears the writing and returns the eraser.",
+      "trigger": 16.458,
+      "type": "Grip opening",
+      "recoveryStart": 16.625,
+      "recoveryEnd": 16.875
+    },
+    "src": "media/real/board-ours-05.mp4",
+    "poster": "media/real/board-ours-05.jpg",
+    "outcome": "Success",
+    "duration": 36.75,
+    "skills": [
+      {
+        "start": 9.458,
+        "end": 10.375,
+        "name": "Unload blocked contact"
+      },
+      {
+        "start": 16.625,
+        "end": 16.875,
+        "name": "Relieve pressure"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Board wiping",
+        "kind": "run"
+      },
+      {
+        "at": 9.292,
+        "header": "Force limit",
+        "text": "Backing off",
+        "kind": "adjust"
+      },
+      {
+        "at": 10.792,
+        "header": "Resuming",
+        "text": "Eraser pickup",
+        "kind": "run"
+      },
+      {
+        "at": 14,
+        "header": "In progress",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 16.458,
+        "header": "Grip opens",
+        "text": "Lifting slightly",
+        "kind": "adjust"
+      },
+      {
+        "at": 17.958,
+        "header": "Resuming",
+        "text": "Wiping the board",
+        "kind": "run"
+      },
+      {
+        "at": 36.0,
+        "header": "Complete",
+        "text": "Writing cleared",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/board-ours-05.mp4",
+      "poster": "media/real/insets/board-ours-05.jpg"
+    }
+  },
+  {
+    "id": "plate-01",
+    "title": "Lifting the cloth after a force stop",
+    "robot": "RealMan",
+    "category": "Plate wiping",
+    "description": "The gripper reverses a short distance and lifts the fold.",
+    "speed": 8,
+    "recovery": {
+      "id": "plate-01",
+      "title": "Lift after a force stop",
+      "issue": "The sweep stops as the load reaches the force limit.",
+      "action": "The gripper reverses a short distance and lifts the fold.",
+      "outcome": "The exposed plate is clear. The gripper puts the cloth back on the mat.",
+      "trigger": 22.583,
+      "type": "Force limit",
+      "recoveryStart": 22.958,
+      "recoveryEnd": 26.583
+    },
+    "src": "media/real/plate-01-wrist.mp4",
+    "poster": "media/real/plate-01-wrist.jpg",
+    "view": "Wrist",
+    "outcome": "Success",
+    "duration": 33.875,
+    "skills": [
+      {
+        "start": 22.958,
+        "end": 26.583,
+        "name": "Relieve pressure and lift"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Picking up the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 4.875,
+        "header": "In progress",
+        "text": "Lifting the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 10.75,
+        "header": "In progress",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 15.625,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 17.5,
+        "header": "In progress",
+        "text": "Wiping again",
+        "kind": "run"
+      },
+      {
+        "at": 22.583,
+        "header": "Force limit",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 26.583,
+        "header": "Resuming",
+        "text": "Moving the cloth aside",
+        "kind": "run"
+      },
+      {
+        "at": 26.917,
+        "header": "In progress",
+        "text": "Returning the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 32.792,
+        "header": "Complete",
+        "text": "Ink removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/plate-01.mp4",
+      "poster": "media/real/insets/plate-01.jpg",
+      "view": "External"
+    },
+    "views": {
+      "front": {
+        "src": "media/real/plate-01.mp4",
+        "poster": "media/real/plate-01.jpg"
+      },
+      "left": {
+        "src": "media/real/plate-01-left.mp4",
+        "poster": "media/real/plate-01-left.jpg"
+      },
+      "right": {
+        "src": "media/real/plate-01-right.mp4",
+        "poster": "media/real/plate-01-right.jpg"
+      }
+    }
+  },
+  {
+    "id": "plate-02",
+    "title": "Testing a new fold",
+    "robot": "RealMan",
+    "category": "Plate wiping",
+    "description": "The gripper lifts twice in small increments to check that the cloth follows.",
+    "speed": 8,
+    "recovery": {
+      "id": "plate-02",
+      "title": "Test the grip on a new fold",
+      "issue": "A tactile alert interrupts the grasp before the test lift.",
+      "action": "The gripper lifts twice in small increments to check that the cloth follows.",
+      "outcome": "A thicker fold sweeps the remaining ink away.",
+      "trigger": 33.667,
+      "type": "Tactile alert",
+      "recoveryStart": 34.042,
+      "recoveryEnd": 36.583
+    },
+    "src": "media/real/plate-02-wrist.mp4",
+    "poster": "media/real/plate-02-wrist.jpg",
+    "view": "Wrist",
+    "outcome": "Success",
+    "duration": 55.125,
+    "skills": [
+      {
+        "start": 18.125,
+        "end": 19.875,
+        "name": "Back away from the rim"
+      },
+      {
+        "start": 34.042,
+        "end": 36.583,
+        "name": "Test the grip on the fold"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Picking up the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 4.208,
+        "header": "In progress",
+        "text": "Lifting the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 11.375,
+        "header": "In progress",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 17.792,
+        "header": "Tactile alert",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 19.875,
+        "header": "Resuming",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 20.208,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 26.625,
+        "header": "In progress",
+        "text": "Grasping a new fold",
+        "kind": "run"
+      },
+      {
+        "at": 33.667,
+        "header": "Tactile alert",
+        "text": "Checking the grip",
+        "kind": "adjust"
+      },
+      {
+        "at": 36.583,
+        "header": "Resuming",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 36.917,
+        "header": "In progress",
+        "text": "Positioning the fold",
+        "kind": "run"
+      },
+      {
+        "at": 38.583,
+        "header": "In progress",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 40.5,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 43.5,
+        "header": "In progress",
+        "text": "Wiping again",
+        "kind": "run"
+      },
+      {
+        "at": 51.208,
+        "header": "In progress",
+        "text": "Exposing the plate",
+        "kind": "run"
+      },
+      {
+        "at": 54.042,
+        "header": "Complete",
+        "text": "Ink removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/plate-02.mp4",
+      "poster": "media/real/insets/plate-02.jpg",
+      "view": "External"
+    },
+    "views": {
+      "front": {
+        "src": "media/real/plate-02.mp4",
+        "poster": "media/real/plate-02.jpg"
+      },
+      "left": {
+        "src": "media/real/plate-02-left.mp4",
+        "poster": "media/real/plate-02-left.jpg"
+      },
+      "right": {
+        "src": "media/real/plate-02-right.mp4",
+        "poster": "media/real/plate-02-right.jpg"
+      }
+    }
+  },
+  {
+    "id": "plate-03",
+    "title": "Wiping across the remaining strokes",
+    "robot": "RealMan",
+    "category": "Plate wiping",
+    "description": "The gripper rises slightly and sweeps left while holding the fold.",
+    "speed": 8,
+    "recovery": {
+      "id": "plate-03",
+      "title": "Ease pressure before sweeping",
+      "issue": "A tactile alert interrupts the descent onto the plate.",
+      "action": "The gripper rises slightly and sweeps left while holding the fold.",
+      "outcome": "Another pass removes the last black strokes.",
+      "trigger": 9.292,
+      "type": "Tactile alert",
+      "recoveryStart": 9.625,
+      "recoveryEnd": 11.375
+    },
+    "src": "media/real/plate-03-wrist.mp4",
+    "poster": "media/real/plate-03-wrist.jpg",
+    "view": "Wrist",
+    "outcome": "Success",
+    "duration": 29.833,
+    "skills": [
+      {
+        "start": 9.625,
+        "end": 11.375,
+        "name": "Ease contact before wiping"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Picking up the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 3.833,
+        "header": "In progress",
+        "text": "Lifting the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 9.292,
+        "header": "Tactile alert",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 11.375,
+        "header": "Resuming",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 11.708,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 14.25,
+        "header": "In progress",
+        "text": "Wiping again",
+        "kind": "run"
+      },
+      {
+        "at": 18.542,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 21.25,
+        "header": "In progress",
+        "text": "Targeting the last strokes",
+        "kind": "run"
+      },
+      {
+        "at": 25.75,
+        "header": "In progress",
+        "text": "Exposing the plate",
+        "kind": "run"
+      },
+      {
+        "at": 28.75,
+        "header": "Complete",
+        "text": "Ink removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/plate-03.mp4",
+      "poster": "media/real/insets/plate-03.jpg",
+      "view": "External"
+    },
+    "views": {
+      "front": {
+        "src": "media/real/plate-03.mp4",
+        "poster": "media/real/plate-03.jpg"
+      },
+      "left": {
+        "src": "media/real/plate-03-left.mp4",
+        "poster": "media/real/plate-03-left.jpg"
+      },
+      "right": {
+        "src": "media/real/plate-03-right.mp4",
+        "poster": "media/real/plate-03-right.jpg"
+      }
+    }
+  },
+  {
+    "id": "plate-04",
+    "title": "Ink remains after repeated passes",
+    "robot": "RealMan",
+    "category": "Plate wiping",
+    "description": "The gripper backs off and tries another wiping pass.",
+    "speed": 8,
+    "recovery": {
+      "id": "plate-04",
+      "title": "Stop with the ink still visible",
+      "issue": "A second tactile alert interrupts the approach.",
+      "action": "The gripper backs off and tries another wiping pass.",
+      "outcome": "The star remains visible. TouchICL releases the cloth and reports the incomplete task.",
+      "trigger": 19.125,
+      "type": "Tactile alert",
+      "recoveryStart": 19.5,
+      "recoveryEnd": 21.375
+    },
+    "src": "media/real/plate-04-wrist.mp4",
+    "poster": "media/real/plate-04-wrist.jpg",
+    "view": "Wrist",
+    "outcome": "Failure",
+    "duration": 42.292,
+    "skills": [
+      {
+        "start": 10.125,
+        "end": 11.792,
+        "name": "Reduce pressure on the cloth"
+      },
+      {
+        "start": 19.5,
+        "end": 21.375,
+        "name": "Back off before the next pass"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Picking up the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 3.958,
+        "header": "In progress",
+        "text": "Lifting the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 9.792,
+        "header": "Tactile alert",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 11.792,
+        "header": "Resuming",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 12.125,
+        "header": "In progress",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 15.917,
+        "header": "In progress",
+        "text": "Ink still visible",
+        "kind": "run"
+      },
+      {
+        "at": 19.125,
+        "header": "Tactile alert",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 21.375,
+        "header": "Resuming",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 21.708,
+        "header": "In progress",
+        "text": "Wiping again",
+        "kind": "run"
+      },
+      {
+        "at": 28.125,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 31.083,
+        "header": "In progress",
+        "text": "Ink still visible",
+        "kind": "run"
+      },
+      {
+        "at": 33.75,
+        "header": "In progress",
+        "text": "Trying another fold",
+        "kind": "run"
+      },
+      {
+        "at": 35.708,
+        "header": "In progress",
+        "text": "Exposing the plate",
+        "kind": "run"
+      },
+      {
+        "at": 38.708,
+        "header": "In progress",
+        "text": "Ink still visible",
+        "kind": "run"
+      },
+      {
+        "at": 41.209,
+        "header": "Stopped",
+        "text": "Ink remains",
+        "kind": "fail"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/plate-04.mp4",
+      "poster": "media/real/insets/plate-04.jpg",
+      "view": "External"
+    },
+    "views": {
+      "front": {
+        "src": "media/real/plate-04.mp4",
+        "poster": "media/real/plate-04.jpg"
+      },
+      "left": {
+        "src": "media/real/plate-04-left.mp4",
+        "poster": "media/real/plate-04-left.jpg"
+      },
+      "right": {
+        "src": "media/real/plate-04-right.mp4",
+        "poster": "media/real/plate-04-right.jpg"
+      }
+    }
+  },
+  {
+    "id": "plate-05",
+    "title": "Lifting the bunched cloth",
+    "robot": "RealMan",
+    "category": "Plate wiping",
+    "description": "The gripper backs up slightly, lifts the cloth and carries it to the right.",
+    "speed": 8,
+    "recovery": {
+      "id": "plate-05",
+      "title": "Lift a bunched cloth",
+      "issue": "The fabric bunches during a return stroke and a tactile alert stops the motion.",
+      "action": "The gripper backs up slightly, lifts the cloth and carries it to the right.",
+      "outcome": "The ink has disappeared from the upper left of the inner ring.",
+      "trigger": 35.792,
+      "type": "Tactile alert",
+      "recoveryStart": 36.167,
+      "recoveryEnd": 40.667
+    },
+    "src": "media/real/plate-05-wrist.mp4",
+    "poster": "media/real/plate-05-wrist.jpg",
+    "view": "Wrist",
+    "outcome": "Success",
+    "duration": 41.917,
+    "skills": [
+      {
+        "start": 16.708,
+        "end": 19.792,
+        "name": "Change the wiping direction"
+      },
+      {
+        "start": 36.167,
+        "end": 40.667,
+        "name": "Lift the bunched cloth"
+      }
+    ],
+    "states": [
+      {
+        "at": 0,
+        "header": "In progress",
+        "text": "Picking up the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 4.458,
+        "header": "In progress",
+        "text": "Lifting the cloth",
+        "kind": "run"
+      },
+      {
+        "at": 10.042,
+        "header": "In progress",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 16.375,
+        "header": "Grip opens",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 19.792,
+        "header": "Resuming",
+        "text": "Wiping the plate",
+        "kind": "run"
+      },
+      {
+        "at": 20.125,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 23.167,
+        "header": "In progress",
+        "text": "Wiping again",
+        "kind": "run"
+      },
+      {
+        "at": 27.708,
+        "header": "In progress",
+        "text": "Checking the mark",
+        "kind": "run"
+      },
+      {
+        "at": 31.25,
+        "header": "In progress",
+        "text": "Targeting a small spot",
+        "kind": "run"
+      },
+      {
+        "at": 35.792,
+        "header": "Tactile alert",
+        "text": "Easing pressure",
+        "kind": "adjust"
+      },
+      {
+        "at": 40.834,
+        "header": "Complete",
+        "text": "Ink removed",
+        "kind": "ok"
+      }
+    ],
+    "inset": {
+      "src": "media/real/insets/plate-05.mp4",
+      "poster": "media/real/insets/plate-05.jpg",
+      "view": "External"
+    },
+    "views": {
+      "front": {
+        "src": "media/real/plate-05.mp4",
+        "poster": "media/real/plate-05.jpg"
+      },
+      "left": {
+        "src": "media/real/plate-05-left.mp4",
+        "poster": "media/real/plate-05-left.jpg"
+      },
+      "right": {
+        "src": "media/real/plate-05-right.mp4",
+        "poster": "media/real/plate-05-right.jpg"
+      }
+    }
+  },
+  {
+    "id": "cups-01",
+    "robot": "Tianji",
+    "category": "Cup stacking",
+    "title": "Cup stacking · TouchICL",
+    "description": "Each robot lifts the left cup over the middle one, then adds the last cup with its right gripper. Both stacks stay upright after release.",
+    "src": "media/real/cups/touchicl-scene.mp4",
+    "poster": "media/real/cups/touchicl-scene.jpg",
+    "duration": 18.0,
+    "view": "External",
+    "executedSteps": 274,
+    "outcome": "Success",
+    "states": [
+      {
+        "at": 0.0,
+        "header": "Step 0 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 0.5,
+        "header": "Step 12 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 1.0,
+        "header": "Step 24 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 1.5,
+        "header": "Step 34 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 2.0,
+        "header": "Step 42 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 2.5,
+        "header": "Step 50 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 3.0,
+        "header": "Step 57 / 274",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 3.5,
+        "header": "Step 62 / 274",
+        "text": "Close the left grip",
+        "kind": "run"
+      },
+      {
+        "at": 4.0,
+        "header": "Step 68 / 274",
+        "text": "Close the left grip",
+        "kind": "run"
+      },
+      {
+        "at": 4.5,
+        "header": "Step 74 / 274",
+        "text": "Try a deeper grip",
+        "kind": "run"
+      },
+      {
+        "at": 5.0,
+        "header": "Step 83 / 274",
+        "text": "Try a deeper grip",
+        "kind": "run"
+      },
+      {
+        "at": 5.5,
+        "header": "Step 91 / 274",
+        "text": "Try a deeper grip",
+        "kind": "run"
+      },
+      {
+        "at": 6.0,
+        "header": "Step 98 / 274",
+        "text": "Check contact",
+        "kind": "run"
+      },
+      {
+        "at": 6.5,
+        "header": "Step 98 / 274",
+        "text": "Test the grip",
+        "kind": "adjust"
+      },
+      {
+        "at": 7.0,
+        "header": "Step 104 / 274",
+        "text": "Lift the left cup",
+        "kind": "run"
+      },
+      {
+        "at": 7.5,
+        "header": "Step 114 / 274",
+        "text": "Lift the left cup",
+        "kind": "run"
+      },
+      {
+        "at": 8.0,
+        "header": "Step 121 / 274",
+        "text": "Align the rims",
+        "kind": "run"
+      },
+      {
+        "at": 8.5,
+        "header": "Step 129 / 274",
+        "text": "Align the rims",
+        "kind": "run"
+      },
+      {
+        "at": 9.0,
+        "header": "Step 136 / 274",
+        "text": "Align the rims",
+        "kind": "run"
+      },
+      {
+        "at": 9.5,
+        "header": "Step 143 / 274",
+        "text": "Release the cup",
+        "kind": "run"
+      },
+      {
+        "at": 10.0,
+        "header": "Step 150 / 274",
+        "text": "Two cups nested",
+        "kind": "run"
+      },
+      {
+        "at": 10.5,
+        "header": "Step 158 / 274",
+        "text": "Back off",
+        "kind": "adjust"
+      },
+      {
+        "at": 11.0,
+        "header": "Step 159 / 274",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 11.5,
+        "header": "Step 169 / 274",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 12.0,
+        "header": "Step 183 / 274",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 12.5,
+        "header": "Step 195 / 274",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 13.0,
+        "header": "Step 204 / 274",
+        "text": "Grip the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 13.5,
+        "header": "Step 211 / 274",
+        "text": "Lift the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 14.0,
+        "header": "Step 219 / 274",
+        "text": "Lift the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 14.5,
+        "header": "Step 231 / 274",
+        "text": "Center the cup",
+        "kind": "run"
+      },
+      {
+        "at": 15.0,
+        "header": "Step 241 / 274",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 15.5,
+        "header": "Step 250 / 274",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 16.0,
+        "header": "Step 258 / 274",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 16.5,
+        "header": "Step 266 / 274",
+        "text": "Open the grip",
+        "kind": "run"
+      },
+      {
+        "at": 17.0,
+        "header": "Step 270 / 274",
+        "text": "Check release",
+        "kind": "adjust"
+      },
+      {
+        "at": 17.5,
+        "header": "Step 274 / 274",
+        "text": "Three cups nested",
+        "kind": "ok"
+      }
+    ],
+    "observations": 36,
+    "views": {
+      "leftWrist": {
+        "src": "media/real/cups/touchicl-leftWrist.mp4",
+        "poster": "media/real/cups/touchicl-leftWrist.jpg"
+      },
+      "rightWrist": {
+        "src": "media/real/cups/touchicl-rightWrist.mp4",
+        "poster": "media/real/cups/touchicl-rightWrist.jpg"
+      },
+      "pads": {
+        "src": "media/real/cups/touchicl-pads.mp4",
+        "poster": "media/real/cups/touchicl-pads.jpg"
+      }
+    },
+    "skills": [
+      {
+        "start": 6.5,
+        "end": 7.0,
+        "name": "Test the left grip"
+      },
+      {
+        "start": 10.5,
+        "end": 11.0,
+        "name": "Ease the right arm back"
+      },
+      {
+        "start": 17.0,
+        "end": 17.5,
+        "name": "Check the release"
+      }
+    ],
+    "recovery": {
+      "id": "cups-01",
+      "title": "Test the grip before lifting",
+      "type": "Contact change",
+      "trigger": 6,
+      "issue": "The controller cancels a planned lift when the left gripper senses a change in contact.",
+      "recoveryStart": 6.5,
+      "recoveryEnd": 7,
+      "action": "TouchICL keeps the fingers closed and makes a short test lift. The cup rises with the gripper.",
+      "outcome": "The left gripper nests the first two cups. The right gripper adds the third and releases it."
+    }
+  },
+  {
+    "id": "cups-base-01",
+    "robot": "Tianji",
+    "category": "Cup stacking",
+    "title": "Cup stacking · TacTalent",
+    "description": "Each robot lifts the left cup over the middle one, then adds the last cup with its right gripper. Both stacks stay upright after release.",
+    "src": "media/real/cups/tactalent-scene.mp4",
+    "poster": "media/real/cups/tactalent-scene.jpg",
+    "duration": 23.0,
+    "view": "External",
+    "executedSteps": 443,
+    "outcome": "Success",
+    "states": [
+      {
+        "at": 0.0,
+        "header": "Step 0 / 443",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 0.5,
+        "header": "Step 10 / 443",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 1.0,
+        "header": "Step 20 / 443",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 1.5,
+        "header": "Step 30 / 443",
+        "text": "Reach left",
+        "kind": "run"
+      },
+      {
+        "at": 2.0,
+        "header": "Step 40 / 443",
+        "text": "Grip the left cup",
+        "kind": "run"
+      },
+      {
+        "at": 2.5,
+        "header": "Step 50 / 443",
+        "text": "Lift the left cup",
+        "kind": "run"
+      },
+      {
+        "at": 3.0,
+        "header": "Step 59 / 443",
+        "text": "Lift the left cup",
+        "kind": "run"
+      },
+      {
+        "at": 3.5,
+        "header": "Step 69 / 443",
+        "text": "Lift the left cup",
+        "kind": "run"
+      },
+      {
+        "at": 4.0,
+        "header": "Step 79 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 4.5,
+        "header": "Step 88 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 5.0,
+        "header": "Step 98 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 5.5,
+        "header": "Step 108 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 6.0,
+        "header": "Step 118 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 6.5,
+        "header": "Step 128 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 7.0,
+        "header": "Step 138 / 443",
+        "text": "Release the cup",
+        "kind": "run"
+      },
+      {
+        "at": 7.5,
+        "header": "Step 148 / 443",
+        "text": "Two cups nested",
+        "kind": "run"
+      },
+      {
+        "at": 8.0,
+        "header": "Step 158 / 443",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 8.5,
+        "header": "Step 168 / 443",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 9.0,
+        "header": "Step 178 / 443",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 9.5,
+        "header": "Step 188 / 443",
+        "text": "Reach right",
+        "kind": "run"
+      },
+      {
+        "at": 10.0,
+        "header": "Step 198 / 443",
+        "text": "Grip the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 10.5,
+        "header": "Step 208 / 443",
+        "text": "Lift the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 11.0,
+        "header": "Step 218 / 443",
+        "text": "Lift the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 11.5,
+        "header": "Step 228 / 443",
+        "text": "Lift the last cup",
+        "kind": "run"
+      },
+      {
+        "at": 12.0,
+        "header": "Step 238 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 12.5,
+        "header": "Step 245 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 13.0,
+        "header": "Step 255 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 13.5,
+        "header": "Step 265 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 14.0,
+        "header": "Step 275 / 443",
+        "text": "Move to center",
+        "kind": "run"
+      },
+      {
+        "at": 14.5,
+        "header": "Step 285 / 443",
+        "text": "Raise the cup",
+        "kind": "run"
+      },
+      {
+        "at": 15.0,
+        "header": "Step 295 / 443",
+        "text": "Center the cup",
+        "kind": "run"
+      },
+      {
+        "at": 15.5,
+        "header": "Step 305 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 16.0,
+        "header": "Step 315 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 16.5,
+        "header": "Step 325 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 17.0,
+        "header": "Step 335 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 17.5,
+        "header": "Step 345 / 443",
+        "text": "Lower the cup",
+        "kind": "run"
+      },
+      {
+        "at": 18.0,
+        "header": "Step 355 / 443",
+        "text": "Open the grip",
+        "kind": "run"
+      },
+      {
+        "at": 18.5,
+        "header": "Step 365 / 443",
+        "text": "Move clear",
+        "kind": "run"
+      },
+      {
+        "at": 19.0,
+        "header": "Step 375 / 443",
+        "text": "Move clear",
+        "kind": "run"
+      },
+      {
+        "at": 19.5,
+        "header": "Step 385 / 443",
+        "text": "Move clear",
+        "kind": "run"
+      },
+      {
+        "at": 20.0,
+        "header": "Step 395 / 443",
+        "text": "Move clear",
+        "kind": "run"
+      },
+      {
+        "at": 20.5,
+        "header": "Step 403 / 443",
+        "text": "Three cups nested",
+        "kind": "ok"
+      },
+      {
+        "at": 21.0,
+        "header": "Step 413 / 443",
+        "text": "Three cups nested",
+        "kind": "ok"
+      },
+      {
+        "at": 21.5,
+        "header": "Step 423 / 443",
+        "text": "Three cups nested",
+        "kind": "ok"
+      },
+      {
+        "at": 22.0,
+        "header": "Step 433 / 443",
+        "text": "Three cups nested",
+        "kind": "ok"
+      },
+      {
+        "at": 22.5,
+        "header": "Step 443 / 443",
+        "text": "Three cups nested",
+        "kind": "ok"
+      }
+    ],
+    "observations": 46,
+    "views": {
+      "leftWrist": {
+        "src": "media/real/cups/tactalent-leftWrist.mp4",
+        "poster": "media/real/cups/tactalent-leftWrist.jpg"
+      },
+      "rightWrist": {
+        "src": "media/real/cups/tactalent-rightWrist.mp4",
+        "poster": "media/real/cups/tactalent-rightWrist.jpg"
+      },
+      "pads": {
+        "src": "media/real/cups/tactalent-pads.mp4",
+        "poster": "media/real/cups/tactalent-pads.jpg"
+      }
+    }
+  }
+]

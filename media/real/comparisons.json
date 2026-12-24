@@ -1,0 +1,3093 @@
+[
+  {
+    "id": "real-gear-08",
+    "title": "Recentering the grip",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/gear-08.mp4",
+      "poster": "media/real/gear-08.jpg",
+      "duration": 32.042,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 7.042,
+          "end": 7.833,
+          "name": "Unload blocked contact"
+        },
+        {
+          "start": 17.708,
+          "end": 19.75,
+          "name": "Align bore with peg"
+        },
+        {
+          "start": 23.875,
+          "end": 25.0,
+          "name": "Verify gear seating"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 6.875,
+          "header": "Force limit",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 8.375,
+          "header": "Resuming",
+          "text": "Gear pickup",
+          "kind": "run"
+        },
+        {
+          "at": 17.542,
+          "header": "Force limit",
+          "text": "Realigning the gear",
+          "kind": "adjust"
+        },
+        {
+          "at": 20.0,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 23.708,
+          "header": "Force limit",
+          "text": "Checking the fit",
+          "kind": "adjust"
+        },
+        {
+          "at": 25.25,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 31.292,
+          "header": "Complete",
+          "text": "Gear seated",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/gear-08.mp4",
+        "poster": "media/real/insets/gear-08.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/r2-tactalent-gear-01.mp4",
+      "poster": "media/real/r2-tactalent-gear-01.jpg",
+      "duration": 4.917,
+      "outcome": "Failure",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 4.167,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/r2-tactalent-gear-01.mp4",
+        "poster": "media/real/insets/r2-tactalent-gear-01.jpg"
+      }
+    },
+    "description": "TouchICL reopens the fingers, centers the grip and lifts the gear. TacTalent stops before lifting it.",
+    "task": "gear",
+    "try": 1,
+    "pairing": "independent",
+    "recoveryClip": "gear-08"
+  },
+  {
+    "id": "real-gear-06",
+    "title": "Meshing gear teeth",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/gear-06.mp4",
+      "poster": "media/real/gear-06.jpg",
+      "duration": 27.375,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 11.75,
+          "end": 12.875,
+          "name": "Unload blocked contact"
+        },
+        {
+          "start": 13.917,
+          "end": 15.125,
+          "name": "Align bore with peg"
+        },
+        {
+          "start": 17.25,
+          "end": 18.375,
+          "name": "Align gear teeth"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 11.625,
+          "header": "Force limit",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 13.125,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 13.75,
+          "header": "Force limit",
+          "text": "Realigning the gear",
+          "kind": "adjust"
+        },
+        {
+          "at": 15.375,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 17.125,
+          "header": "Force limit",
+          "text": "Adjusting tooth angle",
+          "kind": "adjust"
+        },
+        {
+          "at": 18.625,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 26.625,
+          "header": "Complete",
+          "text": "Gear seated",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/gear-06.mp4",
+        "poster": "media/real/insets/gear-06.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/tactalent-gear-02.mp4",
+      "poster": "media/real/tactalent-gear-02.jpg",
+      "duration": 18.667,
+      "outcome": "Failure",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 17.917,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tactalent-gear-02.mp4",
+        "poster": "media/real/insets/tactalent-gear-02.jpg"
+      }
+    },
+    "description": "The gears mesh after several adjustments in the TouchICL trial. TacTalent stops before release.",
+    "task": "gear",
+    "try": 2,
+    "pairing": "independent",
+    "recoveryClip": "gear-06"
+  },
+  {
+    "id": "real-gear-03",
+    "title": "Gear alignment",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/gear-03.mp4",
+      "poster": "media/real/gear-03.jpg",
+      "duration": 21.292,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 12.875,
+          "end": 14.625,
+          "name": "Align bore with peg"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 12.792,
+          "header": "Force limit",
+          "text": "Realigning the gear",
+          "kind": "adjust"
+        },
+        {
+          "at": 14.875,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 20.542,
+          "header": "Complete",
+          "text": "Gear seated",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/gear-03.mp4",
+        "poster": "media/real/insets/gear-03.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/tactalent-gear-03.mp4",
+      "poster": "media/real/tactalent-gear-03.jpg",
+      "duration": 18.125,
+      "outcome": "Failure",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 17.375,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tactalent-gear-03.mp4",
+        "poster": "media/real/insets/tactalent-gear-03.jpg"
+      }
+    },
+    "description": "TouchICL lowers the gear onto the peg and releases it. TacTalent stops during a second descent.",
+    "task": "gear",
+    "try": 3,
+    "pairing": "independent",
+    "recoveryClip": "gear-03"
+  },
+  {
+    "id": "real-gear-02",
+    "title": "Retrying the pickup",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/tr-gear-02.mp4",
+      "poster": "media/real/tr-gear-02.jpg",
+      "duration": 28.333,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 2.9,
+          "end": 4.9,
+          "name": "Unload blocked contact",
+          "approximate": true
+        },
+        {
+          "start": 6.0,
+          "end": 7.4,
+          "name": "Unload blocked contact",
+          "approximate": true
+        },
+        {
+          "start": 20.9,
+          "end": 22.4,
+          "name": "Align gear teeth",
+          "approximate": true
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 2.9,
+          "header": "Adjustment",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 5.15,
+          "header": "Resuming",
+          "text": "Gear pickup",
+          "kind": "run"
+        },
+        {
+          "at": 6.0,
+          "header": "Adjustment",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 7.65,
+          "header": "Resuming",
+          "text": "Gear pickup",
+          "kind": "run"
+        },
+        {
+          "at": 20.9,
+          "header": "Adjustment",
+          "text": "Adjusting tooth angle",
+          "kind": "adjust"
+        },
+        {
+          "at": 22.65,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 27.583,
+          "header": "Complete",
+          "text": "Gear seated",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tr-gear-02.mp4",
+        "poster": "media/real/insets/tr-gear-02.jpg",
+        "stills": true
+      }
+    },
+    "theirs": {
+      "src": "media/real/tr-tactalent-gear-04.mp4",
+      "poster": "media/real/tr-tactalent-gear-04.jpg",
+      "duration": 4.417,
+      "outcome": "Failure",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 3.667,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tr-tactalent-gear-04.mp4",
+        "poster": "media/real/insets/tr-tactalent-gear-04.jpg"
+      }
+    },
+    "description": "TouchICL retries the grasp and seats the gear. TacTalent stops before lifting it.",
+    "task": "gear",
+    "try": 4,
+    "pairing": "independent",
+    "approximate": true
+  },
+  {
+    "id": "real-gear-05",
+    "title": "Gear assembly",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/gear-05.mp4",
+      "poster": "media/real/gear-05.jpg",
+      "duration": 19.959,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 12.125,
+          "end": 13.708,
+          "name": "Align bore with peg"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 11.958,
+          "header": "Tactile alert",
+          "text": "Realigning the gear",
+          "kind": "adjust"
+        },
+        {
+          "at": 13.958,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 19.209,
+          "header": "Complete",
+          "text": "Gear seated",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/gear-05.mp4",
+        "poster": "media/real/insets/gear-05.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/tactalent-gear-05.mp4",
+      "poster": "media/real/tactalent-gear-05.jpg",
+      "duration": 14.834,
+      "outcome": "Failure",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 14.084,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tactalent-gear-05.mp4",
+        "poster": "media/real/insets/tactalent-gear-05.jpg"
+      }
+    },
+    "description": "TouchICL realigns and seats the gear. The TacTalent run stops during adjustment.",
+    "task": "gear",
+    "try": 5,
+    "pairing": "independent",
+    "recoveryClip": "gear-05"
+  },
+  {
+    "id": "real-gear-07",
+    "title": "Turning the gear into place",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/gear-07.mp4",
+      "poster": "media/real/gear-07.jpg",
+      "duration": 23.334,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 14.75,
+          "end": 16.792,
+          "name": "Align bore with peg"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 14.583,
+          "header": "Force limit",
+          "text": "Realigning the gear",
+          "kind": "adjust"
+        },
+        {
+          "at": 17.042,
+          "header": "Resuming",
+          "text": "Gear alignment",
+          "kind": "run"
+        },
+        {
+          "at": 22.584,
+          "header": "Complete",
+          "text": "Gear seated",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/gear-07.mp4",
+        "poster": "media/real/insets/gear-07.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/r2-tactalent-gear-07.mp4",
+      "poster": "media/real/r2-tactalent-gear-07.jpg",
+      "duration": 18.667,
+      "outcome": "Failure",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Gear assembly",
+          "kind": "run"
+        },
+        {
+          "at": 17.917,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/r2-tactalent-gear-07.mp4",
+        "poster": "media/real/insets/r2-tactalent-gear-07.jpg"
+      }
+    },
+    "description": "TouchICL changes the angle and releases the seated gear. TacTalent stops partway down the peg.",
+    "task": "gear",
+    "try": 6,
+    "pairing": "independent",
+    "recoveryClip": "gear-07"
+  },
+  {
+    "id": "real-unlock-04",
+    "title": "Turning against resistance",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/unlock-04.mp4",
+      "poster": "media/real/unlock-04.jpg",
+      "duration": 34.5,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 7.208,
+          "end": 7.5,
+          "name": "Preserve engagement"
+        },
+        {
+          "start": 7.875,
+          "end": 9.625,
+          "name": "Unload rotation"
+        },
+        {
+          "start": 13.417,
+          "end": 13.667,
+          "name": "Unload rotation"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 7.042,
+          "header": "Force limit",
+          "text": "Keeping the key seated",
+          "kind": "adjust"
+        },
+        {
+          "at": 7.708,
+          "header": "Force limit",
+          "text": "Easing the twist",
+          "kind": "adjust"
+        },
+        {
+          "at": 9.875,
+          "header": "Resuming",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 13.25,
+          "header": "Force limit",
+          "text": "Easing the twist",
+          "kind": "adjust"
+        },
+        {
+          "at": 14.75,
+          "header": "Resuming",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 33.75,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/unlock-04.mp4",
+        "poster": "media/real/insets/unlock-04.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/r2-tactalent-unlock-01.mp4",
+      "poster": "media/real/r2-tactalent-unlock-01.jpg",
+      "duration": 38.833,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 38.083,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/r2-tactalent-unlock-01.mp4",
+        "poster": "media/real/insets/r2-tactalent-unlock-01.jpg"
+      }
+    },
+    "description": "TouchICL eases back and resumes the turn. Both arms extract the key. An operator ends the TacTalent trial.",
+    "task": "unlock",
+    "try": 1,
+    "pairing": "independent",
+    "recoveryClip": "unlock-04"
+  },
+  {
+    "id": "real-unlock-01",
+    "title": "Turning the key",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/unlock-01.mp4",
+      "poster": "media/real/unlock-01.jpg",
+      "duration": 19.584,
+      "outcome": "Success",
+      "skills": [],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 18.834,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/unlock-01.mp4",
+        "poster": "media/real/insets/unlock-01.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/tr-tactalent-unlock-02.mp4",
+      "poster": "media/real/tr-tactalent-unlock-02.jpg",
+      "duration": 39.875,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 39.125,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tr-tactalent-unlock-02.mp4",
+        "poster": "media/real/insets/tr-tactalent-unlock-02.jpg"
+      }
+    },
+    "description": "Both arms turn and remove the key. TouchICL ends the run after extraction. An operator ends the TacTalent trial.",
+    "task": "unlock",
+    "try": 2,
+    "pairing": "independent"
+  },
+  {
+    "id": "real-unlock-02",
+    "title": "Key extraction",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/unlock-02.mp4",
+      "poster": "media/real/unlock-02.jpg",
+      "duration": 16.834,
+      "outcome": "Success",
+      "skills": [],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 16.084,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/unlock-02.mp4",
+        "poster": "media/real/insets/unlock-02.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/tactalent-unlock-03.mp4",
+      "poster": "media/real/tactalent-unlock-03.jpg",
+      "duration": 35.5,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 34.75,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tactalent-unlock-03.mp4",
+        "poster": "media/real/insets/tactalent-unlock-03.jpg"
+      }
+    },
+    "description": "Both trials succeed. TouchICL ends the run after extraction. An operator ends the TacTalent trial.",
+    "task": "unlock",
+    "try": 3,
+    "pairing": "independent"
+  },
+  {
+    "id": "real-unlock-03",
+    "title": "A key left in the lock",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/tr-unlock-03.mp4",
+      "poster": "media/real/tr-unlock-03.jpg",
+      "duration": 15.917,
+      "outcome": "Failure",
+      "skills": [
+        {
+          "start": 6.208,
+          "end": 10.458,
+          "name": "Unload rotation"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 6.125,
+          "header": "Force limit",
+          "text": "Easing the twist",
+          "kind": "adjust"
+        },
+        {
+          "at": 10.708,
+          "header": "Resuming",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 15.167,
+          "header": "Stopped",
+          "text": "Key still engaged",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tr-unlock-03.mp4",
+        "poster": "media/real/insets/tr-unlock-03.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/tr-tactalent-unlock-04.mp4",
+      "poster": "media/real/tr-tactalent-unlock-04.jpg",
+      "duration": 49.667,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 48.917,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/tr-tactalent-unlock-04.mp4",
+        "poster": "media/real/insets/tr-tactalent-unlock-04.jpg"
+      }
+    },
+    "description": "TouchICL stops with the key still in the lock. TacTalent extracts the key, and an operator ends the run.",
+    "task": "unlock",
+    "try": 4,
+    "pairing": "independent"
+  },
+  {
+    "id": "real-unlock-05",
+    "title": "Withdrawing the key",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/unlock-05.mp4",
+      "poster": "media/real/unlock-05.jpg",
+      "duration": 37.125,
+      "outcome": "Success",
+      "skills": [
+        {
+          "start": 7.833,
+          "end": 9.667,
+          "name": "Unload rotation"
+        },
+        {
+          "start": 14.333,
+          "end": 14.542,
+          "name": "Preserve engagement"
+        },
+        {
+          "start": 15.542,
+          "end": 17.417,
+          "name": "Unload rotation"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 7.708,
+          "header": "Force limit",
+          "text": "Easing the twist",
+          "kind": "adjust"
+        },
+        {
+          "at": 9.917,
+          "header": "Resuming",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 14.125,
+          "header": "Force limit",
+          "text": "Keeping the key seated",
+          "kind": "adjust"
+        },
+        {
+          "at": 15.417,
+          "header": "Force limit",
+          "text": "Easing the twist",
+          "kind": "adjust"
+        },
+        {
+          "at": 17.667,
+          "header": "Resuming",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 36.375,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/unlock-05.mp4",
+        "poster": "media/real/insets/unlock-05.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/r2-tactalent-unlock-05.mp4",
+      "poster": "media/real/r2-tactalent-unlock-05.jpg",
+      "duration": 51.583,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Key extraction",
+          "kind": "run"
+        },
+        {
+          "at": 50.833,
+          "header": "Complete",
+          "text": "Key removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/r2-tactalent-unlock-05.mp4",
+        "poster": "media/real/insets/r2-tactalent-unlock-05.jpg"
+      }
+    },
+    "description": "Both arms free the key. TouchICL stops after extraction. TacTalent holds the key until an operator ends the run.",
+    "task": "unlock",
+    "try": 5,
+    "pairing": "independent",
+    "recoveryClip": "unlock-05"
+  },
+  {
+    "id": "real-board-01",
+    "task": "board",
+    "title": "Easing the wiping stroke",
+    "description": "TouchICL briefly reverses its stroke to reduce the load. Both runs clear the writing. An operator ends the TacTalent run.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/board-01.mp4",
+      "poster": "media/real/board-01.jpg",
+      "duration": 34.959,
+      "skills": [
+        {
+          "start": 7.083,
+          "end": 7.792,
+          "name": "Verify load transfer"
+        },
+        {
+          "start": 16.583,
+          "end": 17.042,
+          "name": "Unload blocked contact"
+        }
+      ],
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 6.917,
+          "header": "Tactile alert",
+          "text": "Testing the lift",
+          "kind": "adjust"
+        },
+        {
+          "at": 8.417,
+          "header": "Resuming",
+          "text": "Eraser pickup",
+          "kind": "run"
+        },
+        {
+          "at": 12,
+          "header": "In progress",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 16.417,
+          "header": "Force limit",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 17.917,
+          "header": "Resuming",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 34.209,
+          "header": "Complete",
+          "text": "Writing cleared",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-01.mp4",
+        "poster": "media/real/insets/board-01.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/board-base-01.mp4",
+      "poster": "media/real/board-base-01.jpg",
+      "outcome": "Success",
+      "duration": 89.875,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 12,
+          "header": "In progress",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 41,
+          "header": "In progress",
+          "text": "Holding position",
+          "kind": "run"
+        },
+        {
+          "at": 89.125,
+          "header": "Complete",
+          "text": "Writing cleared",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-base-01.mp4",
+        "poster": "media/real/insets/board-base-01.jpg"
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "board-01",
+    "try": 1
+  },
+  {
+    "id": "real-board-02",
+    "task": "board",
+    "title": "Testing the grip",
+    "description": "TouchICL checks whether the eraser lifts with the gripper. TacTalent stops when the gripper opening exceeds its limit.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/board-ours-02.mp4",
+      "poster": "media/real/board-ours-02.jpg",
+      "outcome": "Success",
+      "duration": 55.833,
+      "skills": [
+        {
+          "start": 5.667,
+          "end": 6.0,
+          "name": "Verify load transfer"
+        },
+        {
+          "start": 6.417,
+          "end": 6.833,
+          "name": "Verify load transfer"
+        },
+        {
+          "start": 10.875,
+          "end": 11.292,
+          "name": "Unload blocked contact"
+        },
+        {
+          "start": 11.625,
+          "end": 12.0,
+          "name": "Check eraser contact"
+        },
+        {
+          "start": 29.792,
+          "end": 30.292,
+          "name": "Test return stroke"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 5.5,
+          "header": "Force limit",
+          "text": "Testing the lift",
+          "kind": "adjust"
+        },
+        {
+          "at": 6.25,
+          "header": "Force limit",
+          "text": "Testing the lift",
+          "kind": "adjust"
+        },
+        {
+          "at": 7.75,
+          "header": "Resuming",
+          "text": "Eraser pickup",
+          "kind": "run"
+        },
+        {
+          "at": 10.708,
+          "header": "Force limit",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 11.5,
+          "header": "Force limit",
+          "text": "Checking contact",
+          "kind": "adjust"
+        },
+        {
+          "at": 13.0,
+          "header": "Resuming",
+          "text": "Eraser pickup",
+          "kind": "run"
+        },
+        {
+          "at": 22,
+          "header": "In progress",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 29.625,
+          "header": "Tactile alert",
+          "text": "Reversing the stroke",
+          "kind": "adjust"
+        },
+        {
+          "at": 31.125,
+          "header": "Resuming",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 55.083,
+          "header": "Complete",
+          "text": "Writing cleared",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-ours-02.mp4",
+        "poster": "media/real/insets/board-ours-02.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/board-base-02.mp4",
+      "poster": "media/real/board-base-02.jpg",
+      "outcome": "Failure",
+      "duration": 5.167,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 4.417,
+          "header": "Stopped",
+          "text": "Gripper opening limit",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-base-02.mp4",
+        "poster": "media/real/insets/board-base-02.jpg"
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "board-02",
+    "try": 2
+  },
+  {
+    "id": "real-board-03",
+    "task": "board",
+    "title": "Keeping the eraser flat",
+    "description": "TouchICL tests a short sideways stroke. TacTalent tips the eraser onto its edge before a collision stop.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/board-ours-03.mp4",
+      "poster": "media/real/board-ours-03.jpg",
+      "outcome": "Success",
+      "duration": 35.667,
+      "skills": [
+        {
+          "start": 14.542,
+          "end": 15.25,
+          "name": "Check eraser contact"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 13,
+          "header": "In progress",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 14.458,
+          "header": "Tactile alert",
+          "text": "Checking contact",
+          "kind": "adjust"
+        },
+        {
+          "at": 15.958,
+          "header": "Resuming",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 34.917,
+          "header": "Complete",
+          "text": "Writing cleared",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-ours-03.mp4",
+        "poster": "media/real/insets/board-ours-03.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/board-base-03.mp4",
+      "poster": "media/real/board-base-03.jpg",
+      "outcome": "Failure",
+      "duration": 24.75,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 4,
+          "header": "In progress",
+          "text": "Eraser on edge",
+          "kind": "run"
+        },
+        {
+          "at": 24.0,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-base-03.mp4",
+        "poster": "media/real/insets/board-base-03.jpg"
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "board-03",
+    "try": 3
+  },
+  {
+    "id": "real-board-04",
+    "task": "board",
+    "title": "Lifting to relieve pressure",
+    "description": "When the fingers spread under load, TouchICL lifts slightly and resumes wiping. TacTalent stops with the eraser on edge.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/board-ours-04.mp4",
+      "poster": "media/real/board-ours-04.jpg",
+      "outcome": "Success",
+      "duration": 30.0,
+      "skills": [
+        {
+          "start": 14.333,
+          "end": 14.583,
+          "name": "Check eraser contact"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 12,
+          "header": "In progress",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 14.167,
+          "header": "Grip opens",
+          "text": "Checking contact",
+          "kind": "adjust"
+        },
+        {
+          "at": 15.667,
+          "header": "Resuming",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 29.25,
+          "header": "Complete",
+          "text": "Writing cleared",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-ours-04.mp4",
+        "poster": "media/real/insets/board-ours-04.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/board-base-04.mp4",
+      "poster": "media/real/board-base-04.jpg",
+      "outcome": "Failure",
+      "duration": 14.167,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 7.4,
+          "header": "In progress",
+          "text": "Eraser on edge",
+          "kind": "run"
+        },
+        {
+          "at": 13.417,
+          "header": "Stopped",
+          "text": "Collision protection",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-base-04.mp4",
+        "poster": "media/real/insets/board-base-04.jpg"
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "board-04",
+    "try": 4
+  },
+  {
+    "id": "real-board-05",
+    "task": "board",
+    "title": "Lifting the eraser to reduce pressure",
+    "description": "TouchICL eases pressure and continues wiping. The TacTalent gripper opens beyond its limit. The operator reported a scratch on the board.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/board-ours-05.mp4",
+      "poster": "media/real/board-ours-05.jpg",
+      "outcome": "Success",
+      "duration": 36.75,
+      "skills": [
+        {
+          "start": 9.458,
+          "end": 10.375,
+          "name": "Unload blocked contact"
+        },
+        {
+          "start": 16.625,
+          "end": 16.875,
+          "name": "Relieve pressure"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 9.292,
+          "header": "Force limit",
+          "text": "Backing off",
+          "kind": "adjust"
+        },
+        {
+          "at": 10.792,
+          "header": "Resuming",
+          "text": "Eraser pickup",
+          "kind": "run"
+        },
+        {
+          "at": 14,
+          "header": "In progress",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 16.458,
+          "header": "Grip opens",
+          "text": "Lifting slightly",
+          "kind": "adjust"
+        },
+        {
+          "at": 17.958,
+          "header": "Resuming",
+          "text": "Wiping the board",
+          "kind": "run"
+        },
+        {
+          "at": 36.0,
+          "header": "Complete",
+          "text": "Writing cleared",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-ours-05.mp4",
+        "poster": "media/real/insets/board-ours-05.jpg"
+      }
+    },
+    "theirs": {
+      "src": "media/real/board-base-05.mp4",
+      "poster": "media/real/board-base-05.jpg",
+      "outcome": "Failure",
+      "duration": 15.0,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Board wiping",
+          "kind": "run"
+        },
+        {
+          "at": 8.6,
+          "header": "In progress",
+          "text": "Eraser tilts",
+          "kind": "run"
+        },
+        {
+          "at": 12.042,
+          "header": "In progress",
+          "text": "Wrist close-up",
+          "kind": "run"
+        },
+        {
+          "at": 12.96,
+          "header": "Wrist close-up",
+          "text": "Line beside finger",
+          "kind": "run"
+        },
+        {
+          "at": 14.25,
+          "header": "Stopped",
+          "text": "Gripper opening limit",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/board-base-05.mp4",
+        "poster": "media/real/insets/board-base-05.jpg"
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "board-05",
+    "try": 5,
+    "detail": {
+      "src": "media/real/board-detail.mp4",
+      "poster": "media/real/board-detail.jpg",
+      "duration": 16.6,
+      "title": "Board contact under magnification"
+    }
+  },
+  {
+    "id": "real-plate-01",
+    "task": "plate",
+    "title": "Lifting the cloth after a force stop",
+    "description": "Both robots reach the force limit during a wipe. TouchICL reverses a short distance and lifts the cloth. Both robots move the cloth aside to reveal a clean plate.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/plate-01-wrist.mp4",
+      "poster": "media/real/plate-01-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 33.875,
+      "executedSteps": 88,
+      "skills": [
+        {
+          "start": 22.958,
+          "end": 26.583,
+          "name": "Relieve pressure and lift"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 4.875,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 10.75,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 15.625,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 17.5,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 22.583,
+          "header": "Force limit",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 26.583,
+          "header": "Resuming",
+          "text": "Moving the cloth aside",
+          "kind": "run"
+        },
+        {
+          "at": 26.917,
+          "header": "In progress",
+          "text": "Returning the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 32.792,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-01.mp4",
+        "poster": "media/real/insets/plate-01.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-01-before.jpg",
+          "x": 40,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-01-after.jpg",
+          "x": 40,
+          "y": 39
+        }
+      }
+    },
+    "theirs": {
+      "src": "media/real/plate-base-01-wrist.mp4",
+      "poster": "media/real/plate-base-01-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 41.417,
+      "executedSteps": 172,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 6.0,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 11.708,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 24.042,
+          "header": "Force limit",
+          "text": "Lifting the cloth",
+          "kind": "adjust"
+        },
+        {
+          "at": 26.958,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 29.625,
+          "header": "In progress",
+          "text": "Returning the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 40.334,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-base-01.mp4",
+        "poster": "media/real/insets/plate-base-01.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-base-01-before.jpg",
+          "x": 40,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-base-01-after.jpg",
+          "x": 39,
+          "y": 39
+        }
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "plate-01",
+    "try": 1
+  },
+  {
+    "id": "real-plate-02",
+    "task": "plate",
+    "title": "Testing a new fold",
+    "description": "TouchICL lifts a thicker fold in small steps to check its grip before wiping again. TacTalent clears the mark with overlapping strokes.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/plate-02-wrist.mp4",
+      "poster": "media/real/plate-02-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 55.125,
+      "executedSteps": 147,
+      "skills": [
+        {
+          "start": 18.125,
+          "end": 19.875,
+          "name": "Back away from the rim"
+        },
+        {
+          "start": 34.042,
+          "end": 36.583,
+          "name": "Test the grip on the fold"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 4.208,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 11.375,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 17.792,
+          "header": "Tactile alert",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 19.875,
+          "header": "Resuming",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 20.208,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 26.625,
+          "header": "In progress",
+          "text": "Grasping a new fold",
+          "kind": "run"
+        },
+        {
+          "at": 33.667,
+          "header": "Tactile alert",
+          "text": "Checking the grip",
+          "kind": "adjust"
+        },
+        {
+          "at": 36.583,
+          "header": "Resuming",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 36.917,
+          "header": "In progress",
+          "text": "Positioning the fold",
+          "kind": "run"
+        },
+        {
+          "at": 38.583,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 40.5,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 43.5,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 51.208,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 54.042,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-02.mp4",
+        "poster": "media/real/insets/plate-02.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-02-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-02-after.jpg",
+          "x": 38,
+          "y": 33
+        }
+      }
+    },
+    "theirs": {
+      "src": "media/real/plate-base-02-wrist.mp4",
+      "poster": "media/real/plate-base-02-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 40.292,
+      "executedSteps": 177,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 8.25,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 14.0,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 22.083,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 27.75,
+          "header": "In progress",
+          "text": "Returning the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 39.209,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-base-02.mp4",
+        "poster": "media/real/insets/plate-base-02.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-base-02-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-base-02-after.jpg",
+          "x": 50,
+          "y": 39
+        }
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "plate-02",
+    "try": 2
+  },
+  {
+    "id": "real-plate-03",
+    "task": "plate",
+    "title": "Wiping across the remaining strokes",
+    "description": "TouchICL uncovers a few black strokes and wipes across them. TacTalent uses a diagonal return pass. Both clear the mark.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/plate-03-wrist.mp4",
+      "poster": "media/real/plate-03-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 29.833,
+      "executedSteps": 65,
+      "skills": [
+        {
+          "start": 9.625,
+          "end": 11.375,
+          "name": "Ease contact before wiping"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 3.833,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 9.292,
+          "header": "Tactile alert",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 11.375,
+          "header": "Resuming",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 11.708,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 14.25,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 18.542,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 21.25,
+          "header": "In progress",
+          "text": "Targeting the last strokes",
+          "kind": "run"
+        },
+        {
+          "at": 25.75,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 28.75,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-03.mp4",
+        "poster": "media/real/insets/plate-03.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-03-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-03-after.jpg",
+          "x": 37,
+          "y": 36
+        }
+      }
+    },
+    "theirs": {
+      "src": "media/real/plate-base-03-wrist.mp4",
+      "poster": "media/real/plate-base-03-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 40.417,
+      "executedSteps": 175,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 5.792,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 14.417,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 17.292,
+          "header": "In progress",
+          "text": "Diagonal return pass",
+          "kind": "run"
+        },
+        {
+          "at": 20.333,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 26.208,
+          "header": "In progress",
+          "text": "Returning the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 39.334,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-base-03.mp4",
+        "poster": "media/real/insets/plate-base-03.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-base-03-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-base-03-after.jpg",
+          "x": 51,
+          "y": 39
+        }
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "plate-03",
+    "try": 3
+  },
+  {
+    "id": "real-plate-04",
+    "task": "plate",
+    "title": "Ink remains after repeated passes",
+    "description": "The black star is still visible when TouchICL lifts the cloth after two tactile alerts. TouchICL stops and reports the remaining ink. The operator stops TacTalent with part of the mark still visible.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/plate-04-wrist.mp4",
+      "poster": "media/real/plate-04-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Failure",
+      "duration": 42.292,
+      "executedSteps": 115,
+      "skills": [
+        {
+          "start": 10.125,
+          "end": 11.792,
+          "name": "Reduce pressure on the cloth"
+        },
+        {
+          "start": 19.5,
+          "end": 21.375,
+          "name": "Back off before the next pass"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 3.958,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 9.792,
+          "header": "Tactile alert",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 11.792,
+          "header": "Resuming",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 12.125,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 15.917,
+          "header": "In progress",
+          "text": "Ink still visible",
+          "kind": "run"
+        },
+        {
+          "at": 19.125,
+          "header": "Tactile alert",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 21.375,
+          "header": "Resuming",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 21.708,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 28.125,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 31.083,
+          "header": "In progress",
+          "text": "Ink still visible",
+          "kind": "run"
+        },
+        {
+          "at": 33.75,
+          "header": "In progress",
+          "text": "Trying another fold",
+          "kind": "run"
+        },
+        {
+          "at": 35.708,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 38.708,
+          "header": "In progress",
+          "text": "Ink still visible",
+          "kind": "run"
+        },
+        {
+          "at": 41.209,
+          "header": "Stopped",
+          "text": "Ink remains",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-04.mp4",
+        "poster": "media/real/insets/plate-04.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-04-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-04-after.jpg",
+          "x": 29,
+          "y": 39
+        }
+      }
+    },
+    "theirs": {
+      "src": "media/real/plate-base-04-wrist.mp4",
+      "poster": "media/real/plate-base-04-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Failure",
+      "duration": 50.292,
+      "executedSteps": 186,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 5.5,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 14.0,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 22.167,
+          "header": "In progress",
+          "text": "Targeting a small spot",
+          "kind": "run"
+        },
+        {
+          "at": 27.625,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 39.25,
+          "header": "In progress",
+          "text": "Exposing the plate",
+          "kind": "run"
+        },
+        {
+          "at": 42.125,
+          "header": "In progress",
+          "text": "Returning the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 46.917,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 49.209,
+          "header": "Operator stop",
+          "text": "Ink remains",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-base-04.mp4",
+        "poster": "media/real/insets/plate-base-04.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-base-04-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-base-04-after.jpg",
+          "x": 50,
+          "y": 38
+        }
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "plate-04",
+    "try": 4
+  },
+  {
+    "id": "real-plate-05",
+    "task": "plate",
+    "title": "Lifting the bunched cloth",
+    "description": "TouchICL lifts the bunched cloth to reveal a clear surface. TacTalent still reports a spot at step 437. The operator stops the run at step 456.",
+    "benchmark": "RealMan",
+    "baseline": "TacTalent",
+    "ours": {
+      "src": "media/real/plate-05-wrist.mp4",
+      "poster": "media/real/plate-05-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Success",
+      "duration": 41.917,
+      "executedSteps": 92,
+      "skills": [
+        {
+          "start": 16.708,
+          "end": 19.792,
+          "name": "Change the wiping direction"
+        },
+        {
+          "start": 36.167,
+          "end": 40.667,
+          "name": "Lift the bunched cloth"
+        }
+      ],
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 4.458,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 10.042,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 16.375,
+          "header": "Grip opens",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 19.792,
+          "header": "Resuming",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 20.125,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 23.167,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 27.708,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 31.25,
+          "header": "In progress",
+          "text": "Targeting a small spot",
+          "kind": "run"
+        },
+        {
+          "at": 35.792,
+          "header": "Tactile alert",
+          "text": "Easing pressure",
+          "kind": "adjust"
+        },
+        {
+          "at": 40.834,
+          "header": "Complete",
+          "text": "Ink removed",
+          "kind": "ok"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-05.mp4",
+        "poster": "media/real/insets/plate-05.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-05-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-05-after.jpg",
+          "x": 29,
+          "y": 32
+        }
+      }
+    },
+    "theirs": {
+      "src": "media/real/plate-base-05-wrist.mp4",
+      "poster": "media/real/plate-base-05-wrist.jpg",
+      "view": "Wrist",
+      "outcome": "Failure",
+      "duration": 127.042,
+      "executedSteps": 456,
+      "states": [
+        {
+          "at": 0,
+          "header": "In progress",
+          "text": "Picking up the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 8.708,
+          "header": "In progress",
+          "text": "Lifting the cloth",
+          "kind": "run"
+        },
+        {
+          "at": 11.667,
+          "header": "In progress",
+          "text": "Wiping the plate",
+          "kind": "run"
+        },
+        {
+          "at": 22.875,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 28.708,
+          "header": "In progress",
+          "text": "Ink still visible",
+          "kind": "run"
+        },
+        {
+          "at": 31.958,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 69.042,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 77.292,
+          "header": "In progress",
+          "text": "Wiping again",
+          "kind": "run"
+        },
+        {
+          "at": 105.208,
+          "header": "In progress",
+          "text": "Targeting a small spot",
+          "kind": "run"
+        },
+        {
+          "at": 113.708,
+          "header": "In progress",
+          "text": "Checking the mark",
+          "kind": "run"
+        },
+        {
+          "at": 121.458,
+          "header": "In progress",
+          "text": "Trying a wider grip",
+          "kind": "run"
+        },
+        {
+          "at": 125.959,
+          "header": "Operator stop",
+          "text": "Ink remains",
+          "kind": "fail"
+        }
+      ],
+      "inset": {
+        "src": "media/real/insets/plate-base-05.mp4",
+        "poster": "media/real/insets/plate-base-05.jpg",
+        "view": "External"
+      },
+      "inspection": {
+        "before": {
+          "src": "media/real/inspection/plate-base-05-before.jpg",
+          "x": 36,
+          "y": 40
+        },
+        "after": {
+          "src": "media/real/inspection/plate-base-05-after.jpg",
+          "x": 40,
+          "y": 44
+        }
+      }
+    },
+    "pairing": "independent",
+    "recoveryClip": "plate-05",
+    "try": 5
+  },
+  {
+    "id": "real-cups-01",
+    "task": "cups",
+    "try": 1,
+    "title": "Stacking three cups with two arms",
+    "description": "Each robot lifts the left cup over the middle one, then adds the last cup with its right gripper. Both stacks stay upright after release.",
+    "benchmark": "Tianji",
+    "baseline": "TacTalent",
+    "pairing": "independent",
+    "keyframes": true,
+    "recoveryClip": "cups-01",
+    "ours": {
+      "src": "media/real/cups/touchicl-scene.mp4",
+      "poster": "media/real/cups/touchicl-scene.jpg",
+      "duration": 18.0,
+      "view": "External",
+      "executedSteps": 274,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0.0,
+          "header": "Step 0 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 0.5,
+          "header": "Step 12 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 1.0,
+          "header": "Step 24 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 1.5,
+          "header": "Step 34 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 2.0,
+          "header": "Step 42 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 2.5,
+          "header": "Step 50 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 3.0,
+          "header": "Step 57 / 274",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 3.5,
+          "header": "Step 62 / 274",
+          "text": "Close the left grip",
+          "kind": "run"
+        },
+        {
+          "at": 4.0,
+          "header": "Step 68 / 274",
+          "text": "Close the left grip",
+          "kind": "run"
+        },
+        {
+          "at": 4.5,
+          "header": "Step 74 / 274",
+          "text": "Try a deeper grip",
+          "kind": "run"
+        },
+        {
+          "at": 5.0,
+          "header": "Step 83 / 274",
+          "text": "Try a deeper grip",
+          "kind": "run"
+        },
+        {
+          "at": 5.5,
+          "header": "Step 91 / 274",
+          "text": "Try a deeper grip",
+          "kind": "run"
+        },
+        {
+          "at": 6.0,
+          "header": "Step 98 / 274",
+          "text": "Check contact",
+          "kind": "run"
+        },
+        {
+          "at": 6.5,
+          "header": "Step 98 / 274",
+          "text": "Test the grip",
+          "kind": "adjust"
+        },
+        {
+          "at": 7.0,
+          "header": "Step 104 / 274",
+          "text": "Lift the left cup",
+          "kind": "run"
+        },
+        {
+          "at": 7.5,
+          "header": "Step 114 / 274",
+          "text": "Lift the left cup",
+          "kind": "run"
+        },
+        {
+          "at": 8.0,
+          "header": "Step 121 / 274",
+          "text": "Align the rims",
+          "kind": "run"
+        },
+        {
+          "at": 8.5,
+          "header": "Step 129 / 274",
+          "text": "Align the rims",
+          "kind": "run"
+        },
+        {
+          "at": 9.0,
+          "header": "Step 136 / 274",
+          "text": "Align the rims",
+          "kind": "run"
+        },
+        {
+          "at": 9.5,
+          "header": "Step 143 / 274",
+          "text": "Release the cup",
+          "kind": "run"
+        },
+        {
+          "at": 10.0,
+          "header": "Step 150 / 274",
+          "text": "Two cups nested",
+          "kind": "run"
+        },
+        {
+          "at": 10.5,
+          "header": "Step 158 / 274",
+          "text": "Back off",
+          "kind": "adjust"
+        },
+        {
+          "at": 11.0,
+          "header": "Step 159 / 274",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 11.5,
+          "header": "Step 169 / 274",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 12.0,
+          "header": "Step 183 / 274",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 12.5,
+          "header": "Step 195 / 274",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 13.0,
+          "header": "Step 204 / 274",
+          "text": "Grip the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 13.5,
+          "header": "Step 211 / 274",
+          "text": "Lift the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 14.0,
+          "header": "Step 219 / 274",
+          "text": "Lift the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 14.5,
+          "header": "Step 231 / 274",
+          "text": "Center the cup",
+          "kind": "run"
+        },
+        {
+          "at": 15.0,
+          "header": "Step 241 / 274",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 15.5,
+          "header": "Step 250 / 274",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 16.0,
+          "header": "Step 258 / 274",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 16.5,
+          "header": "Step 266 / 274",
+          "text": "Open the grip",
+          "kind": "run"
+        },
+        {
+          "at": 17.0,
+          "header": "Step 270 / 274",
+          "text": "Check release",
+          "kind": "adjust"
+        },
+        {
+          "at": 17.5,
+          "header": "Step 274 / 274",
+          "text": "Three cups nested",
+          "kind": "ok"
+        }
+      ],
+      "observations": 36,
+      "views": {
+        "leftWrist": {
+          "src": "media/real/cups/touchicl-leftWrist.mp4",
+          "poster": "media/real/cups/touchicl-leftWrist.jpg"
+        },
+        "rightWrist": {
+          "src": "media/real/cups/touchicl-rightWrist.mp4",
+          "poster": "media/real/cups/touchicl-rightWrist.jpg"
+        },
+        "pads": {
+          "src": "media/real/cups/touchicl-pads.mp4",
+          "poster": "media/real/cups/touchicl-pads.jpg"
+        }
+      },
+      "skills": [
+        {
+          "start": 6.5,
+          "end": 7.0,
+          "name": "Test the left grip"
+        },
+        {
+          "start": 10.5,
+          "end": 11.0,
+          "name": "Ease the right arm back"
+        },
+        {
+          "start": 17.0,
+          "end": 17.5,
+          "name": "Check the release"
+        }
+      ]
+    },
+    "theirs": {
+      "src": "media/real/cups/tactalent-scene.mp4",
+      "poster": "media/real/cups/tactalent-scene.jpg",
+      "duration": 23.0,
+      "view": "External",
+      "executedSteps": 443,
+      "outcome": "Success",
+      "states": [
+        {
+          "at": 0.0,
+          "header": "Step 0 / 443",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 0.5,
+          "header": "Step 10 / 443",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 1.0,
+          "header": "Step 20 / 443",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 1.5,
+          "header": "Step 30 / 443",
+          "text": "Reach left",
+          "kind": "run"
+        },
+        {
+          "at": 2.0,
+          "header": "Step 40 / 443",
+          "text": "Grip the left cup",
+          "kind": "run"
+        },
+        {
+          "at": 2.5,
+          "header": "Step 50 / 443",
+          "text": "Lift the left cup",
+          "kind": "run"
+        },
+        {
+          "at": 3.0,
+          "header": "Step 59 / 443",
+          "text": "Lift the left cup",
+          "kind": "run"
+        },
+        {
+          "at": 3.5,
+          "header": "Step 69 / 443",
+          "text": "Lift the left cup",
+          "kind": "run"
+        },
+        {
+          "at": 4.0,
+          "header": "Step 79 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 4.5,
+          "header": "Step 88 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 5.0,
+          "header": "Step 98 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 5.5,
+          "header": "Step 108 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 6.0,
+          "header": "Step 118 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 6.5,
+          "header": "Step 128 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 7.0,
+          "header": "Step 138 / 443",
+          "text": "Release the cup",
+          "kind": "run"
+        },
+        {
+          "at": 7.5,
+          "header": "Step 148 / 443",
+          "text": "Two cups nested",
+          "kind": "run"
+        },
+        {
+          "at": 8.0,
+          "header": "Step 158 / 443",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 8.5,
+          "header": "Step 168 / 443",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 9.0,
+          "header": "Step 178 / 443",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 9.5,
+          "header": "Step 188 / 443",
+          "text": "Reach right",
+          "kind": "run"
+        },
+        {
+          "at": 10.0,
+          "header": "Step 198 / 443",
+          "text": "Grip the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 10.5,
+          "header": "Step 208 / 443",
+          "text": "Lift the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 11.0,
+          "header": "Step 218 / 443",
+          "text": "Lift the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 11.5,
+          "header": "Step 228 / 443",
+          "text": "Lift the last cup",
+          "kind": "run"
+        },
+        {
+          "at": 12.0,
+          "header": "Step 238 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 12.5,
+          "header": "Step 245 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 13.0,
+          "header": "Step 255 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 13.5,
+          "header": "Step 265 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 14.0,
+          "header": "Step 275 / 443",
+          "text": "Move to center",
+          "kind": "run"
+        },
+        {
+          "at": 14.5,
+          "header": "Step 285 / 443",
+          "text": "Raise the cup",
+          "kind": "run"
+        },
+        {
+          "at": 15.0,
+          "header": "Step 295 / 443",
+          "text": "Center the cup",
+          "kind": "run"
+        },
+        {
+          "at": 15.5,
+          "header": "Step 305 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 16.0,
+          "header": "Step 315 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 16.5,
+          "header": "Step 325 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 17.0,
+          "header": "Step 335 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 17.5,
+          "header": "Step 345 / 443",
+          "text": "Lower the cup",
+          "kind": "run"
+        },
+        {
+          "at": 18.0,
+          "header": "Step 355 / 443",
+          "text": "Open the grip",
+          "kind": "run"
+        },
+        {
+          "at": 18.5,
+          "header": "Step 365 / 443",
+          "text": "Move clear",
+          "kind": "run"
+        },
+        {
+          "at": 19.0,
+          "header": "Step 375 / 443",
+          "text": "Move clear",
+          "kind": "run"
+        },
+        {
+          "at": 19.5,
+          "header": "Step 385 / 443",
+          "text": "Move clear",
+          "kind": "run"
+        },
+        {
+          "at": 20.0,
+          "header": "Step 395 / 443",
+          "text": "Move clear",
+          "kind": "run"
+        },
+        {
+          "at": 20.5,
+          "header": "Step 403 / 443",
+          "text": "Three cups nested",
+          "kind": "ok"
+        },
+        {
+          "at": 21.0,
+          "header": "Step 413 / 443",
+          "text": "Three cups nested",
+          "kind": "ok"
+        },
+        {
+          "at": 21.5,
+          "header": "Step 423 / 443",
+          "text": "Three cups nested",
+          "kind": "ok"
+        },
+        {
+          "at": 22.0,
+          "header": "Step 433 / 443",
+          "text": "Three cups nested",
+          "kind": "ok"
+        },
+        {
+          "at": 22.5,
+          "header": "Step 443 / 443",
+          "text": "Three cups nested",
+          "kind": "ok"
+        }
+      ],
+      "observations": 46,
+      "views": {
+        "leftWrist": {
+          "src": "media/real/cups/tactalent-leftWrist.mp4",
+          "poster": "media/real/cups/tactalent-leftWrist.jpg"
+        },
+        "rightWrist": {
+          "src": "media/real/cups/tactalent-rightWrist.mp4",
+          "poster": "media/real/cups/tactalent-rightWrist.jpg"
+        },
+        "pads": {
+          "src": "media/real/cups/tactalent-pads.mp4",
+          "poster": "media/real/cups/tactalent-pads.jpg"
+        }
+      }
+    }
+  }
+]

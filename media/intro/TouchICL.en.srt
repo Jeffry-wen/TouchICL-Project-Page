@@ -1,0 +1,127 @@
+1
+00:00:00,320 --> 00:00:04,917
+Show a robot how to wipe a board. Can it tell which lines to erase?
+
+2
+00:00:06,000 --> 00:00:09,380
+Find the first mistake and erase only the errors.
+
+3
+00:00:09,460 --> 00:00:10,560
+No contact.
+
+4
+00:00:10,560 --> 00:00:12,590
+The robot regrips the eraser.
+
+5
+00:00:12,650 --> 00:00:15,242
+It wipes away both incorrect lines.
+
+6
+00:00:15,760 --> 00:00:17,720
+A tactile alert stops the wipe.
+
+7
+00:00:17,720 --> 00:00:19,260
+The robot lifts off.
+
+8
+00:00:19,310 --> 00:00:21,433
+Both correct lines remain.
+
+9
+00:00:21,800 --> 00:00:26,900
+Meet TouchICL. It learns from demonstrations without fine-tuning the model.
+
+10
+00:00:27,150 --> 00:00:31,150
+Watch the fingertips as the gripper closes on this USB plug.
+
+11
+00:00:31,300 --> 00:00:35,500
+Changes in touch help us decide where to split the demonstration.
+
+12
+00:00:35,600 --> 00:00:38,917
+Just seven segments go to the vision-language model.
+
+13
+00:00:39,450 --> 00:00:42,150
+The full tactile record stays local.
+
+14
+00:00:42,350 --> 00:00:45,646
+Now watch how the model plans each action chunk.
+
+15
+00:00:46,250 --> 00:00:49,546
+Five large steps carry the plug across the gap.
+
+16
+00:00:50,600 --> 00:00:54,216
+At the socket, the model switches to much smaller steps.
+
+17
+00:00:55,250 --> 00:00:59,037
+During insertion, we check touch at every control step.
+
+18
+00:00:59,350 --> 00:01:03,650
+Both fingertips deviate from the reference on consecutive checks.
+
+19
+00:01:03,850 --> 00:01:08,150
+The monitor cuts thirteen pending actions without waiting for the model.
+
+20
+00:01:08,300 --> 00:01:11,800
+The model selects a skill from its recovery library.
+
+21
+00:01:11,900 --> 00:01:15,943
+It backs out, adjusts the alignment, and slides the plug in.
+
+22
+00:01:17,150 --> 00:01:19,827
+A real gear calls for different skills.
+
+23
+00:01:20,550 --> 00:01:23,800
+First, relieve the pressure. Then center the gear.
+
+24
+00:01:24,200 --> 00:01:28,900
+A final adjustment lets the teeth mesh and the gear slide into place.
+
+25
+00:01:29,150 --> 00:01:30,910
+Which can is empty?
+
+26
+00:01:31,500 --> 00:01:34,817
+Watch the center arrows before and after each lift.
+
+27
+00:01:35,550 --> 00:01:38,142
+They shift less on the empty blue can.
+
+28
+00:01:38,650 --> 00:01:42,522
+All three use touch. Only one has a skill library.
+
+29
+00:01:42,850 --> 00:01:47,350
+Both baselines pick orange. TouchICL correctly picks blue.
+
+30
+00:01:47,650 --> 00:01:49,901
+Now the orange can is empty.
+
+31
+00:01:50,600 --> 00:01:53,640
+Again, only TouchICL gets it right.
+
+32
+00:01:53,800 --> 00:01:58,653
+TouchICL. Learning when to move, when to stop, and how to recover.
